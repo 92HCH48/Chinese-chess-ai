@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中国象棋 AI · 训练过程可视化</title>
+<style>
+  :root { --ink:#3a2a17; --muted:#8a7d68; --line:#e8e1d3; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Microsoft YaHei",-apple-system,"PingFang SC",
+    sans-serif; color:var(--ink); background:#f6f1e7; }
+  header { background:linear-gradient(120deg,#5b3a1a,#8a5a2b); color:#fff;
+    padding:34px 40px; }
+  header h1 { margin:0 0 6px; font-size:26px; }
+  header p { margin:0; opacity:.85; font-size:14px; }
+  .wrap { max-width:1140px; margin:0 auto; padding:26px 20px 50px; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:14px; margin:22px 0; }
+  .stat { background:#fff; border:1px solid var(--line); border-radius:14px;
+    padding:16px 18px; }
+  .stat .k { font-size:12px; color:var(--muted); }
+  .stat .v { font-size:24px; font-weight:700; margin-top:4px; }
+  .stat .d { font-size:12px; margin-top:4px; }
+  .up { color:#2e7d32; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(330px,1fr));
+    gap:18px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px;
+    padding:16px 18px 8px; }
+  .chart-head { display:flex; justify-content:space-between; align-items:center; }
+  .chart-head h3 { margin:0; font-size:15px; }
+  .badge { font-size:12px; padding:3px 10px; border-radius:20px; font-weight:600; }
+  .ax { font-size:10px; fill:#a99c86; }
+  .note { font-size:12px; color:var(--muted); margin:6px 2px 10px; }
+  footer { text-align:center; color:var(--muted); font-size:12px; margin-top:30px; }
+  @media print {
+    header { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    .card,.stat { break-inside:avoid; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>中国象棋人机对弈 · 神经网络训练过程</h1>
+  <p>策略-价值网络通过知识蒸馏学习搜索引擎的走法与判断 · 共训练 35 轮</p>
+</header>
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><div class="k">总损失</div>
+      <div class="v">0.46</div>
+      <div class="d up">▼ 从 4.50 下降 90%</div></div>
+    <div class="stat"><div class="k">验证策略命中率</div>
+      <div class="v">35%</div>
+      <div class="d up">▲ 从 10% 提升</div></div>
+    <div class="stat"><div class="k">验证价值误差</div>
+      <div class="v">0.22</div>
+      <div class="d up">▼ 从 0.44 降低</div></div>
+    <div class="stat"><div class="k">训练轮数</div>
+      <div class="v">35</div>
+      <div class="d">小批量 Adam 优化</div></div>
+  </div>
+  <div class="grid">
+    
+    <div class="card">
+      <div class="chart-head">
+        <h3>总训练损失</h3>
+        <span class="badge" style="background:#c628281a;color:#c62828">
+          末值 0.46</span>
+      </div>
+      <svg viewBox="0 0 520 230" width="100%" preserveAspectRatio="xMidYMid meet"
+        role="img" aria-label="总训练损失曲线图">
+        <line x1="34" y1="196" x2="486" y2="196" stroke="#ece7db" stroke-width="1"/><text x="6" y="200" class="ax">0.46</text><line x1="34" y1="156" x2="486" y2="156" stroke="#ece7db" stroke-width="1"/><text x="6" y="160" class="ax">1.47</text><line x1="34" y1="115" x2="486" y2="115" stroke="#ece7db" stroke-width="1"/><text x="6" y="119" class="ax">2.48</text><line x1="34" y1="74" x2="486" y2="74" stroke="#ece7db" stroke-width="1"/><text x="6" y="78" class="ax">3.49</text><line x1="34" y1="34" x2="486" y2="34" stroke="#ece7db" stroke-width="1"/><text x="6" y="38" class="ax">4.50</text>
+        <polygon points="34,196 34.0,34.0 47.3,48.0 60.6,58.0 73.9,68.1 87.2,77.3 100.5,86.3 113.8,95.2 127.1,103.7 140.4,110.5 153.6,116.9 166.9,123.4 180.2,129.1 193.5,134.8 206.8,139.5 220.1,144.6 233.4,148.2 246.7,153.2 260.0,156.8 273.3,160.7 286.6,164.3 299.9,167.3 313.2,170.1 326.5,173.0 339.8,175.9 353.1,178.0 366.4,180.4 379.6,182.7 392.9,185.3 406.2,187.0 419.5,188.6 432.8,190.0 446.1,192.2 459.4,193.4 472.7,194.9 486.0,196.0 486,196" fill="#c62828" opacity="0.08"/>
+        <polyline points="34.0,34.0 47.3,48.0 60.6,58.0 73.9,68.1 87.2,77.3 100.5,86.3 113.8,95.2 127.1,103.7 140.4,110.5 153.6,116.9 166.9,123.4 180.2,129.1 193.5,134.8 206.8,139.5 220.1,144.6 233.4,148.2 246.7,153.2 260.0,156.8 273.3,160.7 286.6,164.3 299.9,167.3 313.2,170.1 326.5,173.0 339.8,175.9 353.1,178.0 366.4,180.4 379.6,182.7 392.9,185.3 406.2,187.0 419.5,188.6 432.8,190.0 446.1,192.2 459.4,193.4 472.7,194.9 486.0,196.0" fill="none" stroke="#c62828" stroke-width="2.5"
+          stroke-linejoin="round" stroke-linecap="round"/>
+        <circle cx="486.0" cy="196.0" r="4" fill="#c62828"/>
+        <text x="480" y="218" class="ax">epoch 35</text>
+      </svg>
+      <p class="note">策略交叉熵 + 价值均方误差, 衡量网络整体学习程度</p>
+    </div>
+    <div class="card">
+      <div class="chart-head">
+        <h3>策略损失（走子）</h3>
+        <span class="badge" style="background:#1565c01a;color:#1565c0">
+          末值 0.41</span>
+      </div>
+      <svg viewBox="0 0 520 230" width="100%" preserveAspectRatio="xMidYMid meet"
+        role="img" aria-label="策略损失（走子）曲线图">
+        <line x1="34" y1="196" x2="486" y2="196" stroke="#ece7db" stroke-width="1"/><text x="6" y="200" class="ax">0.41</text><line x1="34" y1="156" x2="486" y2="156" stroke="#ece7db" stroke-width="1"/><text x="6" y="160" class="ax">1.34</text><line x1="34" y1="115" x2="486" y2="115" stroke="#ece7db" stroke-width="1"/><text x="6" y="119" class="ax">2.27</text><line x1="34" y1="74" x2="486" y2="74" stroke="#ece7db" stroke-width="1"/><text x="6" y="78" class="ax">3.20</text><line x1="34" y1="34" x2="486" y2="34" stroke="#ece7db" stroke-width="1"/><text x="6" y="38" class="ax">4.13</text>
+        <polygon points="34,196 34.0,34.0 47.3,44.7 60.6,53.3 73.9,62.4 87.2,71.5 100.5,80.8 113.8,89.6 127.1,98.1 140.4,105.4 153.6,112.0 166.9,119.2 180.2,125.0 193.5,130.8 206.8,135.7 220.1,141.1 233.4,145.6 246.7,150.4 260.0,154.3 273.3,158.5 286.6,162.1 299.9,165.4 313.2,168.4 326.5,171.4 339.8,174.5 353.1,176.8 366.4,179.6 379.6,181.8 392.9,184.3 406.2,186.2 419.5,188.0 432.8,189.5 446.1,191.7 459.4,193.0 472.7,194.6 486.0,196.0 486,196" fill="#1565c0" opacity="0.08"/>
+        <polyline points="34.0,34.0 47.3,44.7 60.6,53.3 73.9,62.4 87.2,71.5 100.5,80.8 113.8,89.6 127.1,98.1 140.4,105.4 153.6,112.0 166.9,119.2 180.2,125.0 193.5,130.8 206.8,135.7 220.1,141.1 233.4,145.6 246.7,150.4 260.0,154.3 273.3,158.5 286.6,162.1 299.9,165.4 313.2,168.4 326.5,171.4 339.8,174.5 353.1,176.8 366.4,179.6 379.6,181.8 392.9,184.3 406.2,186.2 419.5,188.0 432.8,189.5 446.1,191.7 459.4,193.0 472.7,194.6 486.0,196.0" fill="none" stroke="#1565c0" stroke-width="2.5"
+          stroke-linejoin="round" stroke-linecap="round"/>
+        <circle cx="486.0" cy="196.0" r="4" fill="#1565c0"/>
+        <text x="480" y="218" class="ax">epoch 35</text>
+      </svg>
+      <p class="note">模仿老师走法的交叉熵, 越低走子越接近老师</p>
+    </div>
+    <div class="card">
+      <div class="chart-head">
+        <h3>价值损失（胜率预测）</h3>
+        <span class="badge" style="background:#2e7d321a;color:#2e7d32">
+          末值 0.054</span>
+      </div>
+      <svg viewBox="0 0 520 230" width="100%" preserveAspectRatio="xMidYMid meet"
+        role="img" aria-label="价值损失（胜率预测）曲线图">
+        <line x1="34" y1="196" x2="486" y2="196" stroke="#ece7db" stroke-width="1"/><text x="6" y="200" class="ax">0.049</text><line x1="34" y1="156" x2="486" y2="156" stroke="#ece7db" stroke-width="1"/><text x="6" y="160" class="ax">0.130</text><line x1="34" y1="115" x2="486" y2="115" stroke="#ece7db" stroke-width="1"/><text x="6" y="119" class="ax">0.210</text><line x1="34" y1="74" x2="486" y2="74" stroke="#ece7db" stroke-width="1"/><text x="6" y="78" class="ax">0.290</text><line x1="34" y1="34" x2="486" y2="34" stroke="#ece7db" stroke-width="1"/><text x="6" y="38" class="ax">0.370</text>
+        <polygon points="34,196 34.0,34.0 47.3,86.2 60.6,111.6 73.9,133.9 87.2,144.0 100.5,150.0 113.8,159.4 127.1,167.5 140.4,169.2 153.6,172.3 166.9,170.5 180.2,175.0 193.5,179.9 206.8,181.9 220.1,182.5 233.4,175.9 246.7,184.3 260.0,183.4 273.3,184.6 286.6,187.6 299.9,187.5 313.2,187.8 326.5,189.1 339.8,189.9 353.1,190.1 366.4,187.6 379.6,191.3 392.9,194.1 406.2,195.0 419.5,193.9 432.8,192.7 446.1,195.7 459.4,194.5 472.7,196.0 486.0,193.6 486,196" fill="#2e7d32" opacity="0.08"/>
+        <polyline points="34.0,34.0 47.3,86.2 60.6,111.6 73.9,133.9 87.2,144.0 100.5,150.0 113.8,159.4 127.1,167.5 140.4,169.2 153.6,172.3 166.9,170.5 180.2,175.0 193.5,179.9 206.8,181.9 220.1,182.5 233.4,175.9 246.7,184.3 260.0,183.4 273.3,184.6 286.6,187.6 299.9,187.5 313.2,187.8 326.5,189.1 339.8,189.9 353.1,190.1 366.4,187.6 379.6,191.3 392.9,194.1 406.2,195.0 419.5,193.9 432.8,192.7 446.1,195.7 459.4,194.5 472.7,196.0 486.0,193.6" fill="none" stroke="#2e7d32" stroke-width="2.5"
+          stroke-linejoin="round" stroke-linecap="round"/>
+        <circle cx="486.0" cy="193.6" r="4" fill="#2e7d32"/>
+        <text x="480" y="218" class="ax">epoch 35</text>
+      </svg>
+      <p class="note">网络对局面胜负判断的均方误差</p>
+    </div>
+    <div class="card">
+      <div class="chart-head">
+        <h3>验证集策略命中率</h3>
+        <span class="badge" style="background:#6a1b9a1a;color:#6a1b9a">
+          末值 0.35</span>
+      </div>
+      <svg viewBox="0 0 520 230" width="100%" preserveAspectRatio="xMidYMid meet"
+        role="img" aria-label="验证集策略命中率曲线图">
+        <line x1="34" y1="196" x2="486" y2="196" stroke="#ece7db" stroke-width="1"/><text x="6" y="200" class="ax">0.10</text><line x1="34" y1="156" x2="486" y2="156" stroke="#ece7db" stroke-width="1"/><text x="6" y="160" class="ax">0.16</text><line x1="34" y1="115" x2="486" y2="115" stroke="#ece7db" stroke-width="1"/><text x="6" y="119" class="ax">0.22</text><line x1="34" y1="74" x2="486" y2="74" stroke="#ece7db" stroke-width="1"/><text x="6" y="78" class="ax">0.29</text><line x1="34" y1="34" x2="486" y2="34" stroke="#ece7db" stroke-width="1"/><text x="6" y="38" class="ax">0.35</text>
+        <polygon points="34,196 34.0,196.0 47.3,172.2 60.6,161.1 73.9,148.4 87.2,144.1 100.5,144.1 113.8,135.1 127.1,131.9 140.4,122.4 153.6,118.2 166.9,111.8 180.2,105.5 193.5,102.8 206.8,110.8 220.1,93.8 233.4,95.9 246.7,88.0 260.0,81.6 273.3,80.1 286.6,71.6 299.9,75.3 313.2,67.4 326.5,69.5 339.8,60.5 353.1,56.2 366.4,57.8 379.6,61.5 392.9,54.1 406.2,43.5 419.5,48.8 432.8,44.6 446.1,40.9 459.4,39.8 472.7,40.4 486.0,34.0 486,196" fill="#6a1b9a" opacity="0.08"/>
+        <polyline points="34.0,196.0 47.3,172.2 60.6,161.1 73.9,148.4 87.2,144.1 100.5,144.1 113.8,135.1 127.1,131.9 140.4,122.4 153.6,118.2 166.9,111.8 180.2,105.5 193.5,102.8 206.8,110.8 220.1,93.8 233.4,95.9 246.7,88.0 260.0,81.6 273.3,80.1 286.6,71.6 299.9,75.3 313.2,67.4 326.5,69.5 339.8,60.5 353.1,56.2 366.4,57.8 379.6,61.5 392.9,54.1 406.2,43.5 419.5,48.8 432.8,44.6 446.1,40.9 459.4,39.8 472.7,40.4 486.0,34.0" fill="none" stroke="#6a1b9a" stroke-width="2.5"
+          stroke-linejoin="round" stroke-linecap="round"/>
+        <circle cx="486.0" cy="34.0" r="4" fill="#6a1b9a"/>
+        <text x="480" y="218" class="ax">epoch 35</text>
+      </svg>
+      <p class="note">未参与训练的数据上, 网络首选与老师一致的比例</p>
+    </div>
+    <div class="card">
+      <div class="chart-head">
+        <h3>验证集价值误差</h3>
+        <span class="badge" style="background:#ef6c001a;color:#ef6c00">
+          末值 0.22</span>
+      </div>
+      <svg viewBox="0 0 520 230" width="100%" preserveAspectRatio="xMidYMid meet"
+        role="img" aria-label="验证集价值误差曲线图">
+        <line x1="34" y1="196" x2="486" y2="196" stroke="#ece7db" stroke-width="1"/><text x="6" y="200" class="ax">0.22</text><line x1="34" y1="156" x2="486" y2="156" stroke="#ece7db" stroke-width="1"/><text x="6" y="160" class="ax">0.27</text><line x1="34" y1="115" x2="486" y2="115" stroke="#ece7db" stroke-width="1"/><text x="6" y="119" class="ax">0.33</text><line x1="34" y1="74" x2="486" y2="74" stroke="#ece7db" stroke-width="1"/><text x="6" y="78" class="ax">0.38</text><line x1="34" y1="34" x2="486" y2="34" stroke="#ece7db" stroke-width="1"/><text x="6" y="38" class="ax">0.44</text>
+        <polygon points="34,196 34.0,34.0 47.3,66.5 60.6,92.2 73.9,117.6 87.2,133.7 100.5,144.6 113.8,149.3 127.1,147.6 140.4,159.1 153.6,160.5 166.9,157.9 180.2,176.0 193.5,165.3 206.8,177.2 220.1,150.1 233.4,185.1 246.7,179.6 260.0,179.1 273.3,188.8 286.6,193.4 299.9,182.9 313.2,190.4 326.5,177.7 339.8,185.9 353.1,169.4 366.4,190.1 379.6,189.6 392.9,194.5 406.2,195.8 419.5,178.9 432.8,188.8 446.1,193.5 459.4,196.0 472.7,194.1 486.0,192.6 486,196" fill="#ef6c00" opacity="0.08"/>
+        <polyline points="34.0,34.0 47.3,66.5 60.6,92.2 73.9,117.6 87.2,133.7 100.5,144.6 113.8,149.3 127.1,147.6 140.4,159.1 153.6,160.5 166.9,157.9 180.2,176.0 193.5,165.3 206.8,177.2 220.1,150.1 233.4,185.1 246.7,179.6 260.0,179.1 273.3,188.8 286.6,193.4 299.9,182.9 313.2,190.4 326.5,177.7 339.8,185.9 353.1,169.4 366.4,190.1 379.6,189.6 392.9,194.5 406.2,195.8 419.5,178.9 432.8,188.8 446.1,193.5 459.4,196.0 472.7,194.1 486.0,192.6" fill="none" stroke="#ef6c00" stroke-width="2.5"
+          stroke-linejoin="round" stroke-linecap="round"/>
+        <circle cx="486.0" cy="192.6" r="4" fill="#ef6c00"/>
+        <text x="480" y="218" class="ax">epoch 35</text>
+      </svg>
+      <p class="note">胜率预测的平均绝对误差, 越低判断越准</p>
+    </div>
+  </div>
+  <footer>数据由实际训练自动记录 · 图表为真实曲线，非示意</footer>
+</div>
+</body>
+</html>

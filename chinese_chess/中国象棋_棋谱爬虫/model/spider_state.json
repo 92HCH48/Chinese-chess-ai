@@ -1,0 +1,129 @@
+{
+ "done": {
+  "144146": {
+   "cat": "master",
+   "file": "kifu/master/144146_河北_毕志刚_负_北京_郑胜杰.txt",
+   "title": "河北 毕志刚 负 北京 郑胜杰"
+  },
+  "144147": {
+   "cat": "master",
+   "file": "kifu/master/144147_北京_郑胜杰_胜_河北_吴瑞杰.txt",
+   "title": "北京 郑胜杰 胜 河北 吴瑞杰"
+  },
+  "144148": {
+   "cat": "master",
+   "file": "kifu/master/144148_河北_田玉君_和_北京_郑胜杰.txt",
+   "title": "河北 田玉君 和 北京 郑胜杰"
+  },
+  "144149": {
+   "cat": "master",
+   "file": "kifu/master/144149_北京_唐丹_和_河北_王子涵.txt",
+   "title": "北京 唐丹 和 河北 王子涵"
+  },
+  "144150": {
+   "cat": "master",
+   "file": "kifu/master/144150_河北_王子涵_和_北京_唐丹.txt",
+   "title": "河北 王子涵 和 北京 唐丹"
+  },
+  "144151": {
+   "cat": "master",
+   "file": "kifu/master/144151_湖北_左文静_胜_江苏_董毓男.txt",
+   "title": "湖北 左文静 胜 江苏 董毓男"
+  },
+  "144152": {
+   "cat": "master",
+   "file": "kifu/master/144152_江苏_董毓男_和_湖北_左文静.txt",
+   "title": "江苏 董毓男 和 湖北 左文静"
+  },
+  "144153": {
+   "cat": "master",
+   "file": "kifu/master/144153_安徽_王文君_胜_江苏_沈思凡.txt",
+   "title": "安徽 王文君 胜 江苏 沈思凡"
+  },
+  "144154": {
+   "cat": "master",
+   "file": "kifu/master/144154_江苏_沈思凡_和_安徽_王文君.txt",
+   "title": "江苏 沈思凡 和 安徽 王文君"
+  },
+  "144155": {
+   "cat": "master",
+   "file": "kifu/master/144155_浙江_黄蕾蕾_胜_浙江_吴可欣.txt",
+   "title": "浙江 黄蕾蕾 胜 浙江 吴可欣"
+  },
+  "144156": {
+   "cat": "master",
+   "file": "kifu/master/144156_浙江_吴可欣_胜_浙江_黄蕾蕾.txt",
+   "title": "浙江 吴可欣 胜 浙江 黄蕾蕾"
+  },
+  "144157": {
+   "cat": "master",
+   "file": "kifu/master/144157_湖北_左文静_负_河北_王子涵.txt",
+   "title": "湖北 左文静 负 河北 王子涵"
+  },
+  "144158": {
+   "cat": "master",
+   "file": "kifu/master/144158_河北_王子涵_和_湖北_左文静.txt",
+   "title": "河北 王子涵 和 湖北 左文静"
+  },
+  "144159": {
+   "cat": "master",
+   "file": "kifu/master/144159_安徽_王文君_负_浙江_吴可欣.txt",
+   "title": "安徽 王文君 负 浙江 吴可欣"
+  },
+  "144160": {
+   "cat": "master",
+   "file": "kifu/master/144160_浙江_吴可欣_负_安徽_王文君.txt",
+   "title": "浙江 吴可欣 负 安徽 王文君"
+  },
+  "144161": {
+   "cat": "master",
+   "file": "kifu/master/144161_湖北_左文静_和_安徽_王文君.txt",
+   "title": "湖北 左文静 和 安徽 王文君"
+  },
+  "144162": {
+   "cat": "master",
+   "file": "kifu/master/144162_安徽_王文君_胜_湖北_左文静.txt",
+   "title": "安徽 王文君 胜 湖北 左文静"
+  },
+  "144163": {
+   "cat": "master",
+   "file": "kifu/master/144163_河北_王子涵_胜_浙江_吴可欣.txt",
+   "title": "河北 王子涵 胜 浙江 吴可欣"
+  },
+  "144164": {
+   "cat": "master",
+   "file": "kifu/master/144164_浙江_吴可欣_胜_河北_王子涵.txt",
+   "title": "浙江 吴可欣 胜 河北 王子涵"
+  },
+  "43022": {
+   "cat": "endgame",
+   "file": "kifu/endgame/43022_第117局_曲突徙薪.txt",
+   "title": "第117局 曲突徙薪"
+  }
+ },
+ "seen_dirs": [],
+ "dir_frontier": {
+  "master": [
+   "/hldcg/share/chess_大师对局"
+  ],
+  "opening": [
+   "/hldcg/share/chess_象棋谱大全/象棋谱大全-现代棋书专集"
+  ],
+  "endgame": [
+   "/hldcg/share/xiangqigupu",
+   "/hldcg/share/chess_象棋谱大全/象棋谱大全-近现代残排局",
+   "/hldcg/share/chess_象棋谱大全/象棋谱大全-古谱残局"
+  ]
+ },
+ "game_queue": {
+  "master": [],
+  "opening": [],
+  "endgame": []
+ },
+ "section_idx": 0,
+ "stats": {
+  "master": 19,
+  "opening": 0,
+  "endgame": 1
+ }
+}
