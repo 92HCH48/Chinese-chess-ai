@@ -1,0 +1,35 @@
+# FEN 4k2P1/5P3/2c6/9/8R/3c4R/4r4/B3p3C/4p4/3K5 r - - 0 1
+# 闰余成岁
+# 赛事: 心武残编 0000-00-00
+# 共31着
+i4e4
+c7e7
+f8f9
+e9f9
+i5f5
+f9e9
+e4d4
+e7d7
+d4d7
+e2d2
+f5f9
+e9e8
+f9f8
+e8f8
+d7d2
+e3b3
+d2d8
+f8f7
+i2c2
+b3b2
+d8d9
+f7f8
+d9d8
+f8f7
+d8d9
+f7f8
+d9c9
+b2a2
+h9g9
+a2a1
+c2c1

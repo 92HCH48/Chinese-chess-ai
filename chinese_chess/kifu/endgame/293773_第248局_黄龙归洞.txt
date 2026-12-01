@@ -1,0 +1,31 @@
+# FEN 2c2k3/4P4/5r3/9/9/5rNC1/7C1/3pB2R1/3p1p3/4K2R1 r - - 0 1
+# 第248局 黄龙归洞
+# 赛事: 渊深海阔
+# 共27着
+h4f4
+f7f4
+h3f3
+f4g4
+f3e3
+d2e2
+e8e9
+f9e9
+h2e2
+c9c4
+e3e4
+e9d9
+e2d2
+d9e9
+d2d1
+g4e4
+e0d0
+c4d4
+d1f1
+d4d7
+h0h1
+e4d4
+f1d1
+d7d1
+h1d1
+d4d1
+d0d1

@@ -1,0 +1,32 @@
+# FEN 2N1kaP2/c2PaP3/9/9/9/9/9/4BA2B/5p1p1/3CK1Rrc r - - 0 1
+# 第148局 苏武还朝、跃马还乡
+# 赛事: 渊深海阔
+# 共28着
+d8e8
+f9e8
+f8e8
+e9d9
+c9d7
+a8d8
+d7b6
+d8a8
+b6d5
+a8d8
+d5c3
+d8a8
+c3d1
+a8d8
+d1f0
+d8a8
+g0h0
+h1h0
+g9f9
+a8a9
+f2e1
+f1e1
+e0e1
+i0f0
+f9e9
+a9e9
+e8e9
+d9e9

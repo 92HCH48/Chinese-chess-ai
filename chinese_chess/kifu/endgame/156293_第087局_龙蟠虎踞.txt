@@ -1,0 +1,27 @@
+# FEN 4k4/1P4P2/9/9/P7P/9/9/5n2B/3CNp3/3AKAB2 r - - 0 1
+# 第087局 龙蟠虎踞
+# 赛事: 渊深海阔
+# 共23着
+d1f1
+e9e8
+i2g4
+f2g4
+i5h5
+g4h2
+f1f9
+h2g0
+f9f1
+g0h2
+f1f9
+h2i0
+f9g9
+i0h2
+g9f9
+h2g4
+f9f1
+g4h2
+f1f9
+h2i0
+f9g9
+i0h2
+g9f9

@@ -1,0 +1,23 @@
+# FEN 4kab2/4a4/3cb1n1c/p1p3CRp/3NP1r2/2P2p3/P7P/2N1B4/4A4/1R2KAB2 r - - 0 1
+# 52 时机成熟车砍象
+# 赛事: 中局大全 0000-00-00
+# 共19着
+b0b5
+i7i3
+e5f5
+g5g3
+d5f6
+d7d8
+f5g5
+g3d3
+h6h7
+i3f3
+g5f5
+f3g3
+g6h6
+f4g4
+f5g5
+g4f4
+g5g6
+g7e6
+b5e5

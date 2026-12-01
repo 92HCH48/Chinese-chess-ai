@@ -1,0 +1,17 @@
+# FEN 3k1ab2/n1P6/3ab4/2pN5/4p1c2/1N7/9/4B4/5p3/1rBCK1Crc r - - 0 1
+# 第097局 走马荐贤
+# 赛事: 渊深海阔
+# 共13着
+d6f7
+d7e8
+b4d3
+e8d7
+d3b2
+d7e8
+b2d1
+e8d7
+d1f0
+d7e8
+g0g9
+e7g9
+c8d8

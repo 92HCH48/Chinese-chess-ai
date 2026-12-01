@@ -24,6 +24,10 @@ def play_game(red_cfg, black_cfg, opening_moves, ply_cap=140):
         board.make_move(m)
 
     for _ in range(ply_cap):
+        # 三次重复局面判和: 补上这条之前, 双方会一直循环到步数上限,
+        # 让"判和"变成掩盖引擎死循环的兜底。
+        if board.is_draw():
+            return 0
         player = red if board.side == RED else black
         mv = player.choose_move(board)
         if mv is None:
@@ -48,7 +52,11 @@ def matchup(cfg_a, cfg_b, n_games, opening_plies=6):
     """A 与 B 各下 n_games 盘, 交替先后手。返回 (A胜, 和, A负)。"""
     aw = draws = al = 0
     for g in range(n_games):
-        opening = random_opening(opening_plies, seed=1000 + g)
+        # 同一对局(g//2)共用同一个随机开局, 让 A/B 在完全相同的局面下各执先
+        # 一次 —— 这才是 docstring 承诺的"每盘用相同的随机开局序列, 双方轮流
+        # 执先"。原来的 seed=1000+g 让每盘开局都不同、一局只用一次, 配对比较
+        # 失效(实测 8 盘得到 8 个不同开局)。
+        opening = random_opening(opening_plies, seed=1000 + g // 2)
         if g % 2 == 0:
             res = play_game(cfg_a, cfg_b, opening)  # A 执红
             if res == 1: aw += 1

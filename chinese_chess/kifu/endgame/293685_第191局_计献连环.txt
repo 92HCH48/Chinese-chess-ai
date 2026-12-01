@@ -1,0 +1,33 @@
+# FEN 3a1kbn1/4P4/1c2n1r2/4p4/9/CC5pp/9/9/r1p1p4/3K3RR r - - 0 1
+# 第191局 计献连环
+# 赛事: 渊深海阔
+# 共29着
+h0f0
+g7f7
+b4f4
+f7g7
+f4g4
+g7f7
+a4f4
+f7g7
+f4h4
+g7f7
+g4f4
+f7g7
+f4i4
+g7f7
+h4f4
+f7g7
+f4b4
+g7f7
+i4f4
+f7g7
+f4c4
+g7f7
+f0f7
+b7f7
+b4b9
+d9e8
+c4c9
+f9f8
+i0i8

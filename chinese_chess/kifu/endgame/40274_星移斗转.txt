@@ -1,0 +1,34 @@
+# FEN 3k2b2/2R2P3/4b4/9/8R/P1p5C/4P1P2/2p1BA3/3r1p3/4K3c r - - 0 1
+# 星移斗转
+# 赛事: 心武残编 0000-00-00
+# 共30着
+i4d4
+d1d4
+f2e1
+c2c1
+i5f5
+f1e1
+e0e1
+i0b0
+e1f1
+b0b1
+f1f2
+b1b2
+e2c4
+d4d2
+c4e2
+d2d5
+e2g0
+d5f5
+f2e2
+b2b6
+c8c6
+f5f8
+c6b6
+f8a8
+b6b9
+d9d8
+b9c9
+a8a4
+c9c1
+a4a3

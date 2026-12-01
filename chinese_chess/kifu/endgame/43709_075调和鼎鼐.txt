@@ -1,0 +1,42 @@
+# FEN 3aka3/1P1P5/3nP2Rb/n8/P3p4/c8/4N1R2/1r2B4/4r4/5K3 r - - 0 1
+# 075调和鼎鼐
+# 赛事: 韬略元机 0000-00-00
+# 共38着
+e7e8
+d9e8
+d8e8
+e9e8
+g3g8
+e8e9
+h7e7
+e9d9
+e7d7
+d9e9
+g8c8
+b2b8
+c8c9
+e9e8
+c9c6
+a4e4
+d7d5
+i7g9
+d5e5
+g9e7
+e5e4
+e1i1
+e3c2
+i1i0
+e2g0
+i0g0
+f0f1
+b8b1
+e4e1
+g0g1
+f1f2
+b1e1
+c2e1
+g1e1
+a5a6
+e8e9
+c6f6
+f9e8

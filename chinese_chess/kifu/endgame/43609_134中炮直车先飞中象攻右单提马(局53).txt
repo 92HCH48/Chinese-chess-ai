@@ -1,0 +1,42 @@
+# 134中炮直车先飞中象攻右单提马(局53)
+# 赛事: 韬略元机 0000-00-00
+# 共39着
+h2e2
+h9g7
+h0g2
+g9e7
+i0h0
+i9h9
+h0h6
+g6g5
+b0c2
+b9a7
+h6g6
+f9e8
+e3e4
+b7d7
+a0b0
+a9b9
+e4e5
+e6e5
+c2e3
+b9b5
+e3c4
+e5e4
+b2b4
+c6c5
+c4e5
+d7c7
+c3c4
+c5c4
+b4e4
+b5b0
+e5d7
+e9f9
+g6f6
+e8f7
+e2f2
+c7c0
+e0e1
+b0b1
+e1e2

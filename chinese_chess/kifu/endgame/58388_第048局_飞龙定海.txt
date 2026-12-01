@@ -1,0 +1,32 @@
+# FEN 2b6/9/b2k1N3/6P2/9/9/4PpP2/4B4/4p1pr1/2B2K1R1 r - - 0 1
+# 第048局 飞龙定海
+# 赛事: 渊深海阔
+# 共28着
+h0h1
+e1f1
+f0e0
+g1h1
+g6f6
+h1g1
+f6e6
+f3e3
+e6d6
+d7e7
+f7e5
+e7e8
+g3g4
+c9e7
+d6e6
+e8d8
+e6d6
+a7c9
+d6d7
+d8e8
+d7c7
+c9a7
+c7d7
+a7c5
+d7c7
+c5a7
+c7d7
+a7c9

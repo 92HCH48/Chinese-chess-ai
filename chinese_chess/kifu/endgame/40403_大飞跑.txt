@@ -1,0 +1,56 @@
+# FEN 1P1c1k3/4P4/2PP1r3/9/5rP1C/8C/8R/3p5/4p4/3K3Rp r - - 0 1
+# 大飞跑
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共52着
+i5f5
+f7f5
+e8e9
+f9e9
+i3e3
+e9f9
+e3e1
+f5f4
+h0e0
+d2e2
+d7e7
+e2d2
+c7d7
+d2e2
+d7c7
+d9d6
+i4i3
+f4f3
+i3i4
+d6d4
+g5f5
+e2d2
+e1d1
+f3f1
+e0e5
+f1f0
+e5e0
+d2d1
+d0d1
+f0e0
+i4f4
+f9e9
+c7d7
+e0e6
+b9c9
+e6d6
+d1e1
+d6e6
+e1f1
+e6d6
+f5f6
+d4e4
+f1e1
+d6f6
+c9d9
+e9d9
+e7e8
+f6d6
+d7d8
+d6d8
+e8d8
+d9d8

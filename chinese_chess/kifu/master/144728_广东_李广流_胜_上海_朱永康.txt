@@ -1,0 +1,55 @@
+# 广东 李广流 胜 上海 朱永康
+# 赛事: 1976年第9次沪穗象棋名手友谊赛 1976-01-20
+# 红方: 李广流   黑方: 朱永康   结果: 红胜
+# 共51着
+h2e2
+h7e7
+h0g2
+h9g7
+i0h0
+g6g5
+c3c4
+b9c7
+b0c2
+b7b3
+c2b4
+b3g3
+a0a1
+i9i8
+a1d1
+a9a8
+d1d5
+g5g4
+c4c5
+a8d8
+c5c6
+d8d5
+b4d5
+c7a8
+d5f6
+g4f4
+f6h5
+i8b8
+h5g3
+f4g4
+g3i4
+b8b2
+i4h6
+d9e8
+h6g4
+b2c2
+g4h6
+e7d7
+h0h4
+c2c6
+h4d4
+e6e5
+h6g8
+e9d9
+e2d2
+d9d8
+g2f4
+a8b6
+d4d7
+d8d7
+f4d3

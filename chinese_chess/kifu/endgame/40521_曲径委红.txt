@@ -1,0 +1,36 @@
+# FEN 2b2kb2/PP1Pc1P2/3aP4/9/9/2B5R/8R/4p3C/3p1r3/2p1K1B2 r - - 0 1
+# 曲径委红
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共32着
+i3f3
+f1f3
+g8g9
+f9e9
+e7e8
+d7e8
+d8d9
+e8d9
+i4e4
+c9e7
+e4e7
+d9e8
+i2i9
+f3f9
+g9f9
+e9f9
+e7f7
+e8f7
+g0e2
+c0d0
+e0f0
+d1e1
+i9i0
+d0e0
+i0e0
+e1e0
+f0e0
+f7e8
+b8c8
+e8d7
+a8b8
+f9f8

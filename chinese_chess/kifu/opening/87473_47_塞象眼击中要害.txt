@@ -1,0 +1,29 @@
+# FEN 2b1kabnr/4a4/4c4/p1p1CR2p/1rc6/6p2/P1P1P3P/2N1C4/9/2BAKAB1R r - - 0 1
+# 47 塞象眼击中要害
+# 赛事: 中局大全 0000-00-00
+# 共25着
+i0i1
+h9g7
+e6e5
+c5c2
+i1d1
+e7e6
+d1d8
+b5b7
+e2g2
+b7b5
+g2e2
+b5b7
+d0e1
+g9e7
+e2g2
+e6e3
+g2e2
+g7e6
+f6e6
+e3e6
+e2e6
+c2d2
+e0d0
+i9i7
+d8d2

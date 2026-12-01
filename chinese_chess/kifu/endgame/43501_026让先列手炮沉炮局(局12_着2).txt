@@ -1,0 +1,43 @@
+# 026让先列手炮沉炮局(局12 着2)
+# 赛事: 韬略元机 0000-00-00
+# 共40着
+h2e2
+b7e7
+h0g2
+b9c7
+i0h0
+h7g7
+h0h8
+a9a8
+b2b8
+e7e8
+b8b4
+e8e3
+e2e6
+e3e5
+h8a8
+c7a8
+b4g4
+a8c7
+e6d6
+g7e7
+d6e6
+c7e6
+g4g9
+e9e8
+e0e1
+e5a5
+e1d1
+e6d4
+d1e1
+d4f3
+e1e2
+h9g7
+g9d9
+a5e5
+e2f2
+e5f5
+f2e2
+g7e6
+g2e3
+e6d4

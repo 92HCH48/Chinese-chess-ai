@@ -1,0 +1,53 @@
+# FEN rc3k1P1/4P4/4b4/9/c8/8R/P7R/6p1C/p3pr3/2BK2B2 r - - 0 1
+# 虹霓贯日
+# 赛事: 心武残编 0000-00-00
+# 共49着
+i3f3
+a5f5
+i4d4
+b9h9
+f3f1
+h9h0
+f1f0
+a9c9
+c0e2
+h0f0
+i2i3
+g2f2
+i3i9
+f5e5
+i9c9
+e5e8
+d4d9
+f9f8
+d9d8
+f8f9
+d8e8
+e7c9
+e2c4
+f2f1
+e8b8
+c9e7
+b8b6
+f9f8
+c4a2
+f8e8
+a3a4
+a1a0
+b6e6
+a0b0
+a4a5
+b0c0
+a2c0
+f0c0
+g0i2
+c0c9
+a5b5
+c9h9
+e6h6
+f1f0
+h6h0
+f0e0
+h0e0
+e1e0
+d0e0

@@ -1,0 +1,29 @@
+# FEN R1bk5/PP2P4/3rb3C/9/9/1pP3B2/P3c4/3A5/5p3/3nKAB2 r - - 0 1
+# 第358局 六犯中原
+# 赛事: 渊深海阔
+# 共25着
+i7d7
+d0b1
+d7d3
+b1d2
+e0d0
+f1e1
+f0e1
+d2b1
+d0d1
+e3a3
+e8d8
+d9d8
+b8c8
+d8d7
+a8b8
+b4a4
+a9a4
+b1c3
+d1d0
+c3a4
+d3d1
+a4c3
+e1d2
+c3d1
+d0d1

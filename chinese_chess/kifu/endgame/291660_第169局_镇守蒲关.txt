@@ -1,0 +1,27 @@
+# FEN 4rk3/3P5/b3bPP2/9/9/9/4p3C/1pp1p3C/3p1r3/4K1R1R r - - 0 1
+# 第169局 镇守蒲关
+# 赛事: 渊深海阔
+# 共23着
+i3f3
+e3f3
+f7f8
+f9f8
+g7g8
+f8f9
+g8g9
+e7g9
+g0g9
+f9f8
+i2f2
+e2f2
+g9e9
+f1e1
+e9e1
+d1e1
+e0e1
+f3e3
+i0i8
+f8f7
+i8i7
+f7f8
+i7e7

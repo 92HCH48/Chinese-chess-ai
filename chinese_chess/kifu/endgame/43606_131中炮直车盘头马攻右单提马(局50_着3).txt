@@ -1,0 +1,46 @@
+# 131中炮直车盘头马攻右单提马(局50 着3)
+# 赛事: 韬略元机 0000-00-00
+# 共43着
+h2e2
+h9g7
+h0g2
+b9a7
+i0h0
+h7i7
+e3e4
+g9e7
+e4e5
+e6e5
+g2e3
+b7d7
+e2e5
+f9e8
+b2e2
+a9b9
+b0c2
+b9b5
+a0a1
+i9f9
+a1d1
+b5b7
+h0h7
+i7i3
+e3g4
+i3i4
+g4h6
+i4e4
+c2e3
+e4e2
+e5e2
+f9f3
+h7i7
+f3e3
+h6g8
+e9f9
+d1f1
+e8f7
+f0e1
+d9e8
+i7i9
+f9f8
+e2h2

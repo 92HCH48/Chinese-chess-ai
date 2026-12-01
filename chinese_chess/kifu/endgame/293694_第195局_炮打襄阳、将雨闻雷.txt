@@ -1,0 +1,48 @@
+# FEN 1P1c1k3/4P4/2PP1r3/9/5rP1C/8C/8R/3p5/4p4/3K3Rp r - - 0 1
+# 第195局 炮打襄阳、将雨闻雷
+# 赛事: 渊深海阔
+# 共44着
+i5f5
+f7f5
+e8e9
+f9e9
+i3e3
+e9f9
+e3e1
+f5f4
+h0e0
+d2e2
+d7e7
+d9d6
+i4i3
+f4f3
+i3i4
+d6d4
+g5f5
+e2d2
+e1d1
+f3f1
+e0e5
+f1f0
+e5e0
+d2d1
+d0d1
+f0e0
+i4f4
+f9e9
+c7d7
+e0e6
+b9c9
+e6d6
+d1e1
+d4e4
+f4f0
+d6e6
+e1f1
+e4e7
+f5f6
+e6f6
+f0f6
+e7f7
+f6e6
+e9e8

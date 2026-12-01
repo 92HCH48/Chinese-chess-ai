@@ -1,0 +1,19 @@
+# FEN 4kab2/4a4/4bn3/p1R2Np1p/7PN/2P6/P1n1R4/1C2B1C1c/2r1Ar3/c3KA3 r - - 0 1
+# 控制纵横 暴露钳杀 06
+# 赛事: 中局大全 0000-00-00
+# 共15着
+c6c9
+e7c9
+f6d7
+e9d9
+b2d2
+f7d6
+d7b8
+d6c8
+g2g9
+d9d8
+b8c6
+d8d7
+e3d3
+c8d6
+d3d6

@@ -1,0 +1,29 @@
+# FEN 2cakab2/1R7/4b4/p2P4N/2p1r1p2/1C3R3/2P5P/2n1B3C/2r1A3c/2B1KA3 r - - 0 1
+# 露将横阻 闷攻纵杀 04
+# 赛事: 中局大全 0000-00-00
+# 共25着
+f4f9
+e9f9
+i6h8
+f9e9
+h8f7
+e9f9
+i2f2
+e5f5
+f7h8
+f9e9
+b4e4
+d9e8
+b8e8
+e9d9
+e4d4
+f5d5
+e8d8
+d9d8
+d6d7
+d8e8
+d7d8
+d5d8
+d4e4
+e8f8
+h8f7

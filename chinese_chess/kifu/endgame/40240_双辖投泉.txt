@@ -1,0 +1,33 @@
+# FEN 3k2b2/2P2P3/4b4/8R/8R/8C/1c2p1P1p/B8/1r1r1p3/2B1K4 r - - 0 1
+# 双辖投泉
+# 赛事: 心武残编 0000-00-00
+# 共29着
+i5d5
+d1d5
+i6d6
+d9e9
+d6d5
+b1d1
+d5d9
+d1d9
+i4i9
+g9i7
+i9d9
+e3e2
+d9a9
+e9d9
+c0e2
+i3h3
+a9a8
+h3g3
+f8e8
+b3e3
+e2c4
+e3e8
+a8e8
+g3f3
+a2c0
+e7g9
+e8h8
+f3e3
+h8h1

@@ -7,6 +7,8 @@
 节点越少说明排序越能触发剪枝。这是"网络直觉辅助搜索"的直接量化证据。
 """
 
+import time
+
 import numpy as np
 
 from board import Board, Move
@@ -19,6 +21,13 @@ def fixed_depth_search(ai, board, depth, order_fn=None):
     """以指定排序跑固定深度的根搜索, 返回访问节点数与最优分。"""
     ai.nodes = 0
     ai.tt = {}
+    # 必须设置搜索时钟: negation/quiescence 会周期性检查
+    # time.perf_counter() - ai.start_time > ai.time_limit。不设起点时
+    # start_time 仍是 0.0, 第一次检查就判定"超时", stop 被置位, 静态搜索
+    # 从此直接返回 —— 测出来的节点数完全失真(实测差 2.3 倍)。
+    ai.start_time = time.perf_counter()
+    ai.time_limit = 1e9
+    ai.stop = False
     root_moves = board.gen_legal_moves()
     ordered = order_fn(board, root_moves) if order_fn else ai.order_moves(
         board, root_moves, None, 0)
@@ -36,7 +45,10 @@ def fixed_depth_search(ai, board, depth, order_fn=None):
         legal = 0
         for m in moves:
             b.make_move(m)
-            if b.in_check(b.side):
+            # make_move 之后 b.side 已经换成对手, 因此判断"自己是否被将军"
+            # 必须用 -b.side。原来写成 b.in_check(b.side), 判断的是对手,
+            # 于是"送将"的着法被保留、"将军"的着法反而被丢掉。
+            if b.in_check(-b.side):
                 b.undo_move()
                 continue
             legal += 1
@@ -47,6 +59,10 @@ def fixed_depth_search(ai, board, depth, order_fn=None):
             if score > alpha:
                 alpha = score
             if alpha >= beta:
+                # 记录杀手/历史, 否则所谓"手工排序"一路只有 MVV-LVA,
+                # 和 docstring 里宣称的对比项不符。
+                if m.captured == '.':
+                    ai._record_cutoff(m, ply, d)
                 break
         if legal == 0:
             return -(MATE - ply)
@@ -65,18 +81,26 @@ def fixed_depth_search(ai, board, depth, order_fn=None):
     return ai.nodes, best
 
 
+def _play_iccs(board, ucis):
+    """按 ICCS 坐标走出一串合法着法; 遇到非法着法直接报错, 以免构造出
+    不可能出现的局面(原来的 build_positions 手写坐标, 两个"中局"都是非法的)。"""
+    from kifu_parser import parse_iccs_move
+    for u in ucis:
+        m = parse_iccs_move(u, board)
+        if m is None:
+            raise ValueError(f'非法着法 {u} @ {board.to_fen()}')
+        board.make_move(m)
+    return board
+
+
 def build_positions():
     positions = [('初始局面', Board())]
-    b = Board()
-    for fr, fc, tr, tc in [(7, 1, 7, 4), (0, 1, 2, 2), (7, 4, 3, 4),
-                           (3, 0, 3, 4), (6, 4, 5, 4)]:
-        b.make_move(Move(fr, fc, tr, tc))
-    positions.append(('中局A', b))
-    b2 = Board()
-    for fr, fc, tr, tc in [(7, 7, 7, 4), (0, 7, 2, 6), (9, 7, 7, 7),
-                           (0, 6, 2, 5), (6, 2, 5, 2)]:
-        b2.make_move(Move(fr, fc, tr, tc))
-    positions.append(('中局B', b2))
+    positions.append(('中炮对屏风马',
+                      _play_iccs(Board(), ['h2e2', 'h9g7', 'h0g2', 'i9h9',
+                                           'i0h0', 'b9c7'])))
+    positions.append(('仙人指路对卒底炮',
+                      _play_iccs(Board(), ['c3c4', 'h7e7', 'b0c2', 'b9c7',
+                                           'a0b0', 'a9b9'])))
     return positions
 
 

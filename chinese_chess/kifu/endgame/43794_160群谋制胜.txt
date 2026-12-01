@@ -1,0 +1,27 @@
+# FEN rc3k1P1/4P2n1/4b1P2/8R/8R/9/P8/4Br2C/4p4/1p1K5 r - - 0 1
+# 160群谋制胜
+# 赛事: 韬略元机 0000-00-00
+# 共23着
+i5f5
+h8f7
+i6c6
+b9h9
+e8f8
+f9e9
+i2i9
+h9h0
+f5f2
+a9a7
+f8f9
+e9f9
+f2f7
+f9e9
+c6d6
+a7c7
+d6d9
+e9e8
+f7f8
+e8f8
+g7g8
+f8e8
+i9i8

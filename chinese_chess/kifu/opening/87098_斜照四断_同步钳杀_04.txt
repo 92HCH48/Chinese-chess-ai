@@ -1,0 +1,25 @@
+# FEN 2baka3/n1R3P2/c3b4/1C1N4p/p3p4/2P3R2/P3c3r/4B4/2B1A2n1/3AK4 r - - 0 1
+# 斜照四断 同步钳杀 04
+# 赛事: 中局大全 0000-00-00
+# 共21着
+c8e8
+f9e8
+d6c8
+e9f9
+g4f4
+e8f7
+b6f6
+f7e8
+f6a6
+e8f7
+g8g9
+f9f8
+a6a8
+d9e8
+c8a7
+e8d7
+a7c8
+d7e8
+f4f7
+f8f7
+c8d6

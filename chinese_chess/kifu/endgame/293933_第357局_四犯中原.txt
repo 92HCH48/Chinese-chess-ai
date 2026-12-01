@@ -1,0 +1,46 @@
+# FEN 1c1a1k3/3Pa4/4b4/4CP3/4P4/2B6/9/1cr1B1p2/4p2p1/p4K2R r - - 0 1
+# 第357局 四犯中原
+# 赛事: 渊深海阔
+# 共42着
+i0i9
+e7g9
+i9g9
+f9f8
+f6f7
+e8f7
+g9g8
+f8f9
+d8e8
+e1e0
+f0e0
+f7e8
+e6c6
+b9c9
+c6c2
+c9c2
+g8g9
+f9f8
+g9g3
+b2b0
+e2g4
+h1g1
+g3g2
+c2c0
+e0e1
+g1f1
+e1d1
+b0b7
+g2f2
+e8f7
+f2f1
+b7d7
+e5e6
+c0b0
+e6e7
+d9e8
+d1e1
+b0b7
+e7e8
+f8f9
+f1f3
+b7c7

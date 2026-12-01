@@ -1,0 +1,45 @@
+# FEN 2bakabr1/2c6/2n3n1c/p1R1p1p1p/2P4r1/3N2P2/P3P3P/C3C1N2/9/2BAKAB1R r - - 0 1
+# 32 弃车夺卒显奇功
+# 赛事: 中局大全 0000-00-00
+# 共41着
+d4e6
+c8c6
+e6g7
+c9e7
+c5c6
+h9h7
+g7e6
+c7b9
+i0i1
+h5h1
+i1h1
+h7h1
+e6f4
+h1c1
+f4g6
+i7i8
+g6e5
+d9e8
+a2a6
+c1c0
+a6i6
+b9a7
+c6d6
+a7b5
+d6e6
+e7c9
+g2f4
+i8i3
+e2g2
+i3g3
+g0e2
+c0c3
+i6i3
+c3c7
+g4g5
+g9i7
+i3h3
+c7f7
+e6f6
+f7f6
+h3h9

@@ -1,0 +1,27 @@
+# FEN 3ar1b2/4n4/3akN3/9/9/9/9/1p2pp1R1/4Rp3/4K4 r - - 0 1
+# 第124局 锦囊救主
+# 赛事: 渊深海阔
+# 共23着
+e1e2
+f2e2
+f7e5
+e2e1
+e0d0
+e1e0
+d0d1
+f1e1
+d1e1
+e9f9
+h2b2
+f9f5
+b2e2
+e0d0
+e5d7
+e7f7
+e2h2
+e8f6
+d7f6
+f5f6
+h2h7
+f7f8
+h7e7

@@ -1,0 +1,48 @@
+# FEN 2bak4/1r2a2n1/4b3c/pC4p1p/2pN1R3/6P2/P6rc/4C4/4A4/1RB1KAB2 r - - 0 1
+# 09 平炮献车 攻杀玄妙
+# 赛事: 中局大全 0000-00-00
+# 红方: 李艾东   黑方: 张强   结果: 红胜
+# 共43着
+b6c6
+b8b0
+d5e7
+b0c0
+e1d0
+c0d0
+e0d0
+h3d3
+d0e0
+i3e3
+e2c2
+e8d7
+c6e6
+d9e8
+e7g6
+i7e7
+g6h8
+e9d9
+f5c5
+d3d6
+c5c9
+d9d8
+e6e5
+i6i5
+g4g5
+e7h7
+c2f2
+e3f3
+c9c3
+f3f6
+f0e1
+i5i4
+g5g6
+f6f4
+f2d2
+h7h0
+g0e2
+f4e4
+c3c8
+d8d9
+c8c9
+d9d8
+c9c5

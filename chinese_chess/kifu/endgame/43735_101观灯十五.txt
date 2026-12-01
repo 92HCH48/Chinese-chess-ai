@@ -1,0 +1,37 @@
+# FEN 5ab2/2P1k4/r2Pba3/pC7/9/8P/9/9/p3p3p/5K3 r - - 0 1
+# 101观灯十五
+# 赛事: 韬略元机 0000-00-00
+# 共33着
+b6e6
+e7c5
+c8d8
+e8e9
+d7e7
+f9e8
+e7e8
+e9f9
+d8d9
+a7a9
+d9e9
+a9e9
+e6e9
+g9e7
+e9d9
+i1h1
+d9d1
+e1d1
+f0f1
+a6a5
+i4i5
+a5a4
+i5h5
+a4b4
+h5h6
+b4c4
+h6g6
+c4d4
+g6g7
+d4e4
+g7f7
+e4e3
+f7f8

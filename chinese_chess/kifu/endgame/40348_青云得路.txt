@@ -1,0 +1,27 @@
+# FEN 1r1k2P2/4P4/c3b4/c8/2b6/7R1/7R1/6pCB/2prp4/5K1C1 r - - 0 1
+# 青云得路
+# 赛事: 心武残编 0000-00-00
+# 共23着
+h3d3
+a6d6
+d3d1
+b9b0
+h0b0
+c1d1
+h4a4
+e7g9
+a4a6
+d6d7
+h2h9
+g9i7
+h9e9
+g2f2
+e9e1
+d1e1
+a6f6
+f2f1
+f6f1
+e1f1
+f0f1
+d7d6
+b0f0

@@ -1,0 +1,38 @@
+# FEN 1c1a1k3/3PPr3/b1PP1rP1C/8C/9/9/4n4/R3B3R/4p4/1p1K5 r - - 0 1
+# 第174局 十面埋伏
+# 赛事: 渊深海阔
+# 共34着
+i7f7
+f8f7
+e8f8
+f7f8
+i6f6
+f8i8
+g7f7
+f9e9
+a2b2
+e3c2
+b2c2
+i8i2
+d8e8
+d9e8
+f6e6
+e9f9
+e6e1
+b9d9
+d7e7
+e8d7
+c2d2
+i2e2
+e1f1
+f9e9
+c7d7
+a7c5
+d2d6
+e2e6
+f1e1
+e9f9
+e1f1
+f9e9
+f1e1
+e9f9

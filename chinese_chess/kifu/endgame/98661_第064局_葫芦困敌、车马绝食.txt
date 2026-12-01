@@ -1,0 +1,27 @@
+# FEN 2bak4/2R1a1R2/4bP3/8C/6N2/2p3p2/9/B3B4/n3p4/rn1K2p2 r - - 0 1
+# 第064局 葫芦困敌、车马绝食
+# 赛事: 渊深海阔
+# 共23着
+g8e8
+d9e8
+c8e8
+e9e8
+i6e6
+e7g5
+e6e1
+g5e7
+e2g4
+e7g5
+g4e2
+g5e7
+e2c4
+e7g5
+c4e2
+g5e7
+e2g0
+e7g5
+g0e2
+g5e7
+e2c0
+e7g5
+e1b1

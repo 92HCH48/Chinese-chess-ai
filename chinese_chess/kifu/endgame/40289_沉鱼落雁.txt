@@ -1,0 +1,35 @@
+# FEN N2k1r3/4P4/4b4/9/8p/9/3p2CCR/8B/2p2p2p/3K5 r - - 0 1
+# 沉鱼落雁
+# 赛事: 心武残编 0000-00-00
+# 共31着
+g3g9
+f9g9
+h3h9
+g9g0
+i2g0
+c1d1
+d0e0
+d3e3
+e8e9
+d9d8
+a9b7
+d8d7
+h9h7
+e7g5
+b7c5
+d7d8
+c5d3
+e3e2
+i3e3
+e2e1
+e3e1
+d1e1
+d3e1
+d8e8
+h7a7
+i1h1
+a7a1
+h1g1
+e0d0
+f1e1
+a1g1

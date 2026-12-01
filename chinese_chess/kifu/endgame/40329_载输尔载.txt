@@ -1,0 +1,36 @@
+# FEN 1P1k2b2/4PP3/P3b4/4R4/4R3P/6B2/6p2/2p1BA3/3r1p3/4K4 r - - 0 1
+# 载输尔载
+# 赛事: 心武残编 0000-00-00
+# 共32着
+e6d6
+d1d6
+f2e1
+c2c1
+e5f5
+f1e1
+e0e1
+d6d1
+e1e0
+g3g2
+e2c4
+d1d0
+e0e1
+c1d1
+e1f1
+g2g1
+f1f2
+d0f0
+f2e2
+f0f5
+a7b7
+f5e5
+e2f2
+e5i5
+f8f9
+i5f5
+f2e2
+f5f9
+b7c7
+f9e9
+e8e9
+d9e9

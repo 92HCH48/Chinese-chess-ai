@@ -1,0 +1,25 @@
+# FEN C2k1a3/R3a4/b1c1b1r2/2p2N1rp/p4R3/cnP1CN3/4P4/n2AB4/4Ap3/3K2B2 r - - 0 1
+# 马封二线 底线横杀 04
+# 赛事: 中局大全 0000-00-00
+# 共21着
+a8d8
+d9d8
+f5d5
+c7d7
+d5d7
+e8d7
+e4d4
+d7e8
+f4d5
+e8d7
+d5b4
+d7e8
+b4c6
+d8d9
+c6b8
+d9e9
+d4d9
+e7c9
+b8d7
+e8d7
+d9d8

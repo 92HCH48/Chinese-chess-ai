@@ -1,0 +1,25 @@
+# FEN 3a1R3/3kaPP2/Pc2N1P2/9/9/9/4P4/B8/p2p1r3/4K4 r - - 0 1
+# 左落花
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共21着
+e7c6
+d8d7
+c6e5
+d7e7
+f8e8
+f1f9
+a7b7
+d9e8
+b7c7
+f9f6
+g8f8
+f6e6
+e3e4
+a1b1
+a2c4
+b1c1
+c4a2
+e8f9
+e0f0
+f9e8
+f0e0

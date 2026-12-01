@@ -1,0 +1,33 @@
+# FEN 2bark3/1P2a4/1P6b/9/9/9/4n4/2pp3R1/4KCp2/9 r - - 0 1
+# 北郭千岩
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共29着
+h2f2
+e3f5
+f1f5
+f9f8
+b8c8
+c2c1
+c8d8
+c1d1
+e1e0
+d2e2
+f2e2
+e9h9
+f5f0
+h9h0
+e2f2
+e8f7
+b7c7
+h0h3
+f2h2
+g1f1
+h2h3
+d1e1
+e0d0
+f1f0
+h3h0
+f0e0
+h0e0
+e1e0
+d0e0

@@ -1,0 +1,36 @@
+# FEN 3ak4/4a4/b1C1b4/9/6NRR/9/1p4p2/2pAB4/1c1KA4/4p1B2 r - - 0 1
+# 黾勉同心
+# 赛事: 心武残编 0000-00-00
+# 共32着
+i5i9
+e7g9
+c7c9
+a7c9
+i9g9
+e8f9
+g5f7
+e9e8
+f7d6
+e8d8
+g9g8
+d9e8
+g8e8
+f9e8
+d6b7
+b1b7
+e1f0
+b3c3
+h5c5
+b7d7
+d1e1
+c3d3
+c5c8
+d8d9
+c8c9
+d9d8
+c9c2
+g3f3
+c2c8
+d8d9
+c8e8
+f3e3

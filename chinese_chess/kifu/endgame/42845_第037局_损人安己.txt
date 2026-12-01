@@ -1,0 +1,19 @@
+# FEN CR3a3/3ka4/1R2b1P2/4C4/N1b6/9/6P2/4B1n2/2cpAp2r/4KAB1c r - - 0 1
+# 第037局 损人安己
+# 赛事: 适情雅趣 0000-00-00
+# 共15着
+b9b8
+d8d9
+b7d7
+e8d7
+b8b9
+e7c9
+b9c9
+d9d8
+a5b7
+d8e8
+c9e9
+e8f8
+g7g8
+f8f7
+b7d6

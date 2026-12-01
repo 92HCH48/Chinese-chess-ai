@@ -1,0 +1,21 @@
+# FEN 1rbk5/4P1r2/c3b3c/1nN1p4/4P4/2C5C/9/7RR/1n3p3/2p1K4 r - - 0 1
+# 二士入蜀 红胜
+# 赛事: 烂柯神机 0000-00-00
+# 共17着
+h2d2
+b1d2
+i2d2
+a7d7
+c4d4
+d7c7
+d4a4
+c7d7
+i4d4
+d7c7
+d4b4
+c7d7
+c6b8
+b9b8
+a4a8
+b8b9
+b4b9

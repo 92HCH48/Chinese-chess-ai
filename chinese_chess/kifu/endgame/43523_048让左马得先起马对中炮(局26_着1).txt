@@ -1,0 +1,45 @@
+# FEN rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/R1BAKABNR r - - 0 1
+# 048让左马得先起马对中炮(局26 着1)
+# 赛事: 韬略元机 0000-00-00
+# 共41着
+h0g2
+b7e7
+a0a1
+b9c7
+a1f1
+a9b9
+b2e2
+h9i7
+f1f7
+h7h5
+f7f5
+h5g5
+h2h7
+g5g2
+h7c7
+e7e3
+f0e1
+b9b7
+e0f0
+b7c7
+f5f9
+e9e8
+i0i2
+g2g1
+f9f4
+e3e5
+f4f8
+e8e9
+e2e6
+i9h9
+i2f2
+c7h7
+f8f9
+e9e8
+f2f8
+e8e7
+f9e9
+e7d7
+e9d9
+d7e7
+d9c9

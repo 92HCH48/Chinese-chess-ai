@@ -1,0 +1,31 @@
+# FEN 2ck5/4PR3/3rb4/3r2N1C/8C/2B6/4n4/4B3R/4p2c1/5K1p1 r - - 0 1
+# 决策九重
+# 赛事: 心武残编 0000-00-00
+# 共27着
+i6d6
+d7d6
+e8d8
+d6d8
+f8d8
+d9d8
+i2h2
+e3g2
+h2g2
+h1i1
+g2i2
+i1f1
+i2i0
+h0i0
+g6f8
+f1h1
+i5i8
+h1h8
+f8g6
+h8h3
+g6f4
+h3f3
+f4d3
+c9f9
+i8f8
+e1d1
+f0f1

@@ -1,0 +1,37 @@
+# FEN 2ck5/4PR3/3rb4/3r2NC1/8C/2P6/4n4/B3B3R/4p2c1/5K1p1 r - - 0 1
+# 小连车
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共33着
+h6d6
+d7d6
+e8d8
+d6d8
+f8d8
+d9d8
+i2h2
+e3g2
+h2g2
+h1i1
+g2i2
+i1f1
+i2i0
+h0i0
+i5e5
+c9f9
+g6f4
+e1d1
+f0e0
+i0h0
+f4g2
+h0g0
+e5b5
+f9i9
+g2i1
+i9i5
+i1g0
+i5e5
+e2g4
+f1f6
+g0f2
+d1c1
+e0e1

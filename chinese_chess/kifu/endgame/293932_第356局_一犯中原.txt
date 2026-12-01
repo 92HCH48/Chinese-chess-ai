@@ -1,0 +1,41 @@
+# FEN 4k1b2/3Pa4/b3r4/p2P5/9/2P1P1B2/1r2CR2P/4B4/3pp4/1c3K3 r - - 0 1
+# 第356局 一犯中原
+# 赛事: 渊深海阔
+# 共37着
+e3e7
+g9e7
+f3b3
+b0c0
+b3c3
+c0c1
+c3h3
+e1f1
+f0e0
+c1c3
+c4c5
+c3g3
+h3h1
+g3g1
+g4i2
+d1e1
+e0d0
+f1f0
+h1h0
+f0e0
+h0e0
+e1e0
+d0e0
+a7c5
+e4e5
+g1g8
+d8e8
+e9e8
+i3i4
+g8g9
+i4i5
+g9b9
+e5e6
+b9b6
+i5i6
+b6e6
+d6e6

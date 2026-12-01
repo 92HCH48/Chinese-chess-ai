@@ -43,6 +43,9 @@ def gen_one_game(time_ms, rng, max_plies=120):
             break
         lines.append(move_notation(board, move))
         board.make_move(move)
+        # 三次重复判和: 结束这一局, 不要生成无限循环的棋谱
+        if board.is_draw():
+            break
 
     return lines
 

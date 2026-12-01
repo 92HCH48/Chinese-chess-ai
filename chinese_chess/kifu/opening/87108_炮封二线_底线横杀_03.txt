@@ -1,0 +1,36 @@
+# FEN 2bk1a3/2P1a4/8b/p8/4pn1rC/1NR5R/Pc7/2n1B3C/2r1A4/c3KAB2 r - - 0 1
+# 炮封二线 底线横杀 03
+# 赛事: 中局大全 0000-00-00
+# 共32着
+c8d8
+d9d8
+b4c6
+d8d9
+c6b8
+d9e9
+c4c9
+e8d9
+b8d7
+e9e8
+d7f6
+e8f8
+i5f5
+h5f5
+f6d7
+f8e8
+c9c8
+e8e7
+i4i7
+f5f7
+i7f7
+e7f7
+d7e5
+f7e7
+e5g6
+e7d7
+g6f8
+d7e7
+f8d9
+e7d7
+d9f8
+d7e7

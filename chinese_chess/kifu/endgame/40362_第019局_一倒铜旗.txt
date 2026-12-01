@@ -1,0 +1,27 @@
+# FEN 3k2b2/2P2P3/4b4/2p5R/8R/6P1C/1c2p4/B2r4p/r4p3/2B1K4 r - - 0 1
+# 第019局 一倒铜旗
+# 赛事: 渊深海阔 0000-00-00
+# 共23着
+i5d5
+d2d5
+i6d6
+d9e9
+d6d5
+a1d1
+d5d9
+d1d9
+i4i9
+g9i7
+i9d9
+e3e2
+d9b9
+e9d9
+c0e2
+b3e3
+e2c0
+i2h2
+b9b8
+h2g2
+f8e8
+e3e8
+b8e8

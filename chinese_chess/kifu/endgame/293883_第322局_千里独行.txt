@@ -1,0 +1,37 @@
+# FEN 4k4/9/3aP3b/p8/9/6n2/2P3p2/4R4/3p1p3/4K4 r - - 0 1
+# 第322局 千里独行
+# 赛事: 渊深海阔
+# 共33着
+e2h2
+i7g9
+h2h9
+d1e1
+e0d0
+d7e8
+h9g9
+e8f9
+e7e8
+e9e8
+g9g4
+a6a5
+g4e4
+e8f8
+e4f4
+f8e8
+f4f9
+a5a4
+f9f4
+a4a3
+f4e4
+e8f8
+e4e3
+a3b3
+e3g3
+b3b2
+g3g2
+b2b1
+g2f2
+f8e8
+f2f1
+e1f1
+d0d1

@@ -1,0 +1,35 @@
+# FEN 4ka3/4aR2C/4b3b/p1R1P2N1/6p2/2P1n4/2r5P/4B4/1r2A4/c3KAB2 r - - 0 1
+# 底布纵断 同步横杀 01
+# 赛事: 中局大全 0000-00-00
+# 共31着
+i8i9
+i7g9
+f8f9
+e8f9
+h6g8
+e9d9
+g8e7
+d9e9
+e7g8
+e9d9
+c6c9
+d9d8
+i9i8
+f9e8
+g8e7
+e8f7
+c9c8
+d8d7
+c8c7
+d7d8
+e7f9
+d8e8
+e6e7
+e8f8
+e7f7
+f8e8
+c7e7
+g9e7
+f7f8
+e8f8
+f9h8

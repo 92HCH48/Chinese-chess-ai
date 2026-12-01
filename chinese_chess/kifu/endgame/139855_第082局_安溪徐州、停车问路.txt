@@ -1,0 +1,52 @@
+# FEN 4k4/N3a4/3ab4/9/9/7CR/4P4/5p2B/p3r4/3R1K3 r - - 0 1
+# 第082局 安溪徐州、停车问路
+# 赛事: 渊深海阔
+# 共48着
+i4i9
+e7g9
+i9g9
+e8f9
+g9g1
+e1g1
+d0d7
+g1h1
+h4g4
+f2f1
+f0e0
+f1e1
+e0d0
+f9e8
+d7d5
+h1h0
+g4g0
+h0h6
+g0g4
+h6h0
+g4g0
+h0h7
+g0g6
+h7h0
+g6g0
+h0h3
+g0g5
+h3e3
+g5e5
+e8d7
+e5e1
+e3e1
+d5d7
+e1e0
+d0d1
+a1b1
+d7d9
+e9e8
+a8c7
+e8f8
+i2g4
+b1c1
+d1d2
+e0d0
+d2e2
+d0d9
+c7d9
+f8f7

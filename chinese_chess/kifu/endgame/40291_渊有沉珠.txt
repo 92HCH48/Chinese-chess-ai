@@ -1,0 +1,33 @@
+# FEN 2b1ck1P1/4P4/4b4/9/9/8R/8R/4n3C/3r1r3/1p2KN3 r - - 0 1
+# 渊有沉珠
+# 赛事: 心武残编 0000-00-00
+# 共29着
+i3f3
+f1f3
+f0e2
+d1i1
+i2f2
+f3f2
+i4i1
+f2e2
+e0d0
+e2f2
+d0e0
+e7g5
+e8e9
+f9f8
+i1i8
+f8f7
+i8e8
+b0c0
+e9f9
+f2f1
+e8e5
+c9e7
+e5b5
+f7f8
+h9g9
+f1d1
+b5f5
+f8e8
+e0f0

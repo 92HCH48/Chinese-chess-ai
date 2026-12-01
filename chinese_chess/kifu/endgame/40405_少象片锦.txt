@@ -1,0 +1,31 @@
+# FEN 2nk3P1/4PP3/Pr6R/8R/9/4p3C/9/4B4/2pr1p2p/2B1KA3 r - - 0 1
+# 少象片锦
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共27着
+i6d6
+d1d6
+i7d7
+c9d7
+i4i8
+f1f0
+e0f0
+d6f6
+f0e0
+f6f8
+e8d8
+d9e9
+i8i9
+f8f9
+a7b7
+d7f8
+b7c7
+f8h7
+i9f9
+e9f9
+d8e8
+c1d1
+c7c8
+i1h1
+c8c9
+h1g1
+c9d9

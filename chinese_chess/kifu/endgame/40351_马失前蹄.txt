@@ -1,0 +1,37 @@
+# FEN 3k5/4an3/3Pb1P2/2p6/9/8R/8p/B8/2r6/3Kc1r2 r - - 0 1
+# 马失前蹄
+# 赛事: 心武残编 0000-00-00
+# 共33着
+i4i9
+f8h9
+i9h9
+e7g9
+h9g9
+e8f9
+g7f7
+c1c5
+g9g0
+c5d5
+d0e0
+d5d7
+g0g3
+i3i2
+g3g2
+i2i1
+g2e2
+d7d0
+e0e1
+d0d1
+e1e0
+i1h1
+f7e7
+h1g1
+e2f2
+d9e9
+f2b2
+g1f1
+b2b9
+d1d9
+b9d9
+e9d9
+e7d7

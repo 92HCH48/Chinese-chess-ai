@@ -1,0 +1,50 @@
+# FEN r4a3/9/3ak4/5PR2/6C2/9/1p7/3pp4/3pp4/5K3 r - - 0 1
+# 丰沛三杰
+# 赛事: 心武残编 0000-00-00
+# 共46着
+f6f7
+e7e8
+f7f8
+e8e9
+g6e6
+e9d9
+e6e9
+d9d8
+e9a9
+d7e8
+a9a4
+d8d7
+a4d4
+d7e7
+d4e4
+e7d7
+g5e5
+b3c3
+e5e2
+d2e2
+e4e2
+d7d8
+e2d2
+e8d7
+f8f9
+c3c2
+d2d4
+c2c1
+f9e9
+d8e8
+d4e4
+e8d8
+e4e3
+c1c0
+e3c3
+d8e8
+c3c0
+e8e9
+c0c4
+e9e8
+c4d4
+e8d8
+d4d3
+d1c1
+d3e3
+c1d1

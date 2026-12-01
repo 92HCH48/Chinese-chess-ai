@@ -1,0 +1,28 @@
+# FEN 3k2r2/1P3P3/9/9/9/P3R4/3p5/4B1c2/4pp2p/1pBK5 r - - 0 1
+# 五桂联芳
+# 赛事: 心武残编 0000-00-00
+# 共24着
+e4d4
+d9e9
+d4c4
+b0c0
+c4c0
+e1d1
+d0e0
+d3c3
+c0c3
+e9d9
+c3d3
+d9e9
+d3d1
+g2i2
+d1f1
+g9g0
+e0e1
+g0b0
+f1f2
+b0b8
+f2i2
+b8f8
+i2i1
+f8f2

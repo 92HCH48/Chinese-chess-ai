@@ -1,0 +1,33 @@
+# FEN rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/R1BAKAB1R r - - 0 1
+# 066让双马得先破斗巡河炮局(局37)
+# 赛事: 韬略元机 0000-00-00
+# 共29着
+h2h4
+h7h5
+b2e2
+b7e7
+h4a4
+h5a5
+a0b0
+b9c7
+i0h0
+h9i7
+h0h5
+a9b9
+b0b9
+c7b9
+h5d5
+b9a7
+a4c4
+a5c5
+e2e6
+d9e8
+d0e1
+a7b9
+e0d0
+b9c7
+d5d7
+i9h9
+c4b4
+c5b5
+d7c7

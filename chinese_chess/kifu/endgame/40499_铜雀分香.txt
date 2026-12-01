@@ -1,0 +1,44 @@
+# FEN 2b6/1P1Pak3/3a5/4p1P2/r8/9/7RC/1p2B4/4pp3/p2K5 r - - 0 1
+# 铜雀分香
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共40着
+h3f3
+e8f7
+f3f7
+f8f7
+g6f6
+f7e7
+i3e3
+a5e5
+f6e6
+e7f7
+e6f6
+f7f8
+e3f3
+e5f5
+f6f7
+f8f9
+f7f8
+f9e9
+f8f9
+f5f9
+f3a3
+d7e8
+a3a8
+e1e0
+d0d1
+f1e1
+d1e1
+e8d9
+d8d9
+e9d9
+a8a9
+d9d8
+a9f9
+e0f0
+f9f2
+b2b1
+f2f1
+b1b0
+e2c4
+d8d7

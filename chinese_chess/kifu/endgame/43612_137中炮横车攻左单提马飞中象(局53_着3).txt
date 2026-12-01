@@ -1,0 +1,42 @@
+# 137中炮横车攻左单提马飞中象(局53 着3)
+# 赛事: 韬略元机 0000-00-00
+# 共39着
+h2e2
+b9c7
+h0g2
+h9i7
+i0i1
+c9e7
+i1d1
+d9e8
+b0c2
+a9d9
+a0a1
+d9d1
+a1d1
+i6i5
+e3e4
+i9h9
+e4e5
+e6e5
+c2e3
+h7f7
+e3c4
+c6c5
+c4e5
+c7d9
+d1d7
+h9h7
+d7b7
+d9c7
+b7c7
+e9d9
+c7d7
+d9e9
+d7a7
+e9d9
+a7a9
+d9d8
+e5c6
+d8d7
+a9a7

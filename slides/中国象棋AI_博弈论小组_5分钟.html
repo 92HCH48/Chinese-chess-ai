@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="und">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>定盘星 CALIBER</title>
+<style>
+:root {
+  --bg: #ffffff;
+  --surface: #f4f4f5;
+  --text: #18181b;
+  --muted: #71717a;
+  --accent: #2563eb;
+  --heading-font: 'Helvetica Neue', Helvetica, Arial, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  --body-font: 'Helvetica Neue', Helvetica, Arial, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; background: var(--bg); color: var(--text); font-family: var(--body-font); }
+body { overflow: hidden; }
+#stage { position: relative; width: 100vw; height: 100vh; display: grid; place-items: center; }
+.slide {
+  display: none;
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  padding: 6vmin 8vmin;
+  flex-direction: column;
+  /* Optically centred: a bottom bias lifts the block above true centre, which
+     keeps a three-bullet slide from floating and a six-bullet one from
+     drifting down. */
+  justify-content: center;
+  padding-bottom: 12vmin;
+  gap: 2.4vmin;
+}
+.slide.current { display: flex; }
+h1, h2 { font-family: var(--heading-font); font-weight: 700; margin: 0; line-height: 1.15; letter-spacing: -0.01em; }
+h1 { font-size: 6.4vmin; }
+h2 { font-size: 5.2vmin; }
+.subtitle { font-size: 3.2vmin; color: var(--muted); margin: 0; }
+.author { font-size: 2.6vmin; color: var(--muted); margin: 0; }
+ul { margin: 0; padding-left: 3.4vmin; display: flex; flex-direction: column; gap: 1.8vmin; }
+li { font-size: 3.4vmin; line-height: 1.4; }
+li::marker { color: var(--accent); }
+code { background: var(--surface); padding: 0.1em 0.35em; border-radius: 0.25em; font-size: 0.9em; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+figure { margin: 0; display: flex; flex-direction: column; gap: 1.4vmin; align-items: center; min-height: 0; }
+figure img { max-width: 100%; max-height: 62vmin; object-fit: contain; }
+figcaption { font-size: 2.4vmin; color: var(--muted); text-align: center; }
+.slide--bullets h2 { margin-bottom: 1.2vmin; }
+.slide--bullets ul, .slide--bullets .subtitle { max-width: 82%; }
+.slide--title h1 { font-size: 8vmin; }
+.slide--section h2 { font-size: 7vmin; color: var(--accent); }
+.slide--section::after { content: ''; display: block; width: 14vmin; height: 0.7vmin; background: var(--accent); }
+blockquote { margin: 0; font-family: var(--heading-font); font-size: 4.6vmin; line-height: 1.35; border-left: 0.8vmin solid var(--accent); padding-left: 3vmin; }
+.rule { width: 12vmin; height: 0.6vmin; background: var(--accent); }
+#chrome { position: fixed; right: 2.4vmin; bottom: 2vmin; font-size: 2vmin; color: var(--muted); font-family: var(--body-font); }
+#progress { position: fixed; left: 0; bottom: 0; height: 0.5vmin; background: var(--accent); transition: width 160ms ease; }
+#notes {
+  display: none; position: fixed; left: 0; right: 0; bottom: 0; max-height: 34vh; overflow: auto;
+  padding: 2.4vmin 3vmin; background: var(--surface); color: var(--text);
+  font-size: 2.2vmin; line-height: 1.5; white-space: pre-wrap; border-top: 0.3vmin solid var(--accent);
+}
+body.notes-open #notes { display: block; }
+#help { position: fixed; left: 2.4vmin; bottom: 2vmin; font-size: 1.9vmin; color: var(--muted); }
+@media print {
+  @page { size: 297mm 167mm; margin: 0; }
+  body { overflow: visible; }
+  #stage { display: block; width: auto; height: auto; }
+  .slide, .slide.current { display: flex !important; width: 297mm; height: 167mm; break-after: page; }
+  #chrome, #progress, #notes, #help { display: none !important; }
+}</style>
+</head>
+<body>
+<div id="stage"><section class="slide slide--title" data-index="0"><h1>定盘星 CALIBER</h1><p class="subtitle">中国象棋人机对弈引擎 · 5 分钟 · 博弈论小组 · 博弈论小组</p><div class="rule"></div></section>
+<section class="slide slide--section" data-index="1" data-notes="0:04–0:06（2 秒）
+过渡词：“先用 24 秒把系统构成和主线讲清楚。”"><h2>一 · 实现方案总览</h2><p class="subtitle">24 秒 · 系统构成、技术路线、完成程度</p></section>
+<section class="slide slide--bullets" data-index="2" data-notes="0:06–0:28（22 秒）
+
+开场定调（8 秒）：“象棋是两人零和、完全信息博弈，标准解法就是极大极小搜索。完整算不下去，真正干活的是 α-β 剪枝。”
+
+中间 10 秒：一口气点完五层，只说“五层均已打通，其中数据层是这轮才真正用起来的”。
+最后 4 秒：念“主线”，接下句：“但这条主线只解释一半。”
+
+——被问再答——
+· 规则层还有：Zobrist 增量哈希、非法着法过滤
+· 搜索层还有：静态搜索（quiescence）、killer/history、迭代加深
+· 评估层还有：过河兵奖励（残局加权）、车占道、马活动度、入侵压力
+· 四种模式：纯搜索 / 纯网络 / 混合智能 / GPU混合；三档：入门 / 进阶 / 大师
+· 规模：约 30 个模块，16 项自动化测试（含 perft 逐层校验）"><h2>零和博弈的五层解法：深度换棋力</h2><ul><li><strong>规则层</strong>：着法生成 · 合法性 · 飞将 · 重复判和</li><li><strong>搜索层</strong>：negamax + α-β + PVS + 置换表 + 空着裁剪 + LMR</li><li><strong>评估层</strong>：子力 + 位置表 + 机动性 + 将帅安全 + 分阶段</li><li><strong>对弈层</strong>：4 种模式 × 3 档难度，实时显示 深度 / 节点 / 耗时</li><li><strong>数据层</strong>：1,095 局棋谱 → 开局库 / 策略网 / 排局测试集</li><li><strong>主线</strong>：α-β 压到可算 → 剪枝靠排序 → 棋力靠深度 → 深度靠 nps</li></ul></section>
+<section class="slide slide--section" data-index="3" data-notes="0:28–0:30（2 秒）
+过渡词：“下面直接看东西。”"><h2>二 · 演示、实现与关键发现</h2><p class="subtitle">178 秒 · 演示 → 实现与代码 → 三个发现 → 负结果</p></section>
+<section class="slide slide--bullets" data-index="4" data-notes="0:30–0:52（22 秒）——说话要少，让画面说话
+
+操作（提前练两遍）：双击启动 → “新局” → 难度「进阶」、模式「纯搜索」→ 走一步 → 指右下角。
+
+口播（约 14 秒）：“四种模式、三个难度。入门档不是把搜索调浅，而是额外加 35% 概率故意走软手——对手真会失误，初学者才有赢面，这是博弈设计。”
+
+【深度口径】大师档上限：纯搜索 5 / 混合 8 / GPU混合 8。要展示 8 层就用「混合 / 大师」+ 中局或残局局面，别拿 GPU混合 开局（它只到 6 层，屏幕会打脸）。"><h2>演示：五个看点</h2><ul><li><strong>实时对弈</strong>：双击 <code>启动象棋.bat</code> → 新局，右侧实时显示 深度 / 节点 / 耗时</li><li><strong>难度梯度</strong>：大师档深度上限 <strong>8 层</strong>；入门档另加 35% 概率软手</li><li><strong>残局库</strong>：一键载入 4 个经典残局，演示收尾能力</li><li><strong>开局库</strong>：开局前 12 手直接出库，不消耗搜索时间</li><li><strong>模式对比</strong>：同一局面切“纯搜索 / 混合”，看深度与耗时的差异</li></ul></section>
+<section class="slide slide--bullets" data-index="5" data-notes="0:52–1:14（22 秒）
+
+三条，每条约 7 秒：
+① “搜索里最热的函数是攻击判断，每节点调六次多。它原来每次都要全盘扫 90 格找将；改成走子悔子时增量维护王位，这个开销就没了。”
+② “第二处是把热路径上的字符串操作换成预计算表。”
+③ “最关键的是第三条规矩：语义等价改动，节点数必须一个不差。”
+
+第 4 条一句话带过，数字下一页展开。"><h2>关键实现：两处搜索提速</h2><ul><li><strong>王位增量缓存</strong>：<code>is_attacked</code> 每节点扫 90 格找将 → 改为走子时增量维护</li><li><strong>热路径去字符串化</strong>：<code>side_of()</code>、<code>t.lower()</code> 换成预计算表</li><li><strong>裁决标准</strong>：语义等价改动要<strong>节点数完全一致</strong>；改语义的要<strong>对局验证</strong></li><li><strong>结果</strong>：两项合计 <strong>1.36× nps</strong>，常用档位各多搜一层</li></ul></section>
+<section class="slide slide--image" data-index="6" data-notes="1:14–1:28（14 秒）——图页，只讲两句话，不要念代码
+
+口播：“我们的底气从哪来？第一个就是 perft。它从开局逐层数合法着法总数，这串数字是象棋界的公认值，不是我们自己定的。我们逐位对得上——这就是改动着法生成时的硬门槛。”
+
+如果被问“这段代码在干么”：递归 make_move / undo_move，把每一层所有合法着法的数量加起来，最后和 KNOWN 里硬编码的公认值断言比较。
+
+【可引用】真实文件：tests/test_board.py；depth 4 需设 CHESS_PERFT_DEEP=1 才跑（约 15 秒）。"><h2>perft：为什么我们敢说着法生成是对的</h2><figure><img src="images/code_perft.png" alt="外部标准，不是自造指标 —— 1~4 层：44 / 1,920 / 79,666 / 3,290,240，逐位吻合"><figcaption>外部标准，不是自造指标 —— 1~4 层：44 / 1,920 / 79,666 / 3,290,240，逐位吻合</figcaption></figure></section>
+<section class="slide slide--image" data-index="7" data-notes="1:30–1:46（16 秒）——图页
+
+口播：“第二个外部标准是古谱排局。1,094 道题，题目是古人出的，每题自带正解着法。我们把它做成一条可复现的命令：`python bench_endgame.py`。”
+
+指屏幕：“这一屏就是真实输出。纯搜索大师 37.5%，混合也是 37.5%——加了网络，一个点没动。纯网络单独只有 10%，随机是 2%。”
+
+【口径】37.5% 是保守下界：同题可能还有别的首着也能赢（判错），古谱里也混着少量“红先和”。
+【可引用】`--sample 120 --time-ms 400`；全量用 `--all`。基线：search-normal=31.7 search-hard=37.5 hybrid-hard=37.5 net=10.0"><h2>排局测试：1,094 道古谱，一条命令复现</h2><figure><img src="images/term_bench.png" alt="纯搜索 37.5%、混合 37.5%、纯网络 10% —— 差异不在网络"><figcaption>纯搜索 37.5%、混合 37.5%、纯网络 10% —— 差异不在网络</figcaption></figure></section>
+<section class="slide slide--bullets" data-index="8" data-notes="1:46–2:04（18 秒）——念快一点
+
+口播：“剩下这五个数字，就是我们所有结论的地基。”
+
+重点念两个：
+· “1.26 倍，前提是节点数完全不变——否则提速没有意义。”
+· “攻击判断单函数 1.70 倍，我们拿 12.4 万次穷举做对比，零差异。”
+
+【深度口径，被问必答】两个数字别混：上限 8 层（混合 / GPU混合 的大师档）；2500ms 短预算下实际只到 5 层，纯搜索档位上限就是 5。放开到 12 层，中局实测 11 层。
+【不要提】“多少 Elo”——没有外部对标。"><h2>验证：内部 A/B 与体感</h2><ul><li><strong>王位缓存</strong>：搜索 <strong>1.26×</strong>，节点数、着法、分数<strong>完全不变</strong></li><li><strong>攻击判断</strong>：单函数 <strong>1.70×</strong>，12.4 万次穷举对比 <strong>0 差异</strong></li><li><strong>效率</strong>：nps 20.0k → <strong>27.3k</strong>；深度上限 <strong>8 层</strong>（不封顶中局 11 层）</li><li><strong>体感</strong>：混合/大师 开局第一步 <strong>107 秒 → 66 秒</strong></li></ul></section>
+<section class="slide slide--image" data-index="9" data-notes="2:04–2:26（22 秒）——这是第一个“反直觉”发现，语气要平
+
+口播：“我们本来以为网络是主要亮点，结果测下来不是。”
+
+指着图：“前三个模式几乎一模一样：37.5、37.5、36.7。纯网络单独跑只有 10%——随机是 2%。”
+
+补一句（有分量）：“等时间对局里，纯网络对纯搜索是 0 胜 10 负。所以四个模式的差别全在深度上限和时间预算，不在网络。我们用自己的数据，把‘训了棋谱所以更强’这个卖点否掉了。”
+
+⚠️ 不要说网络“没用”。准确说法：在当前数据量和目标表示下，它对棋力的贡献在噪声范围内。"><h2>发现一：加不加网络，排局命中率没区别</h2><figure><img src="images/chart_bench.png" alt="三个模式 36.7~37.5%，纯网络 10%（随机 2%）"><figcaption>三个模式 36.7~37.5%，纯网络 10%（随机 2%）</figcaption></figure></section>
+<section class="slide slide--image" data-index="10" data-notes="2:26–2:50（24 秒）——全场最硬的一个对比，建议停一拍再说
+
+口播：“为了搞清楚网络差在哪，我们做了两组对照。”
+
+指左边到中间：“第一组，只修数据管线、一点架构都不换：同一个排局指标从 6.2% 涨到 20.9%，三点四倍。”
+
+指右边：“第二组换成本卷积网络，同一份数据、同样 60 轮：21.4%。多个半个百分点，1,094 道题里只差 5 道，是噪声。而卷积训练慢 2.7 倍、推理慢 4.9 倍。”
+
+收尾：“结论很清楚：杠杆在数据，不在结构。”
+
+【为什么加参数也没用】39 万参数 / 5.3 万局面 = 7.4 倍过参数化；更根本是 90 路“目标格”本身有歧义——同一格可能 1~8 种走法，结构上区分不了。下一步是 90×90 from-to。"><h2>发现二：修数据 3.4 倍，换架构 0.5 个点</h2><figure><img src="images/chart_arch.png" alt="同数据同轮数：全连接 20.9% → 卷积 21.4%，差 5 题 / 1094"><figcaption>同数据同轮数：全连接 20.9% → 卷积 21.4%，差 5 题 / 1094</figcaption></figure></section>
+<section class="slide slide--image" data-index="11" data-notes="2:50–3:08（18 秒）——发现过程的那张表，重点在“只看一行”
+
+口播：“这个发现用户能直接感受到：必胜的棋，它赢不下来。车兵对士象全，理论上必胜，它走了一百手没赢。”
+
+指表：“我们把两个嫌疑拆开——深度不够，还是网络捣乱？保持 6 层不变，只切网络权重：关掉网络 24 手就赢，启用网络 100 手赢不下来。”
+
+指结论条：“所以根因不是深度，是网络的排序偏置经后期着法削减（LMR），把真正的赢法裁掉了。”
+
+⚠️ 说法要准：不是“网络错了”，是“它的先验来自错误的局面分布”——它是用大师棋谱训的，几乎全是开局中局。"><h2>发现三：必胜的棋为什么赢不下来</h2><figure><img src="images/table_matrix.png" alt="根因：网络用大师棋谱训成，残局里没有「怎么赢」的概念"><figcaption>根因：网络用大师棋谱训成，残局里没有「怎么赢」的概念</figcaption></figure></section>
+<section class="slide slide--image" data-index="12" data-notes="3:08–3:28（20 秒）——代码页，只讲结构不讲语法
+
+口播：“修复一共就两处。”
+
+指上半屏：“第一处是个判定：数盘面总子数，超过 14 子才认为网络还有参考价值，否则直接判为不可用。”
+
+指高亮那行：“第二处是在着法排序入口提前返回：如果深度超了、或者网络在当前局面被判为不可用，就走纯 CPU 的父类排序。”
+
+收尾：“一百手赢不下来变成二十四手取胜，而开局照旧用网络，着法不变。”
+
+【可引用】真实文件与行号：ai.py 的 _net_useful()；player.py:137 与 gpu_player.py:154 的门控行。两处逻辑完全一致。"><h2>修复只有一处判定 + 一处提前返回</h2><figure><img src="images/code_netgate.png" alt="盘面简化到 14 子以内即关闭网络干预；开局仍用网络，着法不变"><figcaption>盘面简化到 14 子以内即关闭网络干预；开局仍用网络，着法不变</figcaption></figure></section>
+<section class="slide slide--image" data-index="13" data-notes="3:28–3:40（12 秒）——图页，坦白局
+
+口播：“第三个负结果得说清楚：GPU 其实没用上。机器上有 RTX 5070，但 torch 装的是 CPU-only 构建，选设备时返回的是 cpu。”
+
+补一句（很关键）：“不过装上也不会更强：这个网络只有两层、单次推理 46 微秒，GPU 对推理速度没有可测收益；而且它连速度都帮不上——torch 在 CPU 上还比 numpy 慢 1.23 倍。”
+
+【可引用】`python check_gpu.py` 一条命令复现这份报告。"><h2>负结果之一：GPU 其实没用上</h2><figure><img src="images/term_gpu.png" alt="torch 是 CPU-only 构建；装 CUDA 也只影响速度，不影响棋力"><figcaption>torch 是 CPU-only 构建；装 CUDA 也只影响速度，不影响棋力</figcaption></figure></section>
+<section class="slide slide--bullets" data-index="14" data-notes="3:40–3:54（14 秒）——语气笃定，不要辩解
+
+口播：“另外两件没做成的、和一件不知道的。”
+
+① “期望窗口实测能省 40% 节点，但根节点有个分数口径问题会把搜索带偏，我把它回退了、没用上。”
+② “冷启动续训会毁模型——合法命中从 0.683 掉到 0.368，现在改成默认中止。”
+③ “还有一件事我们不知道：自己绝对多强，因为没有外部对标。”
+
+【提前备好】为什么 40% 不修：“根节点有一段分数修正是每个根着法搜完之后才加的，却被当成了下一轮剪枝的边界，需要重构成统一口径——已定位，没做完。”"><h2>边界与负结果：还有三条没做成的</h2><ul><li><strong>期望窗口</strong>：实测<strong>节点 −40%</strong>，但被根节点分数口径污染，<strong>已回退未启用</strong></li><li><strong>冷启动续训</strong>会毁模型（合法命中 0.683 → 0.368），现改为<strong>默认中止</strong></li><li><strong>绝对棋力无外部对标</strong>：下一步与参照引擎打一场，才能给出真实定位</li></ul></section>
+<section class="slide slide--section" data-index="15" data-notes="3:54–3:56（2 秒）
+过渡词：“最后收一下。”"><h2>三 · 结论与分工</h2><p class="subtitle">22 秒 · 结论、分工、下一步</p></section>
+<section class="slide slide--bullets" data-index="16" data-notes="3:56–4:18（22 秒）
+
+三段，各约 7 秒：
+1. 结论：“我们做的不是一个只能跑的 demo，而是一个每一步都能被数字裁决的系统。棋力说不上强，但每个结论都有数。”
+2. 最大收获 + 分工：“这轮最大的收获不是棋力，是一个判断——瓶颈在数据和题目表示。分工四个人按层分：规则与搜索、评估与残局、数据与学习、界面与验证。”
+   【必改】这句里的分工要换成真实姓名。
+3. 后续：“三件事：省下那 40% 节点；给评估补残局项、用排局当回归集；改目标表示，并跟参照引擎打一场。”
+
+收尾句（背下来）：“总结一句：我们把‘棋力’这个很虚的词，拆成了 nps、节点数、胜率、排局命中率四个可以被测量的东西。”
+
+留 42 秒缓冲（比前几版宽）：若超时，先删第 11 页“下一步 3”，再删第 8 页“体感”那条。"><h2>结论、分工与下一步</h2><ul><li><strong>结论</strong>：一个可解释、可验证的完整对弈系统；每个结论都有可复现数字</li><li><strong>最大收获</strong>：瓶颈在<strong>数据与目标表示</strong>，不在网络结构或算力</li><li><strong>分工</strong>：① 规则与搜索 ② 评估与残局 ③ 数据与棋谱 ④ 界面、验证与演示</li><li><strong>下一步 1</strong>：清根节点分数口径 → 启用期望窗口（节点 −40%）</li><li><strong>下一步 2</strong>：评估补“逼将到边”；排局当回归集（37.5% 基线）</li><li><strong>下一步 3</strong>：目标改 90×90 from-to；与参照引擎打一场拿到真实定位</li></ul></section></div>
+<div id="progress"></div>
+<div id="chrome"></div>
+<div id="help">← → navigate · S notes · F fullscreen · Ctrl+P to PDF</div>
+<div id="notes"></div>
+<script>
+(function () {
+  var slides = Array.prototype.slice.call(document.querySelectorAll('.slide'));
+  var counter = document.getElementById('chrome');
+  var progress = document.getElementById('progress');
+  var notes = document.getElementById('notes');
+  var current = 0;
+  function show(next) {
+    current = Math.max(0, Math.min(slides.length - 1, next));
+    slides.forEach(function (slide, index) { slide.classList.toggle('current', index === current); });
+    counter.textContent = (current + 1) + ' / ' + slides.length;
+    progress.style.width = ((current + 1) / slides.length * 100) + '%';
+    notes.textContent = slides[current].getAttribute('data-notes') || '';
+    if (location.hash !== '#' + (current + 1)) history.replaceState(null, '', '#' + (current + 1));
+  }
+  document.addEventListener('keydown', function (event) {
+    if (event.key === 'ArrowRight' || event.key === 'PageDown' || event.key === ' ') { show(current + 1); event.preventDefault(); }
+    else if (event.key === 'ArrowLeft' || event.key === 'PageUp') { show(current - 1); event.preventDefault(); }
+    else if (event.key === 'Home') { show(0); }
+    else if (event.key === 'End') { show(slides.length - 1); }
+    else if (event.key === 's' || event.key === 'S') { document.body.classList.toggle('notes-open'); }
+    else if (event.key === 'f' || event.key === 'F') { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen(); }
+  });
+  document.addEventListener('click', function (event) { show(current + (event.clientX < window.innerWidth / 3 ? -1 : 1)); });
+  show(parseInt((location.hash || '#1').slice(1), 10) - 1 || 0);
+})();</script>
+</body>
+</html>

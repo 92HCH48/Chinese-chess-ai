@@ -1,0 +1,25 @@
+# FEN 4k3c/3r5/4bnRPR/8p/6p2/8P/9/4B4/3pp4/5K1p1 r - - 0 1
+# 第239局 长坂救主
+# 赛事: 渊深海阔
+# 共21着
+i7i9
+e7g9
+i9g9
+f7g9
+g7g9
+e9e8
+g9g8
+e8e9
+g8d8
+g5g4
+d8d3
+g4f4
+h7h8
+d1d0
+d3d0
+f4f3
+d0e0
+h0g0
+e2g0
+e1e0
+f0f1

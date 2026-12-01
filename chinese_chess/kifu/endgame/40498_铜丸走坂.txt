@@ -1,0 +1,46 @@
+# FEN 3c1kb2/3PP2P1/1c7/9/1N7/4p4/4P3R/5r2R/3p1r3/p3K2pC r - - 0 1
+# 铜丸走坂
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共42着
+i2f2
+e4f4
+f2f4
+f1f4
+i3i7
+h0i0
+e8e9
+f9e9
+d8d9
+e9f9
+d9e9
+f9e9
+i7b7
+f4f1
+b7b9
+e9e8
+b5c7
+e8e7
+b9e9
+e7d7
+e9d9
+d7e7
+c7d5
+e7e8
+d5f6
+f1f6
+d9d1
+f6f3
+e3e4
+f3e3
+d1e1
+e3h3
+e1e2
+h3h8
+e4e5
+h8h7
+e5e6
+h7g7
+e6f6
+g7e7
+e2e7
+g9e7

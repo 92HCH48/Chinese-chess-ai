@@ -1,0 +1,48 @@
+# FEN rnbakabnr/9/1c5c1/p1p1p1p1p/9/2P6/P3P1P1P/1C5C1/9/RNBAKABNR r - - 0 1
+# 004让双先争先之法(局2 着2)
+# 赛事: 韬略元机 0000-00-00
+# 共44着
+g3g4
+g6g5
+g4g5
+g9e7
+g5f5
+h9g7
+f5f6
+g7h5
+h2h7
+b7h7
+f6e6
+i9g9
+h0i2
+b9c7
+b2e2
+a9b9
+b0c2
+g9g4
+c0a2
+b9b3
+e6e7
+c9e7
+e2e7
+g4g2
+g0e2
+c7e6
+a2c0
+b3c3
+a0a2
+g2h2
+a2b2
+h5g3
+i0g0
+g3i2
+b2b8
+h2h1
+f0e1
+i2g1
+e0f0
+h7g7
+g0i0
+g7f7
+b8f8
+e6g5

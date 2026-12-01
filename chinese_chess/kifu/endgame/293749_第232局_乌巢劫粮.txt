@@ -1,0 +1,31 @@
+# FEN 3k2b2/4PP3/4b4/9/9/4R1p2/4R4/4BA3/1p1r1p3/4K4 r - - 0 1
+# 第232局 乌巢劫粮
+# 赛事: 渊深海阔
+# 共27着
+e4d4
+d1d4
+f2e1
+b1c1
+e3f3
+c1d1
+f3f1
+d4b4
+e1d0
+d1d0
+e0f0
+d0e0
+f0e0
+b4b0
+e0e1
+b0b1
+e1e0
+b1f1
+e2g4
+f1f4
+g4i2
+f4e4
+e0f0
+e4e2
+f0f1
+e7g5
+i2g0

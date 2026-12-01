@@ -1,0 +1,31 @@
+# FEN rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/R1BAKABNR r - - 0 1
+# 060让左马得先破列手炮夹马局(局32)
+# 赛事: 韬略元机 0000-00-00
+# 共27着
+h2e2
+b7e7
+h0g2
+b9c7
+i0h0
+h9g7
+b2b4
+e6e5
+h0h7
+e7h7
+e2e5
+e9e8
+a0a1
+g7h9
+a1h1
+h7f7
+h1h8
+e8e7
+h8d8
+f7f6
+d8d6
+f6f8
+b4e4
+e7f7
+d6d7
+c9e7
+d7e7

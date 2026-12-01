@@ -1,0 +1,25 @@
+# FEN 5CbcN/2PPak2n/5aR1R/4p1p2/5Pc2/6N2/9/9/r3p2r1/5K3 r - - 0 1
+# 匹马突围 红胜
+# 赛事: 烂柯神机 0000-00-00
+# 共21着
+g7f7
+e8f7
+i7f7
+f8f7
+f5f6
+f7e7
+f6e6
+e7d7
+e6d6
+d7e7
+d6d7
+e7d7
+g4e5
+d7e7
+e5g6
+e7d7
+f9d9
+h9d9
+g6e5
+d7e7
+i9g8

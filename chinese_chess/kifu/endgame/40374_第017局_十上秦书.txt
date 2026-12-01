@@ -1,0 +1,34 @@
+# FEN 3c1k3/3PP4/b4r3/9/2n3b2/2P2rP1C/7R1/3p5/4p4/2BK2B1R r - - 0 1
+# 第017局 十上秦书
+# 赛事: 渊深海阔 0000-00-00
+# 共30着
+i4f4
+f7h7
+e8e9
+f9e9
+d8d9
+e9d9
+h3d3
+d9e9
+d3e3
+h7e7
+i0i9
+e9e8
+e3e7
+g5e7
+i9d9
+c5e4
+f4f1
+d2d1
+d9d1
+e1d1
+d0d1
+e4f2
+d1d0
+f2g4
+f1e1
+g4e3
+c0e2
+e3d5
+e2g4
+e8f8

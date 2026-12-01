@@ -31,11 +31,19 @@ class TorchConvPolicyValueNet(nn.Module):
         )
 
     def forward(self, x):
-        """x: numpy (B,15,10,9) 或 torch tensor"""
+        """x: numpy (B,15,10,9) 或 torch tensor -> (logits (B,90), value (B,))
+
+        返回 **logits**, 不是概率: CrossEntropyLoss 需要 logits。以前先 softmax
+        再送进 CrossEntropyLoss, 等于做了两次 softmax(梯度只有正确值的 2.8%)。
+        要概率请用 predict()。
+        """
         if isinstance(x, np.ndarray):
             x = torch.from_numpy(x).float()
         if x.dim() == 3:
             x = x.unsqueeze(0)
+        if x.dim() == 2:
+            # 传进来的是展平样本 (B,1350) -> 还原成 (B,15,10,9)
+            x = x.reshape(x.size(0), 15, 10, 9)
         # (B,15,10,9) -> (B,15,10,9) 已经是 channels-first
         x = x.to(next(self.parameters()).device)
 
@@ -44,15 +52,15 @@ class TorchConvPolicyValueNet(nn.Module):
         h = torch.relu(self.conv3(h))
 
         flat = h.reshape(h.size(0), -1)
-        policy = torch.softmax(self.policy_head(flat), dim=1)
-        value = self.value_head(flat).squeeze(1)
-        return policy, value
+        return self.policy_head(flat), self.value_head(flat).squeeze(1)
 
     def predict(self, x):
+        """与 numpy 版接口一致: 输入单个样本, 返回 (probs(90,), float)。"""
         self.eval()
         with torch.no_grad():
-            policy, value = self.forward(x)
-        return policy.cpu().numpy(), value.cpu().numpy()
+            logits, value = self.forward(x)
+            probs = torch.softmax(logits, dim=1)
+        return probs[0].cpu().numpy(), float(value.reshape(-1)[0])
 
     def loss_and_grads(self, x, p_target, v_target, policy_weight=1.0, value_weight=1.0):
         self.train()

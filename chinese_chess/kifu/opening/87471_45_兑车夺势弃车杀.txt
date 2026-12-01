@@ -1,0 +1,17 @@
+# FEN C1baka3/4n2c1/2n5r/1R2p3p/2bc2p2/3N5/P3P1P1P/2C3N2/9/2BAKAB2 r - - 0 1
+# 45 兑车夺势弃车杀
+# 赛事: 中局大全 0000-00-00
+# 共13着
+d4b3
+c5e7
+b6d6
+i7f7
+b3c5
+e7g9
+d6d7
+f7f2
+c0e2
+d5d2
+d7d9
+c7d9
+c5d7

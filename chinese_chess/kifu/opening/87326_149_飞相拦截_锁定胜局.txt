@@ -1,0 +1,40 @@
+# FEN CRbak4/3Ra2r1/3cb1n2/p3p1p1p/9/6PC1/P3P3P/2rcB1N2/9/2BAK4 r - - 0 1
+# 149 飞相拦截 锁定胜局
+# 赛事: 中局大全 1975-00-00
+# 红方: 于红木   黑方: 蒋志梁   结果: 红胜
+# 共35着
+e2c4
+e9f9
+a9c9
+f9f8
+c9c2
+d2d8
+b9b8
+d7d3
+b8d8
+d3i3
+c2f2
+f8f9
+g2f4
+f9e9
+f4g6
+e7g5
+f2b2
+e9f9
+d8d5
+h8h4
+d5f5
+e8f7
+f5f7
+f9e9
+f7g7
+h4g4
+g6e7
+g4g0
+e0e1
+g0g1
+e1e0
+e9e8
+e7c8
+g1g0
+e0e1

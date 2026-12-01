@@ -1,0 +1,45 @@
+# FEN 3ak4/1c2aPPP1/9/9/9/9/9/9/4p4/5K3 r - - 0 1
+# 第477局 三仙炼丹
+# 赛事: 适情雅趣 0000-00-00
+# 共41着
+h8i8
+e8f7
+i8h8
+d9e8
+h8i8
+e9d9
+i8h8
+d9d8
+g8g9
+d8d9
+f8g8
+d9d8
+g9h9
+d8d7
+h9g9
+d7e7
+g9h9
+e8d7
+h9g9
+f7e8
+g9h9
+b8b5
+h9g9
+b5f5
+g8f8
+e7f7
+h8g8
+f5f1
+g9h9
+e1e0
+f0e0
+f1b1
+h9g9
+b1b9
+g9f9
+e8f9
+f8f9
+d7e8
+g8g9
+f7f8
+e0e1

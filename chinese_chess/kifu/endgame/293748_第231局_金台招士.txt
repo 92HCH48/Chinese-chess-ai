@@ -1,0 +1,32 @@
+# FEN 3k5/4PP3/1P2b4/p8/6b2/P5R2/4R4/2p1BA1p1/3r1p3/4K1B2 r - - 0 1
+# 第231局 金台招士
+# 赛事: 渊深海阔
+# 共28着
+g4d4
+d1d4
+f2e1
+c2c1
+e3e4
+d4d3
+e4e3
+f1e1
+e0e1
+c1d1
+e1e0
+d1d0
+e0f0
+d3e3
+f0f1
+e3f3
+f1e1
+f3i3
+e2g4
+i3e3
+g0e2
+e3d3
+e1f1
+d3f3
+f1e1
+f3f8
+e8f8
+d9d8

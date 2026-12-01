@@ -1,0 +1,29 @@
+# FEN 2bak1C2/4a1CN1/4b4/9/9/6B2/P8/4BA3/r2pA2p1/c3KN3 r - - 0 1
+# 第095局 二下河东
+# 赛事: 渊深海阔
+# 共25着
+g9i9
+e8f7
+g8g9
+e9e8
+i9i8
+e8e9
+h8f7
+e9f9
+g9g6
+a0f0
+e0f0
+a1a0
+f0f1
+h1g1
+g6g1
+a0i0
+i8i6
+f9f8
+f7h8
+i0i1
+i6g6
+i1h1
+e1d2
+h1h8
+g1d1

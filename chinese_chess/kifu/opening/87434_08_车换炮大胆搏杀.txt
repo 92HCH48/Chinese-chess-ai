@@ -1,0 +1,28 @@
+# FEN 2bk1abr1/4a4/2n3nc1/p1p2P2p/6p2/2P6/P2r3cP/C1N1C1N2/9/1RBAK1BR1 r - - 0 1
+# 08 车换炮大胆搏杀
+# 赛事: 中局大全 0000-00-00
+# 共24着
+h0h3
+d3h3
+c2e3
+g9e7
+a2d2
+d9e9
+e3d5
+g7f5
+f6f7
+c7e6
+b0b9
+h3d3
+g2f4
+d3d4
+f7e7
+h7h0
+g0i2
+e8d9
+b9c9
+h0i0
+e7f7
+f9e8
+f7f8
+h9h0

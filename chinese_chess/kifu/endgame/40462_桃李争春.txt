@@ -1,0 +1,29 @@
+# FEN 4k4/1P3cP2/b8/9/2R1r4/9/9/1p6B/1p2pp3/3K2B2 r - - 0 1
+# 桃李争春
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共25着
+c5e5
+f8e8
+g8f8
+e1e0
+e5e0
+e8e1
+i2g4
+b2c2
+g0i2
+c2d2
+e0h0
+e9d9
+h0h9
+e1e9
+d0e0
+d2e2
+h9e9
+d9e9
+g4e2
+b1c1
+b8c8
+c1d1
+c8d8
+a7c5
+i2g4

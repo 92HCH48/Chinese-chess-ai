@@ -1,0 +1,25 @@
+# FEN 2c2k3/4P4/5r3/9/9/5rB1C/8C/1p1pB3R/4p4/3K4R r - - 0 1
+# 第196局 卫律逼降
+# 赛事: 渊深海阔
+# 共21着
+i4f4
+f7f4
+i3f3
+f4g4
+i2i9
+g4g9
+i9g9
+c9g9
+e8f8
+f9f8
+i0i8
+f8f9
+i8d8
+d2d1
+d8d1
+e1d1
+d0d1
+b2c2
+f3f2
+c2c1
+d1d0

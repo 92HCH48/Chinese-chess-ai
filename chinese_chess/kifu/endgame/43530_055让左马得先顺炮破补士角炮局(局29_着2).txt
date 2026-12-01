@@ -1,0 +1,35 @@
+# FEN rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/R1BAKABNR r - - 0 1
+# 055让左马得先顺炮破补士角炮局(局29 着2)
+# 赛事: 韬略元机 0000-00-00
+# 共31着
+h2e2
+h7e7
+h0g2
+h9g7
+i0i1
+b7d7
+i1d1
+d9e8
+b2b8
+a9a7
+a0b0
+a7b7
+b0b7
+e7b7
+d1b1
+b7c7
+e2b2
+c7b7
+b2a2
+b7a7
+b1b7
+a7a3
+a2a6
+i9h9
+a6a9
+g9e7
+b8d8
+e9d9
+b7b9
+d9d8
+b9b8

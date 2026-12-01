@@ -1,0 +1,57 @@
+# FEN 4ka3/3Pa4/n3b2RR/4p1CN1/4P1P2/7r1/c8/4Bp2B/3pA4/3A1K1C1 r - - 0 1
+# 怀中抱月
+# 赛事: 心武残编 0000-00-00
+# 共53着
+g6g9
+e7g9
+h6f7
+e8f7
+e1f2
+h4f4
+i7i3
+f4f2
+f0e0
+f2e2
+e0f0
+e2f2
+f0e0
+a3a0
+d0e1
+f2b2
+d8d9
+e9d9
+i3d3
+d9e9
+d3d1
+b2b0
+d1d0
+a0d0
+e1d0
+e6e5
+h7f7
+a7c6
+h0h9
+e9e8
+f7f9
+g9e7
+f9f5
+c6d4
+f5e5
+d4f3
+e5e7
+e8d8
+h9h0
+b0b5
+e7e3
+f3g1
+e0f0
+b5g5
+f0f1
+g1i2
+f1e1
+g5g1
+e1e0
+g1g0
+e0e1
+g0d0
+h0f0

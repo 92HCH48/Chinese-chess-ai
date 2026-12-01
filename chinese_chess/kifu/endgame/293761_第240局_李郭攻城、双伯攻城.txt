@@ -1,0 +1,35 @@
+# FEN 4k1b2/9/R5R2/9/8p/9/p8/4pp3/c3p4/5K3 r - - 0 1
+# 第240局 李郭攻城、双伯攻城
+# 赛事: 渊深海阔
+# 共31着
+g7g9
+e9e8
+g9g8
+e8e9
+a7e7
+e9f9
+e7f7
+f9e9
+g8g0
+a3b3
+f7f8
+f2f1
+f8f1
+e1f1
+f0f1
+e2e1
+f1f0
+b3b2
+g0g5
+b2b1
+g5e5
+e9d9
+e5i5
+b1c1
+i5a5
+a1b1
+a5b5
+d9e9
+b5e5
+e9d9
+e5b5

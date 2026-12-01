@@ -1,0 +1,41 @@
+# FEN 3a1R3/3kaPP2/Pc2N1P2/9/9/9/4P4/8B/3p1r2p/4K4 r - - 0 1
+# 第298局 按巡河北、落花流水
+# 赛事: 渊深海阔
+# 共37着
+e7c6
+d8d7
+c6e5
+d7e7
+f8e8
+f1f9
+e8f8
+f9h9
+g8h8
+h9h8
+g7f7
+b7f7
+e5g6
+e7d7
+g6h8
+f7a7
+e3e4
+i1h1
+e4e5
+a7a8
+h8f7
+a8a7
+f7h8
+a7a8
+h8f7
+a8e8
+f8e8
+d9e8
+f7g5
+h1g1
+g5f3
+g1f1
+f3d2
+d1e1
+e0d0
+f1f0
+e5d5

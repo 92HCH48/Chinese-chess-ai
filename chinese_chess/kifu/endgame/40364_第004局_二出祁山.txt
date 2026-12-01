@@ -1,0 +1,28 @@
+# FEN 5k1P1/3PP4/4b4/2P3p2/2b6/6B2/r7R/r7R/2ppAc3/4K1n1C r - - 0 1
+# 第004局 二出祁山
+# 赛事: 渊深海阔 0000-00-00
+# 共24着
+i2f2
+g0f2
+i3a3
+f1i1
+e1f2
+a2a3
+d8d9
+a3a9
+c6d6
+a9d9
+d6e6
+d9e9
+i0f0
+i1f1
+f2e1
+f1h1
+e6f6
+h1f1
+f6g6
+f1g1
+e1f2
+g1f1
+e8e9
+f9e9

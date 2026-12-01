@@ -1,0 +1,31 @@
+# FEN 4ck3/1r1PP4/1n7/5r3/8C/8C/9/2p1B1R1R/3p1p3/2B1K4 r - - 0 1
+# 第197局 雷震三山
+# 赛事: 渊深海阔
+# 共27着
+i5f5
+f6f5
+i4f4
+f5i5
+e8e9
+f9f8
+g2g8
+f8f7
+i2i5
+d1e1
+e0d0
+b8d8
+g8d8
+b7d8
+f4e4
+c2d2
+e4e1
+f1e1
+i5i7
+f7f8
+i7i8
+f8f7
+i8d8
+d2d1
+d8d1
+e1d1
+d0d1

@@ -1,0 +1,33 @@
+# FEN 1P1ck1P2/1P1n1P3/3P5/9/9/7R1/3p3R1/3n3C1/4r3p/3K5 r - - 0 1
+# 轻财笃友
+# 赛事: 心武残编 0000-00-00
+# 共29着
+h3e3
+d3e3
+h4e4
+d2e4
+b9c9
+d9g9
+d7d8
+e4d6
+h2a2
+e1a1
+a2d2
+e3d3
+d2d6
+a1e1
+c9d9
+g9d9
+d6d9
+e1e0
+d0d1
+e0e3
+b8c8
+i1h1
+d8e8
+e3e8
+f8e8
+e9e8
+c8d8
+e8d8
+d9d3

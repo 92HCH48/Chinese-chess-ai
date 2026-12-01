@@ -1,0 +1,31 @@
+# FEN 1rb1ka1r1/4a4/n2cb1n2/pC2N1pCp/2p6/6P2/P1c1P3P/2N1B4/9/1RBAKA1R1 r - - 0 1
+# 09 炮击士一举成功
+# 赛事: 中局大全 0000-00-00
+# 共27着
+e6g7
+d7g7
+e3e4
+c5c4
+c2e3
+c4d4
+e4e5
+a7c8
+b6b8
+d4e4
+e3g2
+c3e3
+g2e3
+e4e3
+e5e6
+h9h7
+h6h5
+g6g5
+g4g5
+h7h6
+g5g6
+h6g6
+h5h9
+e7g9
+h0h7
+g7d7
+b8e8

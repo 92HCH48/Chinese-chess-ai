@@ -1,0 +1,25 @@
+# FEN 1r2kaN2/4a3P/4b4/2p6/6b2/9/6pp1/4BA1p1/4AK3/1RB1r4 r - - 0 1
+# 第300局 走马迁岐
+# 赛事: 渊深海阔
+# 共21着
+b0b9
+e7c9
+b9c9
+e8d9
+g9f7
+e9e8
+c9c8
+e8e7
+c8c7
+e7e8
+f7d6
+e8e9
+c7g7
+d9e8
+g7g5
+e9d9
+g5d5
+e8d7
+d5d0
+e0d0
+e1d0

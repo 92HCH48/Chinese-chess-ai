@@ -1,0 +1,25 @@
+# FEN 4rk3/3P5/b4PP2/9/9/9/9/4p2Cn/3p1p2R/4K1R2 r - - 0 1
+# 第031局 三顾茅庐
+# 赛事: 渊深海阔
+# 共21着
+f7f8
+f9f8
+g7g8
+f8f9
+g8f8
+f9f8
+g0g8
+f8f7
+i1f1
+e2f2
+d8e8
+e9e8
+g8e8
+f2f1
+h2f2
+i2h0
+e8e3
+f1e1
+e3e1
+d1e1
+e0e1

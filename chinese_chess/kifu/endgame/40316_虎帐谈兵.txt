@@ -1,0 +1,33 @@
+# FEN 4k4/9/3aP3P/9/9/4R4/2pp5/4B1p2/4pp3/3K2B2 r - - 0 1
+# 虎帐谈兵
+# 赛事: 心武残编 0000-00-00
+# 共29着
+e4h4
+d7e8
+h4h8
+e1d1
+d0d1
+e9d9
+h8h9
+d9d8
+e7e8
+d8e8
+h9h4
+g2f2
+h4e4
+e8d8
+e4d4
+d8e8
+i7h7
+c3c2
+d4d3
+c2c1
+d1d0
+f1e1
+h7g7
+f2f1
+g7f7
+c1d1
+d3d1
+e1d1
+d0d1

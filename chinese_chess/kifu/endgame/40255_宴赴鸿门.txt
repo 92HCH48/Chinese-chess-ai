@@ -1,0 +1,33 @@
+# FEN 9/4R4/3k5/3r5/7P1/8C/8C/2p1p4/3Npp2R/3K2p2 r - - 0 1
+# 宴赴鸿门
+# 赛事: 心武残编 0000-00-00
+# 共29着
+i4d4
+d6d4
+i3d3
+d4i4
+d1e3
+i4i3
+d3d4
+i3i4
+e3g4
+e1d1
+d0d1
+c2c1
+d1d0
+c1c0
+d0e0
+e2e1
+e8e1
+f1e1
+i1e1
+c0d0
+e0d0
+i4g4
+d4d5
+g4d4
+e1d1
+d4e4
+d5c5
+d7e7
+c5c0

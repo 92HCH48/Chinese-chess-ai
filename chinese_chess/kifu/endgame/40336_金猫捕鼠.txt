@@ -1,0 +1,49 @@
+# FEN 4k4/9/3aP3b/9/9/6B2/p2p2p2/4R4/3p1p3/4K4 r - - 0 1
+# 金猫捕鼠
+# 赛事: 心武残编 0000-00-00
+# 共45着
+e2b2
+d1e1
+e0d0
+e9f9
+b2b9
+f9f8
+b9b5
+f8f9
+e7f7
+f9e9
+b5e5
+e9f9
+e5h5
+f9e9
+h5h9
+e9e8
+h9h8
+e8e9
+f7e7
+e9f9
+h8h9
+f9f8
+h9h7
+f8f9
+h7f7
+f9e9
+f7i7
+e9f9
+i7i9
+f9f8
+i9i5
+f8f9
+e7f7
+f9e9
+i5e5
+e9f9
+e5e2
+a3b3
+g4i2
+b3c3
+i2g0
+g3h3
+g0i2
+h3g3
+i2g0

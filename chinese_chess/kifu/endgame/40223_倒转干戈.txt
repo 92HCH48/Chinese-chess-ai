@@ -1,0 +1,27 @@
+# FEN 2b2k3/C3P4/1P2b4/p8/9/9/P7r/c3K4/3C1pp2/3R4c r - - 0 1
+# 倒转干戈
+# 赛事: 心武残编 0000-00-00
+# 共23着
+a8a9
+c9a7
+d1d9
+a7c9
+d0i0
+i3i0
+d9d0
+c9a7
+d0f0
+f1f0
+b7b8
+i0i2
+e2e1
+i2d2
+b8b9
+d2d9
+a9d9
+a2i2
+d9d8
+i2i9
+d8a8
+i9b9
+a8a6

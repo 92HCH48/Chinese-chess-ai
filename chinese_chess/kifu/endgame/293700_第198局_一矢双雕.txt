@@ -1,0 +1,25 @@
+# FEN 2c2k3/4P4/5r3/9/9/5rB1C/8C/3p5/4p4/3K3RR r - - 0 1
+# 第198局 一矢双雕
+# 赛事: 渊深海阔
+# 共21着
+i4f4
+f7f4
+i3f3
+f4g4
+i0i9
+g4g9
+i9g9
+c9g9
+f3f1
+e1d1
+d0e0
+d2e2
+e8f8
+f9f8
+h0h8
+f8f9
+h8e8
+e2e1
+e8e1
+d1e1
+e0e1

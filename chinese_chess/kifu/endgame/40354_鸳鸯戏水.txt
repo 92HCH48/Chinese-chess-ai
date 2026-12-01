@@ -1,0 +1,51 @@
+# FEN 2bak4/4a4/P3b4/9/6N1R/2P3BR1/9/5p3/2c1p1C2/3p1K3 r - - 0 1
+# 鸳鸯戏水
+# 赛事: 心武残编 0000-00-00
+# 共47着
+h4h9
+e7g9
+h9g9
+e8f9
+g5f7
+e9e8
+f7d6
+e8d8
+g9g8
+d9e8
+g8e8
+d8d9
+e8e9
+d9e9
+d6c8
+c1c8
+i5e5
+e9d9
+e5e1
+c8f8
+e1f1
+f8f1
+g1g0
+c9a7
+g0d0
+f1h1
+d0d6
+h1h4
+g4i2
+d9e9
+d6e6
+e9e8
+f0e0
+e8e7
+e0d0
+h4h8
+e6e0
+h8d8
+d0d1
+f9e8
+e0e8
+e7e8
+i2g4
+f2f1
+g4i2
+f1e1
+d1d0

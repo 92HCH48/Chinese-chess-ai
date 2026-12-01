@@ -1,0 +1,31 @@
+# FEN rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/R1BAKABNR r - - 0 1
+# 046让左马得先横车夹马破士角炮局(局24)
+# 赛事: 韬略元机 0000-00-00
+# 共27着
+h2e2
+h7e7
+h0g2
+h9g7
+i0i1
+i9h9
+i1d1
+b9c7
+d1d6
+e7f7
+d6c6
+c9e7
+e3e4
+h9h3
+e4e5
+e6e5
+g2e3
+h3g3
+e3c4
+d9e8
+c4d6
+a9c9
+b2c2
+c7d9
+c6c9
+e7c9
+d6f7

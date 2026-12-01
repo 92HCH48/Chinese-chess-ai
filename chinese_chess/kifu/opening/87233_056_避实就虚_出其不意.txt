@@ -1,0 +1,46 @@
+# FEN 1rb1kab2/4a4/n2c2n1c/p1p1p3p/3R2p2/2P2r3/P3P1P1P/B1N1C1N2/6C2/R2AKAB2 r - - 0 1
+# 056 避实就虚 出其不意
+# 赛事: 中局大全 1989-00-00
+# 红方: 胡荣华   黑方: 李来群   结果: 红胜
+# 共41着
+g3g4
+f4f2
+g2i1
+i7h7
+d0e1
+f2f1
+i1h3
+g9e7
+g4g5
+b9b3
+g5g6
+g7h9
+e2f2
+c6c5
+a0b0
+b3c3
+b0b2
+c5c4
+g1g3
+f1h1
+f2f3
+h1h0
+f3c3
+c4c3
+g3c3
+h0g0
+g6h6
+h7g7
+h3f2
+g0g1
+b2b4
+a7c6
+b4h4
+g7g2
+h4g4
+c6b4
+g4b4
+g2i2
+b4h4
+i2c2
+a2c0

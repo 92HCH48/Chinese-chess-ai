@@ -1,0 +1,38 @@
+# FEN 3ak4/4a4/b3bc3/p3pr2p/2pn5/P3P4/6R1P/B1C6/4A4/2C1KAB2 r - - 0 1
+# 099 运兵堵路 气吞山河
+# 赛事: 中局大全 1989-00-00
+# 红方: 徐天红   黑方: 李来群   结果: 红胜
+# 共33着
+e4e5
+e6e5
+g3d3
+f6d6
+c2d2
+e5e4
+c0d0
+f7f4
+d3g3
+d6e6
+d0d5
+f4a4
+d2e2
+e4f4
+d5d4
+a7c9
+g3h3
+a6a5
+d4b4
+e6f6
+h3h9
+f6f9
+h9h7
+f4e4
+b4b9
+e4e3
+e2e7
+e8d7
+e7e5
+f9f6
+h7e7
+e9f9
+e7d7

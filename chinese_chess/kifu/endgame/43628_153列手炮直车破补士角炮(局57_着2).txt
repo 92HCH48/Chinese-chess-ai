@@ -1,0 +1,40 @@
+# 153列手炮直车破补士角炮(局57 着2)
+# 赛事: 韬略元机 0000-00-00
+# 共37着
+h2e2
+b7e7
+h0g2
+h9i7
+i0h0
+h7f7
+h0h8
+b9c7
+h8f8
+d9e8
+c3c4
+a9b9
+b0c2
+b9b3
+a0b0
+b3c3
+b2b9
+c7b9
+b0b9
+c3c2
+b9c9
+e8d9
+f8d8
+f9e8
+e2e6
+e9f9
+d8e8
+c2d2
+e8e9
+f9f8
+e9e7
+d2g2
+c9c8
+f8f9
+e7f7
+f9e9
+f7f8

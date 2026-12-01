@@ -1,0 +1,27 @@
+# FEN 4k4/4a3P/4P4/9/6R2/9/5p3/6p2/2ppp4/5K3 r - - 0 1
+# 第310局 螳臂挡辕
+# 赛事: 渊深海阔
+# 共23着
+g5g8
+e1f1
+f0f1
+f3f2
+f1f0
+e9f9
+g8g9
+f9f8
+f0e0
+f2e2
+e7e8
+f8e8
+g9g2
+e2e1
+e0f0
+c1c0
+g2e2
+e8d8
+e2d2
+d8e8
+d2d1
+e1d1
+f0f1

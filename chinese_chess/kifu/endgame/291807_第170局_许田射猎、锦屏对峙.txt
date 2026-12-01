@@ -1,0 +1,38 @@
+# FEN 4ck1P1/4P4/4b4/9/6b2/9/8R/3Ar3R/1p1pnr3/pC1AK3C r - - 0 1
+# 第170局 许田射猎、锦屏对峙
+# 赛事: 渊深海阔
+# 共34着
+i2f2
+e2f2
+d0e1
+e7g9
+h9g9
+e9g9
+i0f0
+f2f7
+i3i9
+g5i7
+i9i7
+f1f0
+b0f0
+f7i7
+e1f2
+i7f7
+f0f7
+g9g1
+f2e1
+g1f1
+e0f0
+f1g1
+f7f1
+g1e1
+f0e0
+e1e3
+f1b1
+a0b0
+b1b4
+b0c0
+b4f4
+e3b3
+e0f0
+b3b1

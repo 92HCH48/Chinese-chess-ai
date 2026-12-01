@@ -1,0 +1,42 @@
+# 098顺炮横车破直车背补士(局44 着3)
+# 赛事: 韬略元机 0000-00-00
+# 共39着
+h2e2
+h7e7
+h0g2
+h9g7
+i0i1
+i9h9
+i1d1
+f9e8
+d1d8
+b9a7
+a3a4
+h9h3
+b0a2
+h3g3
+a0a1
+b7d7
+a2b4
+g3g5
+a1f1
+a6a5
+a4a5
+g5a5
+f1f8
+g6g5
+g2h4
+g5g4
+h4g6
+e7e3
+f0e1
+a5g5
+b4d5
+g5d5
+b2b7
+g7h9
+g6h8
+a9b9
+f8f9
+e8f9
+h8f7

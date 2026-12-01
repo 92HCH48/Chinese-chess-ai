@@ -1,0 +1,25 @@
+# FEN 4k4/4aP3/2r1bR1r1/1P7/2p3p2/9/9/4B1p1B/2p1p4/5K3 r - - 0 1
+# 第329局 一擒孟获
+# 赛事: 渊深海阔
+# 共21着
+f7h7
+e8f9
+h7h9
+e9d9
+h9f9
+d9d8
+f9e9
+c7c9
+e9e7
+c9f9
+e7e8
+d8d7
+b6c6
+f9f8
+e8f8
+g2g1
+f8f4
+g1f1
+f4f1
+e1f1
+f0f1

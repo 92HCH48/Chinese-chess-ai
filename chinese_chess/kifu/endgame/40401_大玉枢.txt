@@ -1,0 +1,49 @@
+# FEN 4k4/9/b3Pa3/9/9/2B6/2p2p2p/4R4/3p1p3/4K4 r - - 0 1
+# 大玉枢
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共45着
+e2h2
+f1e1
+e0f0
+e9d9
+h2h9
+d9d8
+h9h5
+d8d9
+e7d7
+d9e9
+h5e5
+e9d9
+e5b5
+d9e9
+b5b9
+e9e8
+b9b8
+e8e9
+d7e7
+e9d9
+b8b9
+d9d8
+b9b7
+d8d9
+b7d7
+d9e9
+d7a7
+e9d9
+a7a9
+d9d8
+a9a5
+d8d9
+e7d7
+d9e9
+a5e5
+e9d9
+e5e2
+i3h3
+c4a2
+h3g3
+a2c0
+c3b3
+c0a2
+b3c3
+a2c0

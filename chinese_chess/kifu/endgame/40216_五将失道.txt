@@ -1,0 +1,38 @@
+# FEN 2P1rk1P1/3P2P2/4b4/9/3P2b2/8R/4p3R/4n3C/3p1r3/1pBAK4 r - - 0 1
+# 五将失道
+# 赛事: 心武残编 0000-00-00
+# 共34着
+i3f3
+e3f3
+i4f4
+e2f4
+c9d9
+d1d0
+e0d0
+g5i7
+d9e9
+f9e9
+g8f8
+b0c0
+d0e0
+f4d3
+d8e8
+e9d9
+i2d2
+f3e3
+f8f9
+f1f9
+d5d6
+e3e2
+d6d7
+c0d0
+e0d0
+f9f0
+d0d1
+e2d2
+d1d2
+f0d0
+d2e2
+d3c1
+e2e1
+d0d7

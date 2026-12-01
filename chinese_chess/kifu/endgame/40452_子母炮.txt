@@ -1,0 +1,32 @@
+# FEN 5k2P/3Pr4/9/9/9/3RP4/9/1r1C5/c1c6/3AK4 r - - 0 1
+# 子母炮
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共28着
+d8e8
+c1c0
+e0e1
+b2b1
+e1e2
+a1a2
+d2d1
+b1b2
+e2e1
+b2d2
+d4d9
+d2d9
+i9h9
+d9d1
+e1d1
+c0c9
+e4e5
+c9h9
+e5e6
+a2i2
+e6f6
+i2i8
+f6f7
+h9h8
+f7f8
+i8f8
+e8f8
+f9f8

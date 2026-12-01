@@ -1,0 +1,27 @@
+# FEN 2ck5/4P4/b3b1R2/9/p3pr3/7CR/P8/3p4B/4p4/3K1p3 r - - 0 1
+# 038太平有象
+# 赛事: 韬略元机 0000-00-00
+# 共23着
+e8e9
+d9e9
+g7e7
+e9d9
+e7d7
+d9e9
+h4e4
+e5e4
+i4e4
+e9f9
+e4e1
+f0e0
+e1e0
+c9c0
+d7d2
+c0e0
+d0e0
+f5e5
+e0d0
+f9e9
+i2g4
+e5e3
+d2e2

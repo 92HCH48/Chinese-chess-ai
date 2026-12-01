@@ -1,0 +1,25 @@
+# FEN 1P1k2b2/4PP3/P3b3N/4R4/4R4/6B2/6p1p/4BA3/1p1r1p3/4K4 r - - 0 1
+# 走马荐相
+# 赛事: 心武残编 0000-00-00
+# 共21着
+e8e9
+d9d8
+f8e8
+d8d7
+e6d6
+d1d6
+f2e1
+d6d1
+e5d5
+d1d5
+i7g8
+e7g5
+g8f6
+d7e7
+f6d5
+e7e8
+d5f4
+b1c1
+a7b7
+c1d1
+e1d2

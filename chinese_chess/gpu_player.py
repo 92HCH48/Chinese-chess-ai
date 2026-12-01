@@ -27,6 +27,18 @@ def pick_device(device=None):
     return 'cuda' if torch.cuda.is_available() else 'cpu'
 
 
+# 界面每一步都会重新构造一次 AI 对象, 所以"部署成功"这类信息只能报一次 ——
+# 否则控制台会每步刷好几行, 把真正的报错埋掉。
+_ANNOUNCED = set()
+
+
+def _announce_once(key, msg):
+    if key in _ANNOUNCED:
+        return
+    _ANNOUNCED.add(key)
+    print(msg)
+
+
 def numpy_weights_to_torch(npz_path, net, device):
     """把 numpy FC 权重复制进同结构的 PyTorch 网络。
 
@@ -55,7 +67,11 @@ def numpy_weights_to_torch(npz_path, net, device):
                 # numpy FC 权重为 (in, out), torch Linear 为 (out, in)
                 t = t.T.contiguous()
             else:
-                t = t.reshape(tgt_shape)
+                # 以前这里静默 reshape, 形状不符时会在别处炸出难懂的报错。
+                # 形状不符说明网络宽度与权重文件不一致, 必须直接报出来。
+                raise ValueError(
+                    f'{nk} 形状 {tuple(t.shape)} 与 torch 的 {tgt_shape} 不符; '
+                    f'网络宽度要和 .npz 里的一致(见 load_gpu_net)')
             converted[tk] = t.to(device)
     net.load_state_dict(converted, strict=False)
     return net
@@ -76,8 +92,16 @@ def load_gpu_net(weights_path, net_type='auto', device=None):
     if net_type == 'conv':
         net = TorchConvPolicyValueNet().to(device)
     else:
-        # 隐藏层宽需与 numpy PolicyValueNet 默认值一致 (256/128)
-        net = TorchPolicyValueNet(h1=256, h2=128).to(device)
+        # 宽度直接从 .npz 里读, 不要写死: train_local.py / self_play_train.py /
+        # train.py 历史上分别用过 256/128 和 384/192, 写死就会形状不符崩掉。
+        if is_numpy:
+            d = np.load(weights_path)
+            h1, h2 = int(d['W1'].shape[1]), int(d['W2'].shape[1])
+        else:
+            h1, h2 = 256, 128
+        net = TorchPolicyValueNet(h1=h1, h2=h2).to(device)
+        _announce_once(('w', h1, h2, str(device)),
+                       f"[GPU] torch 网络宽度按权重文件取 h1={h1} h2={h2}")
 
     if is_numpy:
         if net_type == 'fc':
@@ -108,20 +132,26 @@ class GpuHybridAI(ChessAI):
         self.net_ply_limit = net_ply_limit
         self.net, self.device, self.net_type = load_gpu_net(
             weights_path, net_type, device)
-        print(f"[GPU] 网络 {net_type} 已部署到 {self.device} | "
-              f"depth={max_depth} time={time_ms}ms "
-              f"net_ply<={net_ply_limit}")
+        _announce_once(('d', net_type, str(self.device), max_depth, time_ms),
+                       f"[GPU] 网络 {net_type} 已部署到 {self.device} | "
+                       f"depth={max_depth} time={time_ms}ms "
+                       f"net_ply<={net_ply_limit}")
 
     @torch.inference_mode()
     def _get_policy(self, board):
         x = flatten_tensor(board_to_tensor(board))
         t = torch.from_numpy(np.asarray(x)).float().unsqueeze(0).to(self.device)
-        policy, _ = self.net(t)
+        logits, _ = self.net(t)
+        # 网络 forward 现在返回 logits(为了 CrossEntropyLoss 正确), 这里要概率
+        policy = torch.softmax(logits, dim=1)
         return policy.squeeze(0).cpu().numpy()
 
     def order_moves(self, board, moves, tt_move, ply=0):
-        # 深层节点: 不用网络, 直接走父类纯CPU快速排序, 省去GPU往返
-        if ply > self.net_ply_limit:
+        # 深层节点: 不用网络, 直接走父类纯CPU快速排序, 省去GPU往返。
+        # 残局(盘面已简化)也不用网络: 它的意见在残局里是噪声, 反而会误导
+        # LMR 裁掉真正的赢法 (实测车兵 vs 士象全, 用网络 100 手收不了尾,
+        # 关掉网络 24 手取胜)。
+        if ply > self.net_ply_limit or not getattr(self, '_net_ok', True):
             return super().order_moves(board, moves, tt_move, ply)
         try:
             policy = self._get_policy(board)

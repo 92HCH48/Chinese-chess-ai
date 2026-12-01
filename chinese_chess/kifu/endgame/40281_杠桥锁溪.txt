@@ -1,0 +1,32 @@
+# FEN 5k3/4a1c2/PPPPRnRPb/9/9/6p2/9/5p3/3p1p3/1p2K4 r - - 0 1
+# 杠桥锁溪
+# 赛事: 心武残编 0000-00-00
+# 共28着
+g7f7
+e8f7
+e7e9
+f9f8
+h7g7
+f1f0
+e0f0
+f7e8
+g7g8
+f8f7
+d7e7
+f7e7
+e9i9
+d1e1
+i9i7
+e8f7
+c7d7
+e7e8
+g8f8
+e8f8
+i7i8
+f8f9
+i8i1
+f2f1
+i1f1
+e1f1
+f0f1
+g4f4

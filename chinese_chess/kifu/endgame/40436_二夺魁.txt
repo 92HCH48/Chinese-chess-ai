@@ -1,0 +1,31 @@
+# FEN 1P3k1P1/9/2PP1arP1/9/9/9/9/4Rp3/3p1p3/1p2K4 r - - 0 1
+# 二夺魁
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共27着
+e2e9
+f9f8
+h7g7
+f1f0
+e0f0
+f7e8
+g7f7
+f8f7
+d7e7
+f7e7
+e9g9
+d1e1
+g9g7
+e8f7
+c7d7
+e7e8
+g7g8
+e8e9
+g8g9
+e9e8
+d7d8
+e8d8
+g9g1
+e1f1
+g1f1
+f2f1
+f0f1

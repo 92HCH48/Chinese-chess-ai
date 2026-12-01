@@ -1,0 +1,44 @@
+# FEN 4kab2/2n1ac3/4b4/2P1C4/p5p2/9/P7P/C3B4/9/3AKAB2 r - - 0 1
+# 4.弃子战术107
+# 赛事: 中国象棋中局妙手300局 1988-00-00
+# 红方: 上海胡荣华   黑方: 辽宁卜风波   结果: 红胜
+# 共39着
+a3a4
+a5a4
+c6c7
+a4a3
+a2a1
+a3a2
+a1g1
+g9i7
+c7c8
+f8c8
+g1g2
+a2a1
+d0e1
+a1b1
+e0d0
+c8c5
+i3i4
+c5d5
+g2g1
+b1b0
+e6e5
+e9d9
+e1f2
+d5d1
+g0i2
+b0c0
+d0e0
+i7g9
+i4i5
+e8f7
+i5h5
+g9i7
+h5h6
+f9e8
+g1i1
+i7g9
+h6g6
+d9d8
+g6f6

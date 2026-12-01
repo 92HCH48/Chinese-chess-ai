@@ -1,0 +1,57 @@
+# 广东 李广流 和 上海 朱永康
+# 赛事: 1973年第7次沪穗象棋名手友谊赛 1973-05-29
+# 红方: 李广流   黑方: 朱永康   结果: 和棋
+# 共53着
+h2e2
+h9g7
+h0g2
+i9h9
+c3c4
+h7i7
+b0c2
+c9e7
+i0i1
+h9h5
+e3e4
+b9c7
+i1d1
+d9e8
+b2a2
+h5b5
+d1d6
+g6g5
+d6c6
+g7f5
+c4c5
+b5c5
+c6c5
+e7c5
+a0b0
+b7a7
+b0b6
+c5e7
+a2a6
+c7a6
+e2e6
+a9c9
+c2e3
+f5d4
+e4e5
+a7a3
+b6a6
+a3g3
+g0e2
+d4f3
+d0e1
+f3e5
+e3f5
+i7g7
+f5g7
+g3g7
+g2h4
+e5d3
+a6d6
+c9d9
+d6d9
+e9d9
+e0d0

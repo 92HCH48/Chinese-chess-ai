@@ -1,0 +1,27 @@
+# FEN 3a1kb2/4a1P2/4b4/5N3/P8/9/9/B2pB3C/r2pA4/c3KA3 r - - 0 1
+# 056香风穿柳
+# 赛事: 韬略元机 0000-00-00
+# 共23着
+g8h8
+e8d7
+i2i9
+f9f8
+h8g8
+f8f7
+f6g4
+e7c5
+i9i4
+f7e7
+g4e5
+e7e8
+i4i8
+e8e7
+e5g6
+e7f7
+i8i4
+d1d0
+e0d0
+a1d1
+d0e0
+a0a5
+i4i1

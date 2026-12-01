@@ -1,0 +1,49 @@
+# FEN 3k5/c3P4/rc7/p3R3p/9/9/7pp/8p/9/4K4 r - - 0 1
+# 第320局 马超夜战
+# 赛事: 渊深海阔
+# 共45着
+e6e7
+b7d7
+e7f7
+a8a9
+f7f8
+a7a8
+e8e9
+a9e9
+f8a8
+h3g3
+a8a6
+i3h3
+a6i6
+i2h2
+i6i7
+d9d8
+e0d0
+d7d6
+i7e7
+e9d9
+e7e3
+h2g2
+d0d1
+g2f2
+d1d0
+g3g2
+e3h3
+f2e2
+h3e3
+g2f2
+d0d1
+d6d2
+e3e6
+d9g9
+e6g6
+d8e8
+g6g8
+e8e7
+g8g9
+e2e1
+d1d0
+f2f1
+g9e9
+e7f7
+e9e2

@@ -1,0 +1,17 @@
+# FEN 3a2b2/3Pak3/4b4/8C/r8/9/1cP1P2n1/2rApA2R/9/2n1KR3 r - - 0 1
+# 第042局 遗计除延
+# 赛事: 渊深海阔
+# 共13着
+f2e1
+e2f2
+f0f2
+h3f2
+i2f2
+e8f7
+i6f6
+f7e8
+f6e6
+e8f7
+d8e8
+d9e8
+e6f6

@@ -1,0 +1,25 @@
+# FEN 1r1k2P2/4P4/c3b4/c8/2b6/7R1/7R1/6pCB/2prp4/5KC2 r - - 0 1
+# 第177局 雪夜访贤
+# 赛事: 渊深海阔
+# 共21着
+h3d3
+a6d6
+d3d1
+b9b0
+g0b0
+c1d1
+b0b1
+d1d0
+b1d1
+a7d7
+h2h0
+g2f2
+h0d0
+d7d1
+h4f4
+f2f1
+f4f1
+e1f1
+f0f1
+e7g9
+d0d6

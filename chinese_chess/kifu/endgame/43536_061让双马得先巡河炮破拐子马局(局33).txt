@@ -1,0 +1,21 @@
+# FEN rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/R1BAKAB1R r - - 0 1
+# 061让双马得先巡河炮破拐子马局(局33)
+# 赛事: 韬略元机 0000-00-00
+# 共17着
+h2h4
+b9c7
+h4c4
+g9e7
+i0h0
+h9f8
+b2e2
+c6c5
+c4c7
+h7c7
+a0b0
+b7a7
+h0h8
+a9a8
+e2e6
+f9e8
+h8f8

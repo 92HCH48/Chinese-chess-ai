@@ -68,8 +68,10 @@ def generate_distill_data(n_games, teacher_time_ms=200, plies=80,
             teacher_score = getattr(ai, 'last_score', 0)
             target_idx = move_target_index(teacher_move) if teacher_move else 0
             value_label = np.tanh(teacher_score / 600.0)
-            if board.side == BLACK:
-                value_label = -value_label
+            # ai.last_score 已是**当前走子方**视角, 与 generate_data.py 和
+            # player.VALUE_SCALE 一致; 再翻一次会变成红方视角, 而消费方
+            # (torch_hybrid_player._eval) 是按走子方视角融合的 —— 于是黑方
+            # 走子的每一层符号都反了。
 
             all_X.append(tensor)
             all_P.append(target_idx)
@@ -223,7 +225,15 @@ def train_on_data(net, X, P, V, epochs=30, batch_size=256, lr=0.001,
 
     criterion_p = torch.nn.CrossEntropyLoss()
     criterion_v = torch.nn.MSELoss()
-    optimizer = torch.optim.Adam(net.parameters(), lr=lr)
+    # Adam 状态必须跨调用保留: 以前每轮(自我对弈 round / 无限训练 cycle)都新建
+    # 一个 Adam, 动量/二阶矩全部归零, 每轮第一步的更新完全被第一份梯度主导。
+    optimizer = getattr(net, '_train_optimizer', None)
+    if optimizer is None:
+        optimizer = torch.optim.Adam(net.parameters(), lr=lr)
+        net._train_optimizer = optimizer
+    else:
+        for pg in optimizer.param_groups:
+            pg['lr'] = lr
 
     n_train = len(train_idx)
 
@@ -303,6 +313,10 @@ def evaluate(net, n_games=10, time_ms=100, depth=4):
         ai.time_ms = time_ms
 
         for ply in range(200):
+            # 三次重复判和: 以前靠 200 手循环兜底, 会把死循环记成"和棋"
+            if board.is_draw():
+                draws += 1
+                break
             legal = board.gen_legal_moves()
             if not legal:
                 if board.side == RED:

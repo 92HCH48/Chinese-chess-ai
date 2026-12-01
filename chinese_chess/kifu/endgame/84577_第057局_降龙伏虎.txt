@@ -1,0 +1,34 @@
+# FEN 9/1P2a4/3k1a3/1NP1p4/9/9/8C/2rAKAp1c/9/5rB2 r - - 0 1
+# 第057局 降龙伏虎
+# 赛事: 渊深海阔
+# 共30着
+c6d6
+d7d8
+i3d3
+e8d7
+d6d7
+d8e8
+d7e7
+e8f8
+d3f3
+f7e8
+f3f0
+e8f7
+e7f7
+f8e8
+f7f8
+e8e7
+b6c8
+c2c8
+b8c8
+i2i8
+f0e0
+i8c8
+e2e1
+g2f2
+e1d1
+e7d7
+d1e1
+c8d8
+e0e6
+d8d2

@@ -1,0 +1,31 @@
+# FEN 1P3k3/3Pa2P1/b3Rr3/5R3/6b2/2B6/4p4/4Bp3/2ppr4/5K1p1 r - - 0 1
+# 卧镇淮南
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共27着
+e7f7
+e8f7
+f6f2
+e3f3
+f2i2
+g5i7
+i2i7
+e1g1
+i7i9
+f9f8
+i9i8
+d1e1
+h8g8
+g1g8
+i8g8
+f8f9
+d8e8
+f7e8
+g8g9
+f9f8
+g9g3
+c1d1
+g3f3
+e8f7
+f3f7
+f8e8
+f7d7

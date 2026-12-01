@@ -1,0 +1,41 @@
+# FEN 3k5/4an3/3PbaP1R/2p6/9/2P6/9/B8/2r6/3Kc1r2 r - - 0 1
+# 第326局 圮桥一进
+# 赛事: 渊深海阔
+# 共37着
+i7i9
+f8h9
+i9h9
+e7g9
+h9g9
+e8f9
+d7d8
+d9e9
+d8d9
+e9e8
+g9g8
+e8e7
+g7f7
+e7f7
+g8g0
+e0e8
+d9e9
+c1c3
+g0g7
+f7f8
+g7d7
+c3e3
+d7d2
+f8f7
+e9f9
+e3e5
+d2d7
+e5e7
+d7d4
+e7e5
+f9g9
+c6c5
+c4c5
+e5c5
+d0e0
+c5e5
+e0d0

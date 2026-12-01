@@ -1,0 +1,35 @@
+# FEN 1rbakab2/9/2n6/p5P1p/1c7/3rC4/P1p1P2cP/8B/N3A2C1/1RBAK3R r - - 0 1
+# 74 实战中局欣赏
+# 赛事: 中局大全 0000-00-00
+# 共31着
+i0f0
+c3b3
+b0b3
+h3b3
+a1b3
+d4b4
+b3d2
+b9b6
+h1h9
+b6g6
+f0f9
+e9e8
+h9h4
+b4b0
+d2c4
+b0c0
+c4e5
+g6e6
+e0f0
+c0c5
+f9f8
+e8e9
+e4g4
+d9e8
+h4h9
+e8f9
+g4g8
+e9d9
+f8f9
+d9d8
+h9h8

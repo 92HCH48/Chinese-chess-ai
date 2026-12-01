@@ -1,0 +1,50 @@
+# 北京 蒋皓 和 北京 蒋川
+# 赛事: 2011年北京龙潭庙会 2011-02-04
+# 红方: 蒋皓   黑方: 蒋川   结果: 和棋
+# 共46着
+h2e2
+h9g7
+h0g2
+i9h9
+i0h0
+b9c7
+g3g4
+c6c5
+b0a2
+a6a5
+b2c2
+c7b5
+a0a1
+c9e7
+h0h6
+a9a6
+a1d1
+h7i7
+h6g6
+i7i8
+g4g5
+i8g8
+g6f6
+g8g5
+g2f4
+d9e8
+d1d8
+b7d7
+f6f8
+g5f5
+e3e4
+e8f7
+f8g8
+f7e8
+g8f8
+e8f7
+f8g8
+f7e8
+g8f8
+e8f7
+f8g8
+f7e8
+g8f8
+e8f7
+f8g8
+f7e8

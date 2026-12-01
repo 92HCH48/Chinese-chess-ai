@@ -1,0 +1,31 @@
+# FEN 3ak1b2/1n3P3/3aP4/6p1N/6P1C/2R3B2/1CR1Pp1n1/3A5/3K2crc/3Ar4 r - - 0 1
+# 第257局 班超探虎
+# 赛事: 渊深海阔
+# 共27着
+f8f9
+e9f9
+i6h8
+f9e9
+i5i9
+g9e7
+h8f7
+e9f9
+f7g9
+f9f8
+c4f4
+h3f4
+c3c8
+d7e8
+b3f3
+f4d5
+g9f7
+f8f7
+g5f5
+d5f4
+f5f6
+f7f8
+f6f7
+f8f9
+f7f8
+f9e9
+f8f9

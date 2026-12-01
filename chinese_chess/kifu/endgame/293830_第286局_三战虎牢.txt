@@ -1,0 +1,31 @@
+# FEN 4ka3/6C1C/5c3/7R1/4pr3/9/9/9/4p4/p2K5 r - - 0 1
+# 第286局 三战虎牢
+# 赛事: 渊深海阔
+# 共27着
+g8g9
+e9e8
+h6h8
+e8e7
+i8i7
+f7f8
+h8h7
+e7e8
+h7f7
+f5f0
+f7f0
+a0b0
+f0f8
+e8f8
+g9g0
+e5e4
+g0b0
+e4e3
+b0b4
+e3e2
+b4e4
+e2d2
+i7i1
+d2d1
+i1d1
+e1d1
+d0d1

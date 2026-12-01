@@ -1,0 +1,46 @@
+# FEN 2baka1n1/4c4/2R1b4/p1C1p1R1p/6p2/2P1P2r1/P4rP1P/4C4/9/2BAKAB2 r - - 0 1
+# 4.弃子战术117
+# 赛事: 中国象棋中局妙手300局 1985-00-00
+# 红方: 黑龙江王嘉良   黑方: 安徽蒋志梁   结果: 红胜
+# 共41着
+g6e6
+h4f4
+d0e1
+e8e6
+e2e6
+e7c5
+c6c9
+e9e8
+e4e5
+h9f8
+c9f9
+f8e6
+c7c8
+e8e9
+f9f3
+e6g7
+f3e3
+f4e4
+e3e2
+g7h5
+e5f5
+e4f4
+c8f8
+h5g3
+f5e5
+f4e4
+f8f3
+g5g4
+c4c5
+g3h1
+e5e6
+g4g3
+f3f4
+e4e3
+e6e7
+d9e8
+f4f8
+e3e7
+f8e8
+e9f9
+e8e7

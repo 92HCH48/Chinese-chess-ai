@@ -1,0 +1,23 @@
+# FEN r2aR1b2/3ca4/5k3/9/5Pb2/C8/4PR3/3ABA1r1/3p1p3/2N1K3c r - - 0 1
+# 第072局 火毁晋宫
+# 赛事: 渊深海阔
+# 共19着
+f5f6
+f7e7
+f6e6
+e7d7
+f3f7
+e8f7
+e6d6
+d8d6
+a4d4
+d6b6
+d4d1
+b6d6
+d2e1
+d6e6
+c0d2
+e6d6
+d2c4
+d6e6
+c4d6

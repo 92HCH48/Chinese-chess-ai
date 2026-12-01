@@ -1,0 +1,23 @@
+# FEN rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/R1BAKAB1R r - - 0 1
+# 062让双马得先破屏风马局(局34)
+# 赛事: 韬略元机 0000-00-00
+# 共19着
+h2h4
+h9g7
+h4g4
+b9c7
+i0h0
+i9h9
+h0h5
+d9e8
+b2h2
+g6g5
+h5g5
+h7i7
+h2g2
+h9h7
+g5g7
+h7g7
+g4g9
+g7g9
+g2g9

@@ -1,0 +1,31 @@
+# FEN 2bak4/1N2a4/2c1b4/7Pp/2p1P4/pn1pC2C1/2R3R1P/1r2B4/4A4/c3KAB2 r - - 0 1
+# 马封二线 底线横杀 07
+# 赛事: 中局大全 0000-00-00
+# 共27着
+g3g9
+e7g9
+b8d7
+e9f9
+c3f3
+e8f7
+h4f4
+f7e8
+f4d4
+e8f7
+e4f4
+f7e8
+f4h4
+e8f7
+d4f4
+f7e8
+f4a4
+e8f7
+h4f4
+f7e8
+f4c4
+e8f7
+f3f7
+c7f7
+c4c9
+d9e8
+a4a9

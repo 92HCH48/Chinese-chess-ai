@@ -1,0 +1,27 @@
+# FEN 3c1k3/4P4/b2P1rP2/4p4/1r7/8C/4P3R/7R1/3p1p3/4K4 r - - 0 1
+# 琴瑟间钟
+# 赛事: 心武残编 0000-00-00
+# 共23着
+i4f4
+f7g7
+i3i9
+g7g9
+e8e9
+f9e9
+f4e4
+b5e5
+i9g9
+d9g9
+h2h6
+e5e4
+e3e4
+d1e1
+e0d0
+g9g0
+h6e6
+e9f9
+e6f6
+f9e9
+f6f1
+e1f1
+e4e5

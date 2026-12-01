@@ -1,0 +1,37 @@
+# FEN 9/4a4/4k4/9/7R1/9/9/r2AB4/1pr6/3K3R1 r - - 0 1
+# 云开雾敛
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共33着
+h5e5
+e7d7
+e5d5
+d7e7
+h0e0
+c1c5
+e2c4
+e7f7
+c4a2
+c5d5
+e0e4
+d5d2
+d0e0
+d2f2
+e4e7
+f7f8
+e7e8
+f8f9
+e8e4
+b1c1
+e0e1
+f2f1
+e1e2
+c1d1
+e2d2
+d1e1
+d2e2
+e1d1
+e2d2
+d1c1
+d2e2
+f1f0
+e2e1

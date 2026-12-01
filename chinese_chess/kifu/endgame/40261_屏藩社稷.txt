@@ -1,0 +1,29 @@
+# FEN 1P1k2b2/4PP3/4b4/9/4R4/pp2R4/9/N1p1Bp3/3r1p3/1C2K4 r - - 0 1
+# 屏藩社稷
+# 赛事: 心武残编 0000-00-00
+# 共25着
+e5d5
+d1d5
+e2c0
+f2e2
+e4e2
+d5h5
+b9c9
+e7c9
+e8d8
+d9d8
+e2e8
+d8d7
+c0e2
+h5h1
+e2g4
+c2b2
+a2b4
+a4b4
+e8e6
+f1e1
+e6e1
+h1e1
+e0e1
+b4c4
+b0d0

@@ -1,0 +1,47 @@
+# FEN 4k4/2P6/3ab1P2/2r5p/2b6/6P2/4rR3/4B4/3pp4/2B2K3 r - - 0 1
+# 兵贵神速
+# 赛事: 心武残编 0000-00-00
+# 共43着
+f3f9
+e9e8
+f9f8
+e8e9
+c8d8
+c6f6
+f8f6
+d7e8
+g7f7
+e3d3
+f7f8
+d3d8
+f8e8
+e9e8
+f6f8
+e8e9
+f8d8
+i6i5
+d8d3
+i5i4
+e2g0
+i4h4
+g0i2
+h4h3
+g4g5
+h3h2
+g5f5
+e7g9
+f5e5
+d1c1
+d3h3
+c1d1
+h3d3
+d1c1
+d3h3
+h2g2
+h3h1
+c1d1
+e5e6
+g2f2
+c0a2
+e9f9
+e6f6

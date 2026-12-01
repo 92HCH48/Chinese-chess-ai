@@ -1,0 +1,25 @@
+# FEN 3Rck3/9/3aP4/9/8P/2P6/5p3/3pR3B/3p1p3/4K4 r - - 0 1
+# 第233局 诱羌增灶
+# 赛事: 渊深海阔
+# 共21着
+d9e9
+f9e9
+e2e6
+d1e1
+e6e1
+f1e1
+e0e1
+f3f2
+i2g4
+e9f9
+e7f7
+d7e8
+i5h5
+e8f7
+h5g5
+f7e8
+g5f5
+f9e9
+c4c5
+e9d9
+c5d5

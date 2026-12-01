@@ -1,0 +1,47 @@
+# FEN 1P1ak4/4a4/b1C1b4/9/6NRR/9/P7p/4B4/1r1p1p3/4K4 r - - 0 1
+# 勒马听风
+# 赛事: 心武残编 0000-00-00
+# 共43着
+i5i9
+e7g9
+c7c9
+a7c9
+i9g9
+e8f9
+g5f7
+e9e8
+f7d6
+e8d8
+h5h8
+d9e8
+d6f7
+d8d7
+f7e5
+d7d8
+e5c6
+d8d9
+g9f9
+e8f9
+c6b8
+b1b8
+b9c9
+d9e9
+h8b8
+f1e1
+e0f0
+i3h3
+b8f8
+f9e8
+f8f3
+h3g3
+f3e3
+d1d0
+c9d9
+e9d9
+e3d3
+d9e9
+d3d0
+g3g2
+d0d5
+g2g1
+d5f5

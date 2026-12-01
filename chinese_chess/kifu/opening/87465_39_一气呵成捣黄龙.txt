@@ -1,0 +1,21 @@
+# FEN 2bakab2/9/c1n1c1n2/p1p1p3p/1r4p2/4P4/P1P1N1r1P/2N1C4/3RCR3/2BAKAB2 r - - 0 1
+# 39 一气呵成捣黄龙
+# 赛事: 中局大全 0000-00-00
+# 共17着
+d1d8
+g7f5
+e4e5
+f5e3
+c2e3
+a7a3
+e3d5
+g3d3
+d5e7
+d3d8
+f1f9
+e9e8
+e5e6
+d8d1
+e6d6
+e8d8
+f9d9

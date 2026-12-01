@@ -1,0 +1,40 @@
+# FEN 1cba1k3/4a4/4P4/8R/6P2/2p1p1R1C/2P6/2r5B/3p2pN1/1pC1K1B2 r - - 0 1
+# 第247局 三倒铜旗
+# 赛事: 渊深海阔
+# 共36着
+g4f4
+e4f4
+i4c4
+c2c3
+i6i9
+f9f8
+c4c8
+c3c8
+i9i8
+f8f9
+c0c9
+c8c9
+i8i9
+f9f8
+e7e8
+d9e8
+i9c9
+b0c0
+c9c0
+g1h1
+c0c4
+b9e9
+e0f0
+d1e1
+c4f4
+e8f7
+f4g4
+e9a9
+g5g6
+a9a1
+g6g7
+h1g1
+g4g1
+a1g1
+g7f7
+f8e8

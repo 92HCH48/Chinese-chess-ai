@@ -1,0 +1,27 @@
+# FEN r1nakab2/5R3/1c4n1c/p1p1p3p/2b3p2/3R5/P1N1P2rP/2C1C1N1B/9/2BAKA3 r - - 0 1
+# 23 妙弃双车成杀局
+# 赛事: 中局大全 0000-00-00
+# 共23着
+g2f4
+h3h6
+f4e6
+c5e7
+c3d5
+d9e8
+e6g7
+b7g7
+d5e7
+c9d7
+c2d2
+a9a7
+d4b4
+a7a9
+b4f4
+i7i9
+e7g8
+d7f8
+f4f8
+e9d9
+d2d1
+h6h8
+f8f9

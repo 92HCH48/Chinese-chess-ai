@@ -1,0 +1,30 @@
+# FEN 2b1ck1P1/4P4/4b4/9/9/8R/8R/4n3C/3r1r3/1p2KN3 r - - 0 1
+# 009海晏河清
+# 赛事: 韬略元机 0000-00-00
+# 共26着
+i3f3
+f1f3
+f0e2
+d1i1
+i2f2
+f3f2
+i4i1
+f2e2
+e0d0
+e2f2
+i1g1
+e9d9
+g1g8
+f2f5
+e8f8
+f9e9
+h9g9
+f5d5
+d0e0
+d5e5
+e0d0
+e7g5
+f8e8
+e5e8
+g8e8
+e9e8

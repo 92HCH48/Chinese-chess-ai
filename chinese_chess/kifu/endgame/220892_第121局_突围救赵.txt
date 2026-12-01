@@ -1,0 +1,35 @@
+# FEN 2bak4/7R1/4ba3/5R3/6N2/4c4/8c/r3B4/1r2A1p2/3K1AB2 r - - 0 1
+# 第121局 突围救赵
+# 赛事: 渊深海阔
+# 共31着
+g5f7
+e9f9
+e2c0
+i3d3
+f7h6
+f9e9
+h6g8
+e9e8
+g8e7
+e8e7
+f6e6
+e7f7
+e6e4
+a2c2
+g0e2
+d3d1
+d0e0
+c2c0
+e1d0
+g1f1
+e4f4
+f7e7
+h8f8
+f1f0
+f4f0
+d1f1
+f0f1
+b1f1
+f8f1
+c0c2
+f1f2

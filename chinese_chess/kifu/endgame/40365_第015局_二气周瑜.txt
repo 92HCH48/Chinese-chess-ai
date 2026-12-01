@@ -1,0 +1,28 @@
+# FEN rc3k1P1/4P4/4b4/9/c8/8R/P7R/6p1C/4pr3/2BK2B2 r - - 0 1
+# 第015局 二气周瑜
+# 赛事: 渊深海阔 0000-00-00
+# 共24着
+i3f3
+a5f5
+i4d4
+b9h9
+f3f1
+h9h0
+f1f0
+h0f0
+i2i9
+f0e0
+d4f4
+a9a5
+i9i5
+e7g5
+f4f5
+a5f5
+i5f5
+e0e8
+f5e5
+g2f2
+g0e2
+f2f1
+e5e1
+f1e1

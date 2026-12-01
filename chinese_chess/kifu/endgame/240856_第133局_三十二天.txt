@@ -1,0 +1,23 @@
+# FEN 2b1kaRn1/4a4/4bR1n1/p1pNp1N1p/3P5/2B6/PCP3P1P/3pC4/2r1Ar3/c2K1AB1c r - - 0 1
+# 第133局 三十二天
+# 赛事: 渊深海阔
+# 共19着
+g9f9
+e8f9
+b3b9
+c9a7
+f7e7
+f9e8
+e7e8
+e9d9
+e8e9
+d9d8
+e9d9
+d8d9
+g6e7
+d9d8
+e7c6
+d8d9
+c6b8
+d9d8
+d6b7

@@ -1,0 +1,33 @@
+# FEN 2bk1ab2/4a4/9/p1P6/3NC4/4Pp3/P5n2/4B3N/4Ar3/1RBAK2cr r - - 0 1
+# 第004局 良将安边
+# 赛事: 适情雅趣 0000-00-00
+# 共29着
+d5c7
+d9d8
+b0b8
+d8d7
+c6d6
+d7e7
+c7e6
+e7f7
+e6g5
+f7f8
+g5h7
+f8f7
+h7g9
+f7f8
+g9h7
+f8f7
+b8b7
+c9e7
+e5i5
+i0i2
+h7g5
+f7f8
+b7e7
+g3h1
+e7f7
+e8f7
+g5e6
+f8e8
+i5e5

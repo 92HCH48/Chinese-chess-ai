@@ -1,0 +1,36 @@
+# FEN 2ck5/4PR3/3rb4/3r2N1C/8C/2B6/4n4/4B3R/4p2c1/5K1p1 r - - 0 1
+# 第249局 十八学士
+# 赛事: 渊深海阔
+# 共32着
+i6d6
+d7d6
+e8d8
+d6d8
+f8d8
+d9d8
+i2h2
+e3g2
+h2g2
+h1i1
+g2i2
+i1f1
+i2i0
+h0i0
+i5e5
+c9f9
+g6f8
+e1d1
+e5f5
+d1e1
+f5e5
+e1d1
+e5f5
+f1f8
+f5f9
+d1e1
+f9b9
+f8h8
+b9b0
+h8h0
+b0h0
+i0h0

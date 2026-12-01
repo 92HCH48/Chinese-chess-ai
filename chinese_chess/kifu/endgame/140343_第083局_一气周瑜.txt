@@ -1,0 +1,24 @@
+# FEN rc3k1N1/4P4/4b1P2/8R/4n3R/9/9/4Br2C/4p4/1p1K5 r - - 0 1
+# 第083局 一气周瑜
+# 赛事: 渊深海阔
+# 共20着
+i5f5
+e5f7
+i6c6
+b0c0
+c6c0
+b9h9
+e8f8
+f9e9
+i2i9
+h9h0
+f5f2
+a9a7
+f8f9
+e9f9
+f2f7
+f9e9
+c0c9
+e7c9
+f7a7
+c9a7

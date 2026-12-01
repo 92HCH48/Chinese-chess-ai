@@ -1,0 +1,52 @@
+# FEN 1c1a1k3/3PP4/b1PP1rP2/9/9/9/4n3C/R3B3R/4p4/1p1K5 r - - 0 1
+# 奇峰双插
+# 赛事: 心武残编 0000-00-00
+# 共48着
+e8f8
+f7f8
+i3f3
+f8i8
+g7f7
+f9e9
+a2d2
+e3c2
+d2c2
+i8i2
+d8e8
+d9e8
+f3e3
+e9f9
+e3e1
+b9d9
+d7e7
+e8d7
+c2d2
+i2e2
+e1f1
+f9e9
+c7d7
+a7c5
+d2d6
+b0c0
+d0d1
+e2e6
+f1f2
+e6d6
+d1e1
+d6e6
+f2e2
+c5e7
+f7f8
+d9a9
+e1d1
+a9d9
+d1e1
+d9a9
+e1d1
+a9a8
+d7e7
+e6e2
+e7e8
+e2e8
+f8e8
+e9e8

@@ -3,7 +3,7 @@
 统一对弈决策器: 封装三种 AI 模式
   search : 纯 Alpha-Beta 搜索
   net    : 纯神经网络决策
-  hybrid : 网络引导搜索 (策略概率排序 + 网络价值评估叶节点)
+  hybrid : 网络引导搜索 (策略概率排序 + 可选网络价值叶评估)
 """
 
 import numpy as np
@@ -13,7 +13,10 @@ from encode import board_to_tensor, flatten_tensor, index_to_rc
 from network import PolicyValueNet
 from conv_network import ConvPolicyValueNet
 from ai import ChessAI
-from evaluate import PIECE_VALUE
+from evaluate import evaluate, PIECE_VALUE
+
+# 价值头输出是 tanh(score / VALUE_SCALE), 这里按同一尺度换算回分值
+VALUE_SCALE = 600.0
 
 
 def load_net(weights_path):
@@ -28,7 +31,7 @@ def load_net(weights_path):
 
 
 class NetPlayer:
-    """纯神经网络玩家。"""
+    """纯神经网络玩家: 只在合法着法里取策略概率最大的一个。"""
 
     def __init__(self, weights_path):
         self.net = load_net(weights_path)
@@ -55,31 +58,84 @@ class NetPlayer:
         _, value = self.net.predict(x)
         return value
 
+
 class HybridAI(ChessAI):
     """棋谱增强的搜索引擎。
 
-    直接继承 ChessAI 的全套强搜索(深 Alpha-Beta、置换表、空着裁剪、
-    静态搜索), 仅在走法排序时给安静走法叠加棋谱策略网络的优先级。
-    不使用网络价值头(棋谱训练未训练价值), 叶节点仍走手工评估。
+    在 ChessAI 的全套强搜索之上:
+      - 走法排序时给"安静走法"叠加策略网络优先级;
+      - 可选: 叶节点用网络价值头(需 value_blend > 0)。
+
+    两个关键的成本控制(实测必需, 否则网络是净亏):
+      - net_ply_limit: 只在搜索树前 N 层调用网络。实测一次推理约 33 µs,
+        等于一个搜索节点的 69%; 不限制层数时, 同样深度下墙钟反而慢 16%。
+      - policy_cache: 同一局面在一次搜索里会被反复排序, 按 zobrist 缓存后
+        重复局面只推理一次。
     """
 
     def __init__(self, weights_path, level='normal', max_depth=5,
-                 time_ms=4000, blend=0.0, policy_weight=400.0):
+                 time_ms=4000, blend=0.0, policy_weight=400.0,
+                 net_ply_limit=3, policy_cache=True, value_blend=0.0):
+        # 必须先建好缓存: super().__init__ 会调用 _reset_search_tables()
+        self._pcache = {}
         super().__init__(level)
         self.max_depth = max_depth
         self.time_ms = time_ms
         self.policy_weight = policy_weight
+        self.net_ply_limit = net_ply_limit
+        self.policy_cache = policy_cache
+        self.value_blend = float(value_blend)
         self.net = load_net(weights_path)
 
-    def set_level(self, level):
-        super().set_level(level)
+    # ---------- 缓存生命周期 ----------
+    def _reset_search_tables(self):
+        super()._reset_search_tables()
+        # choose_move 每次都会经过这里, 顺便清掉跨步的策略缓存, 避免无限增长
+        cache = getattr(self, '_pcache', None)
+        if cache is not None:
+            cache.clear()
+
+    def _net_outputs(self, board):
+        """(policy(90,), value(float)), 按局面哈希缓存。"""
+        key = board.zobrist
+        hit = self._pcache.get(key)
+        if hit is None:
+            x = flatten_tensor(board_to_tensor(board))
+            probs, value = self.net.predict(x)
+            hit = (np.asarray(probs, dtype=np.float64).reshape(-1),
+                   float(np.asarray(value).reshape(-1)[0]))
+            if self.policy_cache:
+                self._pcache[key] = hit
+        return hit
 
     def _get_policy(self, board):
-        x = flatten_tensor(board_to_tensor(board))
-        probs, _ = self.net.predict(x)
-        return probs
+        return self._net_outputs(board)[0]
 
+    # ---------- 叶评估: 可选融合网络价值 ----------
+    def leaf_eval(self, board):
+        """value_blend=0 用手工评估(默认);
+        =1 完全用网络价值(此时连 evaluate() 都不用调, 单叶成本更低);
+        0<v<1 两者加权(需要同时算, 会更贵)。"""
+        if self.value_blend <= 0.0:
+            return evaluate(board) * board.side
+        try:
+            v = self._net_outputs(board)[1]
+        except Exception:
+            return evaluate(board) * board.side
+        if self.value_blend >= 1.0:
+            return v * VALUE_SCALE
+        heur = evaluate(board) * board.side
+        return (1.0 - self.value_blend) * heur + \
+            self.value_blend * v * VALUE_SCALE
+
+    # ---------- 走法排序 ----------
     def order_moves(self, board, moves, tt_move, ply=0):
+        # 深层节点: 直接用父类的纯 CPU 排序, 省掉网络推理。
+        # 残局(盘面已简化)同样不用网络 —— 它是用大师棋谱训的, 残局里没有
+        # "该怎么赢"的概念, 而它的排序分会改变 LMR 裁掉哪些着法, 反而有害
+        # (实测车兵 vs 士象全: 用网络 100 手收不了尾, 关掉 24 手取胜)。
+        if ply > self.net_ply_limit or not getattr(self, '_net_ok', True):
+            return super().order_moves(board, moves, tt_move, ply)
         try:
             policy = self._get_policy(board)
         except Exception:
@@ -128,5 +184,9 @@ def make_player(config, level='normal', weights_path='model/weights.npz'):
         return HybridAI(weights_path, level,
                         max_depth=config.get('max_depth', 3),
                         time_ms=config.get('time_ms', 200),
-                        blend=config.get('blend', 0.35))
+                        blend=config.get('blend', 0.35),
+                        policy_weight=config.get('policy_weight', 400.0),
+                        net_ply_limit=config.get('net_ply_limit', 3),
+                        policy_cache=config.get('policy_cache', True),
+                        value_blend=config.get('value_blend', 0.0))
     raise ValueError(mode)

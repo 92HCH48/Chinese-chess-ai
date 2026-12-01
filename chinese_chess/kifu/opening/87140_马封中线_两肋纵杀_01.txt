@@ -1,0 +1,31 @@
+# FEN 1r1a1ab2/4k4/4b4/p7p/2p3p2/7NP/PR7/5R2C/2r1A4/2B1KAn1c r - - 0 1
+# 马封中线 两肋纵杀 01
+# 赛事: 中局大全 0000-00-00
+# 共27着
+f2f8
+e8f8
+h4g6
+f8e8
+i2e2
+e7c9
+g6e5
+c9e7
+e5c6
+e7c9
+b3e3
+c9e7
+e3f3
+e7c9
+c6e5
+c9e7
+e5f7
+e7c9
+f7d6
+e8e9
+f3e3
+c9e7
+e3d3
+f9e8
+d6c8
+e9f9
+d3f3

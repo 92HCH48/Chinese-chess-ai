@@ -1,0 +1,27 @@
+# FEN 3k2b2/4P4/b3c4/9/8R/9/8R/5p3/3rp4/5K1CC r - - 0 1
+# 第171局 子围聘郑、桃红柳绿
+# 赛事: 渊深海阔
+# 共23着
+i3d3
+e7d7
+d3f3
+f2f1
+f3f1
+e1f1
+f0e0
+d7h7
+i5e5
+a7c5
+i0i9
+g9i7
+i9e9
+h7e7
+e9e7
+c5e7
+e5e7
+i7g5
+e7e5
+d1e1
+e5e1
+f1e1
+e0e1

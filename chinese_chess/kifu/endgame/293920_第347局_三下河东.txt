@@ -1,0 +1,39 @@
+# FEN 3k4C/4a1NC1/5a3/9/9/9/3p5/9/2p1rp3/3K5 r - - 0 1
+# 第347局 三下河东
+# 赛事: 渊深海阔
+# 共35着
+g8e9
+e8f9
+e9f7
+e1e9
+f7e9
+c1d1
+d0e0
+d1e1
+e0d0
+d9d8
+i9i8
+d8d9
+h8h9
+d9d8
+e9f7
+d8e8
+f7h8
+e8e7
+h8g6
+e7e8
+h9h8
+e8e9
+g6e7
+f9e8
+i8e8
+d3d2
+e8e1
+f1e1
+e7g8
+e9d9
+h8h1
+d2d1
+h1d1
+e1d1
+d0e0

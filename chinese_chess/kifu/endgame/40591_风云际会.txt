@@ -1,0 +1,30 @@
+# FEN 5kb2/4a2R1/c3ba3/1NR4Cp/9/9/4P3P/4pp3/4p1p2/2B2K3 r - - 0 1
+# 风云际会
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共26着
+h8f8
+f9e9
+b6c8
+e9d9
+c6d6
+a7d7
+d6d7
+e8d7
+c8e7
+d9e9
+f8f9
+e9e8
+h6e6
+e8e7
+e6e2
+f2e2
+f9f7
+e7e8
+c0e2
+g1f1
+f7f1
+e1f1
+f0f1
+i6i5
+e3e4
+g9i7

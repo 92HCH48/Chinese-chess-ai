@@ -1,0 +1,46 @@
+# FEN 2b1k2C1/3Pa3r/1n2baR1n/1R7/6C2/9/9/3p5/4pp3/3K1p3 r - - 0 1
+# 剑门设险
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共42着
+g7g9
+e8f9
+g5e5
+i8e8
+g9g2
+i7h9
+d8d9
+e9d9
+g2d2
+e8d8
+d2d8
+b7d8
+b6b9
+f0e0
+e5e0
+e1e0
+d0d1
+d9e9
+b9c9
+e9e8
+c9c8
+e8e9
+c8d8
+f7e8
+d8b8
+h9f8
+b8b7
+e7c9
+b7b9
+e8d9
+b9c9
+f8d7
+c9c4
+d9e8
+c4e4
+f1f0
+d1e1
+e9d9
+e4d4
+d9d8
+e1d1
+f0g0

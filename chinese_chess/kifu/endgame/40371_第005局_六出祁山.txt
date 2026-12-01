@@ -1,0 +1,34 @@
+# FEN 2b1k4/3naP3/b3c4/p1p3p2/7CR/8R/P1P3P1P/2r1p4/4p4/3K5 r - - 0 1
+# 第005局 六出祁山
+# 赛事: 渊深海阔 0000-00-00
+# 共30着
+i5i9
+e8f9
+h5h9
+f9e8
+f8f9
+e9f9
+h9h2
+f9f8
+i4f4
+e7f7
+h2c2
+e2d2
+i9i8
+f8f9
+f4f7
+e8f7
+i8d8
+d2c2
+d8d1
+e1d1
+d0d1
+a6a5
+i3i4
+c9e7
+i4i5
+g6g5
+i5h5
+c6c5
+h5h6
+f7e8

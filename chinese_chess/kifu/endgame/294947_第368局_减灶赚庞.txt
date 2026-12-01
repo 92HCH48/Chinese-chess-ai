@@ -1,0 +1,24 @@
+# FEN 4k1b2/P2P2PP1/9/9/2P5R/6B1C/9/3p5/4r3c/3K3p1 r - - 0 1
+# 第368局 减灶赚庞
+# 赛事: 渊深海阔
+# 共20着
+i5e5
+g9e7
+d8d9
+e9d9
+e5d5
+d9e9
+g4i2
+d2d1
+d5d1
+i1d1
+g8f8
+d1d8
+i4i8
+e7g5
+h8g8
+e1e5
+f8e8
+e5e8
+i8e8
+e9e8

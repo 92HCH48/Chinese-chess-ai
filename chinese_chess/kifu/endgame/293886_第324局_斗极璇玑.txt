@@ -1,0 +1,35 @@
+# FEN 4k4/9/3aP3b/9/9/9/3p5/4R2n1/3p1p3/4K4 r - - 0 1
+# 第324局 斗极璇玑
+# 赛事: 渊深海阔
+# 共31着
+e2b2
+d1e1
+e0d0
+e9f9
+b2b9
+f9f8
+b9b6
+f8f9
+e7f7
+f9e9
+b6e6
+e9d9
+e6d6
+h2f3
+d6d3
+f3e5
+d3e3
+e5f7
+e3e7
+f7g5
+e7d7
+d9e9
+d7i7
+e9f9
+i7e7
+g5h3
+e7e2
+h3i5
+e2h2
+i5g6
+h2e2

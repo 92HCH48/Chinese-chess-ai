@@ -1,0 +1,40 @@
+# FEN 2bak4/4a4/4b4/9/1PP3NRR/9/9/5p3/1Nc1p4/3p1K3 r - - 0 1
+# 第128局 龙马负图
+# 赛事: 渊深海阔
+# 共36着
+i5i9
+e7g9
+i9g9
+e8f9
+g5f7
+e9e8
+f7d6
+e8d8
+g9g8
+d9e8
+g8e8
+f9e8
+d6b7
+d8d7
+h5d5
+d7e7
+d5e5
+e7d7
+b7c9
+c1c9
+e5e1
+c9f9
+e1f1
+d7e7
+b1d2
+f2f1
+f0f1
+e8f7
+d2f3
+f9f3
+c5d5
+f3h3
+b5c5
+h3h9
+d5e5
+h9e9

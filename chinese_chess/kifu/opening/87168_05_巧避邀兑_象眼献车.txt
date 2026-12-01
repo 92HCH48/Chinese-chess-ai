@@ -1,0 +1,34 @@
+# FEN 2bcka3/4a4/2n1bcnr1/p1p3R1p/1C4p2/2P1r4/P1C3P1P/N3B1N2/4A4/3RKAB2 r - - 0 1
+# 05 巧避邀兑 象眼献车
+# 赛事: 中局大全 1984-04-12
+# 红方: 于幼华   黑方: 柳大华   结果: 红胜
+# 共29着
+c3c6
+f7f8
+b5b7
+f8g8
+g6f6
+e4e6
+d0d8
+c9a7
+f6f8
+g7h5
+c4c5
+g8g7
+d8c8
+h5g3
+a2c3
+a7c9
+c3b5
+g3e2
+g0e2
+g7g2
+c8d8
+c9a7
+b5c7
+e6e2
+b7b9
+a7c9
+c6c9
+d9b9
+d8d9

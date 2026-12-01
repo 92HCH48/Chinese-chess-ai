@@ -1,0 +1,31 @@
+# FEN 3ak1b2/9/4ba3/5R1N1/9/4c4/9/2r1B4/3rA4/2B1KA1R1 r - - 0 1
+# 054文广征蛮
+# 赛事: 韬略元机 0000-00-00
+# 共27着
+h6f7
+e9f9
+f7g9
+f9e9
+g9f7
+e9f9
+h0h9
+f9f8
+h9h8
+f8f9
+f7h6
+f9e9
+h6g8
+e9e8
+f6c6
+e8d8
+g8f6
+d9e8
+h8e8
+d8d9
+f6e4
+c2c6
+c0a2
+c6e6
+e8c8
+e6e4
+c8c2

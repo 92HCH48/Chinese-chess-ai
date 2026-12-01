@@ -1,0 +1,17 @@
+# FEN 2bakab2/3R5/2n3n2/p3p1p1p/3Nc4/2P2R3/6r1P/B2CC4/2r1A4/3K1ABcP r - - 0 1
+# 控二纵断 同步横杀 01
+# 赛事: 中局大全 0000-00-00
+# 共13着
+d5c7
+f9e8
+f4f7
+g3e3
+e2e5
+e6e5
+d2d9
+e8f7
+d9g9
+f7e8
+g9c9
+e9f9
+c7d9

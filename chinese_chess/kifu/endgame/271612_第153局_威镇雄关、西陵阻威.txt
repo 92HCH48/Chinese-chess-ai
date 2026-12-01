@@ -1,0 +1,38 @@
+# FEN r2aka2P/6rC1/1R2b4/1P1N4p/9/9/9/9/p6pc/4K1p2 r - - 0 1
+# 第153局 威镇雄关、西陵阻威
+# 赛事: 渊深海阔
+# 共34着
+d6c8
+g8c8
+b7e7
+f9e8
+h8c8
+a1b1
+e7a7
+a9c9
+a7h7
+g0f0
+e0f0
+c9c8
+h7h9
+e8f9
+h9f9
+e9e8
+f9f8
+e8e9
+f8c8
+b1c1
+c8c3
+c1d1
+c3e3
+d9e8
+f0e0
+h1h0
+e0f0
+d1e1
+e3e1
+h0g0
+f0f1
+i1e1
+f1e1
+i6i5

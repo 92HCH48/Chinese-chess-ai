@@ -1,0 +1,26 @@
+# FEN 3c1k3/2rPP4/5r3/8C/2p5C/2P3R2/9/B3B3R/3p1p3/4K4 r - - 0 1
+# 第164局 田单掠阵
+# 赛事: 渊深海阔
+# 共22着
+i6f6
+f7f6
+i5f5
+f6g6
+i2i9
+d9i9
+g4g6
+d1e1
+e0d0
+c8d8
+e8d8
+f1f0
+g6g0
+f0g0
+e2g0
+i9i0
+g0i2
+c5c4
+a2c4
+i0e0
+i2g4
+f9f8

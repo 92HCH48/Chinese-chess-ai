@@ -1,0 +1,33 @@
+# FEN rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/R1BAKABNR r - - 0 1
+# 042让左马得先顺手炮局(局23 甲 着2)
+# 赛事: 韬略元机 0000-00-00
+# 共29着
+h2e2
+h7e7
+h0g2
+h9g7
+i0i1
+i9h9
+i1d1
+f9e8
+d1d8
+b9a7
+a0a1
+h9h3
+a1f1
+h3g3
+f1f8
+e7e3
+g2e3
+g3e3
+b2b1
+g6g5
+b1e1
+e3c3
+e2e8
+d9e8
+e1e8
+b7e7
+f0e1
+c3c5
+e8e6

@@ -1,0 +1,45 @@
+# FEN 3ak4/4a4/4b4/9/2p5P/2r6/9/6p2/2R1p4/5K2R r - - 0 1
+# 蚯蚓降龙
+# 赛事: 心武残编 0000-00-00
+# 共41着
+c1c4
+g2g1
+c4f4
+c5c4
+i5h5
+e7g9
+h5g5
+c4d4
+g5f5
+e8f9
+f5e5
+d9e8
+e5e6
+d4e4
+f4f5
+e4e3
+e6f6
+e3e2
+i0h0
+e9d9
+f5f3
+e8d7
+f6e6
+d7e8
+e6f6
+e8d7
+f6e6
+f9e8
+e6d6
+e2d2
+d6d7
+d2d1
+d7d8
+d9d8
+f3d3
+e8d7
+d3f3
+d7e8
+f3d3
+e8d7
+d3f3

@@ -1,0 +1,48 @@
+# FEN 4rk3/3P5/4bP3/3P5/9/8C/8C/B3n2pR/1p1p1r3/1p1AK1R2 r - - 0 1
+# 国静兵闲
+# 赛事: 心武残编 0000-00-00
+# 共44着
+i3f3
+f1f3
+i4f4
+e2f4
+f7f8
+f9f8
+d8e8
+e9e8
+g0g8
+f8f9
+i2i9
+e7g9
+g8e8
+d1d0
+e0e1
+f4d3
+e1d1
+b1c1
+d1d2
+f3f2
+e8e2
+f2f1
+i9g9
+f9f8
+e2h2
+f1d1
+d2e2
+d3f4
+e2f2
+d1d2
+f2f1
+d2h2
+g9g4
+c1d1
+g4f4
+f8e8
+f4e4
+e8d8
+e4e7
+h2d2
+d6d7
+d2d7
+e7d7
+d8d7

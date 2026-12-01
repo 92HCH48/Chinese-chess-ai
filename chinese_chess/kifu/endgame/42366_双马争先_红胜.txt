@@ -1,0 +1,27 @@
+# FEN 3a5/4a4/1N3k3/1Np1p4/9/9/6P1R/9/3p1pp2/r1c1K3R r - - 0 1
+# 双马争先 红胜
+# 赛事: 烂柯神机 0000-00-00
+# 共23着
+i3i7
+f7f8
+i7i8
+f8f9
+i8i9
+f9f8
+i0i8
+f8f7
+i9f9
+e8f9
+b7d8
+f7e7
+d8c6
+e7f7
+c6d8
+f7e7
+d8f9
+e7f7
+f9h8
+f7e7
+h8g6
+e7f7
+i8i7

@@ -1,0 +1,13 @@
+# FEN 1rbnkabr1/4a1c2/4c4/p1pP1R2p/3N3n1/2P6/P5p1P/1C2C4/4A4/RNBAK1B2 r - - 0 1
+# 31 弃车舍炮兵入宫
+# 赛事: 中局大全 0000-00-00
+# 共9着
+d6d7
+b9b2
+f6f8
+g8g0
+d7d8
+b2b7
+e0f0
+h5g7
+f8f9

@@ -1,0 +1,25 @@
+# FEN 2r1ka3/3Pa4/4b1CRN/9/9/6B2/8c/3NB3n/1p1pp4/5K3 r - - 0 1
+# 雅歌投壶
+# 赛事: 心武残编 0000-00-00
+# 共21着
+e2c4
+c9c4
+d2c4
+d1d0
+c4d2
+i3d3
+g7g9
+e7g9
+h7d7
+d3d8
+d7d8
+g9i7
+g4i2
+b1c1
+d8a8
+c1d1
+a8a0
+d0e0
+a0e0
+e1e0
+f0e0

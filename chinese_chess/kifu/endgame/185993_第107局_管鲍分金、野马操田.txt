@@ -1,0 +1,55 @@
+# FEN 2bak4/4a4/4b4/p8/6NRR/2B6/1rP1P3P/3pB4/4p4/3K5 r - - 0 1
+# 第107局 管鲍分金、野马操田
+# 赛事: 渊深海阔
+# 共51着
+i5i9
+e7g9
+i9g9
+e8f9
+g5f7
+e9e8
+f7d6
+e8d8
+d6f7
+d8e8
+f7d6
+e8d8
+g9g8
+d9e8
+d6f7
+d8d7
+f7e5
+d7d8
+e5c6
+d8d9
+h5d5
+d9e9
+e2c0
+b3c3
+c4a2
+e1d1
+d0e0
+c3e3
+e0f0
+d1e1
+d5f5
+e3i3
+g8g0
+d2d1
+c6e5
+d1d0
+e5f7
+e8f7
+f5e5
+f7e8
+e5e1
+i3f3
+e1f1
+d0e0
+f0e0
+f3f1
+g0g6
+a6a5
+g6a6
+f1f5
+c0e2

@@ -1,0 +1,43 @@
+# FEN 5a3/9/3ak4/9/4P4/8R/9/2n4p1/3pp2p1/5K3 r - - 0 1
+# 当前即是 红胜
+# 赛事: 烂柯神机 0000-00-00
+# 共39着
+i4i8
+d7e8
+i8i6
+e8d9
+i6e6
+e7d7
+e6d6
+d7e7
+d6d8
+e1f1
+f0f1
+h1g1
+f1f0
+g1g0
+f0f1
+c2e3
+f1f2
+h2g2
+f2e2
+e7f7
+d8d3
+e3g4
+d3f3
+f7e7
+e5e6
+e7e8
+f3f4
+g4f2
+f4f9
+f2e4
+e6d6
+e8d8
+d6d7
+d8d7
+f9d9
+d7e7
+d9e9
+e7f7
+e9e4

@@ -1,0 +1,15 @@
+# FEN 1rbaka2r/4n4/Cc7/p3p1p1p/9/6PN1/P1p1P2Cc/4B4/4A4/1RBAKR3 r - - 0 1
+# 21 舍炮进车控全局
+# 赛事: 中局大全 0000-00-00
+# 共11着
+b0b6
+e6e5
+h4g6
+i9h9
+g6e5
+e8c7
+a7c7
+h9h3
+b6b7
+b9b7
+e5d7

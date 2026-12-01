@@ -1,0 +1,29 @@
+# FEN P8/NC2k4/9/9/1R7/1CR6/7p1/5K3/1p1p1p1p1/2c1r4 r - - 0 1
+# 江心下钓
+# 赛事: 心武残编 0000-00-00
+# 共25着
+c4c8
+e8e9
+c8c9
+e9e8
+c9e9
+e8e9
+b8e8
+b1c1
+b4c4
+e0e7
+c4c0
+c1c0
+b5b9
+e9e8
+a8c9
+e8d8
+b9b7
+e7b7
+c9b7
+d8e8
+b7d6
+e8e7
+d6f5
+e7e8
+a9b9

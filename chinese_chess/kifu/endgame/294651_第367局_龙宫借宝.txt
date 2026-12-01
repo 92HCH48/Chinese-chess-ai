@@ -1,0 +1,34 @@
+# FEN 2n1k1P2/5P3/b8/7P1/9/6B2/3c5/8R/2p1r4/3K1p2C r - - 0 1
+# 第367局 龙宫借宝
+# 赛事: 渊深海阔
+# 共30着
+i2e2
+e9d9
+e2e1
+d3d1
+e1e9
+d9d8
+i0i8
+d8d7
+e9d9
+d7e7
+g4e2
+c9d7
+d9d8
+d1d8
+i8d8
+d7e5
+d8b8
+e5d3
+b8b0
+d3b2
+b0f0
+c1d1
+d0e0
+b2d3
+f0f3
+d3f2
+e0f0
+d1e1
+f3g3
+f2h1

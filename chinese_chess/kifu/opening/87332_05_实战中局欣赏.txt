@@ -1,0 +1,28 @@
+# FEN 2b1kab2/4a1c2/r1N6/p1pP1R2p/9/2P6/P4p2P/7C1/1r7/RcBAKAB2 r - - 0 1
+# 05 实战中局欣赏
+# 赛事: 中局大全 1977-03-27
+# 红方: 河北李来群   黑方: 安微蒋志梁   结果: 红胜
+# 共23着
+h2h9
+f3e3
+d6d7
+a7b7
+f6e6
+b1d1
+a0b0
+b7b0
+e6e3
+b0b8
+e3f3
+c9e7
+d7e7
+d1h1
+e7e8
+b8e8
+c0e2
+h1h9
+f3b3
+e8e2
+g0e2
+g8e8
+d0e1

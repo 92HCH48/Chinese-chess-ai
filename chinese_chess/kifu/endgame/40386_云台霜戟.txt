@@ -1,0 +1,37 @@
+# FEN 1r1k2P2/4P4/c7b/c8/2b5p/7R1/2P4R1/6pCB/2prp4/5KC2 r - - 0 1
+# 云台霜戟
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共33着
+h3d3
+a6d6
+d3d1
+b9b0
+g0b0
+c1d1
+h4a4
+i7g9
+a4a6
+d6b6
+a6a4
+b6d6
+b0b1
+g2f2
+a4f4
+f2f1
+f4f1
+e1f1
+b1f1
+d6f6
+f1g1
+g9i7
+h2h1
+a7f7
+f0e0
+f6e6
+h1d1
+i5i4
+d1d0
+f7e7
+e0f0
+e6e8
+f0f1

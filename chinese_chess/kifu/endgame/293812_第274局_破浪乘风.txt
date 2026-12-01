@@ -1,0 +1,49 @@
+# FEN 3k1r3/4P4/9/9/9/4p4/3p2CCR/B7B/p1p2p3/3K5 r - - 0 1
+# 第274局 破浪乘风
+# 赛事: 渊深海阔
+# 共45着
+h3h9
+f9h9
+g3g1
+c1d1
+g1d1
+d3e3
+d1d8
+f1e1
+i2g0
+h9g9
+g0i2
+g9f9
+e8f8
+e1e0
+d0e0
+f9f8
+d8d0
+e3f3
+i3i7
+e4e3
+i7d7
+d9e9
+d7e7
+e9f9
+e0e1
+f3f2
+e7e3
+f2f1
+e1d1
+f8f2
+i2g4
+a1b1
+e3e2
+b1c1
+d1d2
+f2f4
+e2e3
+f4b4
+d2e2
+b4f4
+e2d2
+f4f2
+e3e2
+f2e2
+d2e2

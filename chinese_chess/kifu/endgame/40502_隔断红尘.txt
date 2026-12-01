@@ -1,0 +1,31 @@
+# FEN 1N1k5/2P1a4/4ba3/8p/2pP5/6BRC/9/B8/2r6/3Kc1r2 r - - 0 1
+# 隔断红尘
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共27着
+h4h9
+e7g9
+h9g9
+e8f9
+g4e2
+c1d1
+d0d1
+g0g9
+i4a4
+e0a0
+c8d8
+d9e9
+b9c7
+f9e8
+a4b4
+g9g1
+d1d0
+g1b1
+b4b9
+b1b0
+d0d1
+b0b9
+c7b9
+a0h0
+d5c5
+h0h8
+c5c6

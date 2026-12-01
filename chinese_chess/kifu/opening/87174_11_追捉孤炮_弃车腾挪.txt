@@ -1,0 +1,38 @@
+# FEN rn2kabr1/4a4/4b1n1c/p1p1p3p/6p2/2P1P4/P5c1P/C1N1C1N1B/9/1RBAKA2R r - - 0 1
+# 11 追捉孤炮 弃车腾挪
+# 赛事: 中局大全 1979-05-06
+# 红方: 梁文斌   黑方: 戴荣光   结果: 红胜
+# 共33着
+b0b3
+g3h3
+i0h0
+h3h5
+f0e1
+b9c7
+h0f0
+c6c5
+e4e5
+h5e5
+c4c5
+e7c5
+f0f6
+c5e7
+c2e3
+e5c5
+f6g6
+h9h7
+b3b6
+a9d9
+b6c6
+d9d3
+a2b2
+d3b3
+b2d2
+c7a8
+e3d5
+b3b6
+c6c8
+c5c6
+d5b6
+c6g6
+c8c9

@@ -23,7 +23,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from board import Board, Move, RED, BLACK
 from ai import ChessAI  # 仅用于最终评估对比
 from encode import board_to_tensor, move_target_index
-from network import PolicyValueNet
+from network import PolicyValueNet, HIDDEN1, HIDDEN2
 from conv_network import ConvPolicyValueNet
 
 
@@ -81,6 +81,9 @@ def play_self_games(net, n_games, plies=80, exploration=0.15,
             target_idx = move_target_index(chosen)
             moves_record.append((tensor, target_idx))
             board.make_move(chosen)
+            # 三次重复判和: game_over 保持 False, 下面的标注逻辑会按和棋(0)处理
+            if board.is_draw():
+                break
 
         # 用最终局面价值标注所有步
         if game_over:
@@ -111,7 +114,7 @@ def play_self_games(net, n_games, plies=80, exploration=0.15,
 
 
 def self_play_train(model_dir='model', data_dir='data',
-                    net_type='fc', h1=384, h2=192,
+                    net_type='fc', h1=HIDDEN1, h2=HIDDEN2,
                     rounds=10, games_per_round=10,
                     train_epochs=10, exploration=0.15,
                     lr=0.001, batch_size=64):

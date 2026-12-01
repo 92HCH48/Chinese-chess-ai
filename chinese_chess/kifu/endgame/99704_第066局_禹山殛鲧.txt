@@ -1,0 +1,30 @@
+# FEN 2bk5/1R2a4/3ab3c/pC4RN1/9/9/P3P4/3pr4/2p1p4/3K2B2 r - - 0 1
+# 第066局 禹山殛鲧
+# 赛事: 渊深海阔
+# 共26着
+b8d8
+d9e9
+h6g8
+e9f9
+g6f6
+i7f7
+f6f7
+e8f7
+g8e7
+f9e9
+d8d9
+e9e8
+b6e6
+e8e7
+e6e2
+d2e2
+d9d7
+e7e8
+g0e2
+c1d1
+d7d1
+e1d1
+d0d1
+a6a5
+e3e4
+c9a7

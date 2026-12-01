@@ -1,0 +1,31 @@
+# FEN 1P3k3/9/2PP1arP1/9/9/9/9/4Rp3/3p5/1p2K1p2 r - - 0 1
+# 第317局 白水升龙
+# 赛事: 渊深海阔
+# 共27着
+e2e9
+f9f8
+h7g7
+g0f0
+e0f0
+f7e8
+g7f7
+f8f7
+d7e7
+f7e7
+e9h9
+d1e1
+h9h7
+e8f7
+c7d7
+e7e8
+h7h8
+e8e9
+h8h9
+e9e8
+d7d8
+e8d8
+h9h1
+f2f1
+h1f1
+e1f1
+f0f1

@@ -1,0 +1,28 @@
+# FEN 3ak4/4a4/b1C1b4/9/6NRR/2B6/2P1P4/9/cr1p1p3/2C1K4 r - - 0 1
+# 登高重九
+# 赛事: 心武残编 0000-00-00
+# 共24着
+h5h9
+e7g9
+c7e7
+e8f9
+g5f7
+e9e8
+i5a5
+a7c5
+h9h7
+e8f8
+e7e4
+d1e1
+e4e1
+f1e1
+e0f0
+e1f1
+f0e0
+f9e8
+h7h1
+e8f7
+h1f1
+b1f1
+a5a2
+f1f3

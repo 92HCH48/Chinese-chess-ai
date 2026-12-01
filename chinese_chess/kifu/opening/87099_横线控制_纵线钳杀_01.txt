@@ -1,0 +1,25 @@
+# FEN 2bak4/4a4/4bnR2/C1C5p/pn1PN4/8P/6P2/c2A5/1rp6/1cBAK1B2 r - - 0 1
+# 横线控制 纵线钳杀 01
+# 赛事: 中局大全 0000-00-00
+# 共21着
+e5f7
+e8f7
+c6e6
+e7g5
+e6e8
+e9f9
+e8d8
+b5d6
+a6i6
+g5e7
+i6e6
+f9f8
+e0f0
+e7g5
+g7g8
+f8f9
+g8g9
+f9f8
+g9e9
+b1b8
+e6f6

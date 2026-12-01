@@ -1,0 +1,30 @@
+# FEN 3k5/P3PP3/4b2P1/p8/6b2/6R2/P3R4/4BA1p1/1p1r1p3/4K4 r - - 0 1
+# 074负荆请罪
+# 赛事: 韬略元机 0000-00-00
+# 共26着
+g4d4
+d1d4
+f2e1
+b1c1
+e3f3
+f1e1
+e0e1
+d4d1
+e1e0
+h2g2
+e2g0
+d1d0
+e0e1
+c1d1
+e1f1
+g2g1
+f1f2
+d0f0
+f2e2
+f0f3
+f8f9
+f3f9
+a8b8
+f9e9
+e8e9
+d9d8

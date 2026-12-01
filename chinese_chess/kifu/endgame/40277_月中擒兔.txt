@@ -1,0 +1,55 @@
+# FEN 4ka3/3Ra4/4b1CR1/3Pp1pN1/8c/9/4P4/B1r1B4/c3r4/5K3 r - - 0 1
+# 月中擒兔
+# 赛事: 心武残编 0000-00-00
+# 共51着
+d8e8
+e9e8
+h7h8
+e8e9
+h6g8
+e9e8
+g8e7
+e8e7
+d6e6
+e7d7
+e6d6
+d7e7
+h8h5
+e1e0
+f0e0
+c2e2
+e0f0
+e2e3
+d6d7
+e7d7
+h5i5
+d7e7
+i5f5
+a1h1
+f5f7
+e7e8
+f7f8
+e8e7
+f8f9
+e7e8
+f9f2
+e3e4
+g7b7
+h1h0
+a2c4
+e4c4
+f2e2
+e8d8
+f0e0
+c4d4
+b7b9
+h0h7
+e2e8
+d8d9
+e8e9
+d9d8
+b9d9
+h7d7
+d9d7
+d4d7
+e9e5

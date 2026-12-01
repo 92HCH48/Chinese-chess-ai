@@ -1,0 +1,33 @@
+# FEN 5k3/4a4/4b3R/P7R/9/9/4p4/5p3/4p4/3p1K3 r - - 0 1
+# 乃服四夷
+# 赛事: 心武残编 0000-00-00
+# 共29着
+i6f6
+f9e9
+i7i9
+e7g9
+i9g9
+e8f9
+f6f9
+e9e8
+f9e9
+e8d8
+e9d9
+d8e8
+g9e9
+e8f8
+d9d8
+f8f7
+e9f9
+f7e7
+d8d0
+e3e2
+d0d1
+e1d1
+f9e9
+e7f7
+f0e0
+e2e1
+e9e1
+d1e1
+e0e1

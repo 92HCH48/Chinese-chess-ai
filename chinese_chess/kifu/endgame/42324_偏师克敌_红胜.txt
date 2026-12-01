@@ -1,0 +1,25 @@
+# FEN 5Nc1c/P4CP2/3Nka2b/5R3/6b2/9/9/C2AB4/2nr1p3/1r1AK1B1R r - - 0 1
+# 偏师克敌 红胜
+# 赛事: 烂柯神机 0000-00-00
+# 共21着
+f8c8
+i9f9
+f6f7
+e7e8
+f7f8
+e8e7
+i0i7
+g5i7
+c8c7
+e7d7
+a2a7
+b0b7
+c7i7
+b7a7
+f8f7
+d7d8
+i7i8
+f9f8
+f7f8
+d8d9
+f8f9

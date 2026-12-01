@@ -1,0 +1,41 @@
+# FEN 3aRab2/9/5k1P1/9/4p1bNC/P8/2p6/4B4/r2pA4/c3KAB2 r - - 0 1
+# 鸿门击斗
+# 赛事: 心武残编 0000-00-00
+# 共37着
+h7g7
+f7f8
+e9e7
+g5e7
+h5f6
+f9e8
+g7g8
+f8f9
+g8h8
+e8d7
+i5i9
+f9f8
+h8g8
+f8f7
+f6g4
+e7c5
+g4e5
+f7e7
+i9i4
+e7e8
+i4i8
+e8e7
+e5g6
+e7f7
+i8i4
+a1a4
+g6e5
+f7e7
+e2c4
+a4a6
+i4e4
+a6e6
+e4e6
+c3c2
+e5d3
+c2c1
+d3b2

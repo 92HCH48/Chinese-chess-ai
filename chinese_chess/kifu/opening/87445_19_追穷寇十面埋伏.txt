@@ -1,0 +1,25 @@
+# FEN 2bakab2/2r6/1C4n2/pRN1p3p/2p3P2/9/P1P5P/2n3cr1/7C1/2BAKABR1 r - - 0 1
+# 19 追穷寇十面埋伏
+# 赛事: 中局大全 0000-00-00
+# 共21着
+h1e1
+g2e2
+e1e6
+h2h0
+c6e7
+g7e6
+e7c8
+e6d8
+g0e2
+f9e8
+b7c7
+e9f9
+c7c9
+f9f8
+b6f6
+e8f7
+f6i6
+f7e8
+i6i8
+f8f7
+c8d6

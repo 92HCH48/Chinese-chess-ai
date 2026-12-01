@@ -8,8 +8,10 @@ import re
 import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
+import numpy as np
+
 from board import Board, Move, RED, BLACK
-from encode import board_to_tensor, move_target_index
+from encode import board_to_tensor, move_target_index, legal_mask_from_moves
 
 CN_NUM = {'一':1,'二':2,'三':3,'四':4,'五':5,'六':6,'七':7,'八':8,'九':9,
           '１':1,'２':2,'３':3,'４':4,'５':5,'６':6,'７':7,'８':8,'９':9,
@@ -65,7 +67,9 @@ def parse_chinese_move(s, board):
     if not starts:
         return None
 
-    straight_pieces = ('r', 'c', 'p')  # 车炮兵：进退走直线
+    straight_pieces = ('r', 'c', 'p', 'k')  # 车炮兵帅/将：进退走直线
+    # 原来的列表漏了 'k', 于是 "帅五进一" / "将5进1" 被当成"目标路数"处理,
+    # 永远解析失败(而且失败一次会让整局棋谱在这一步之后全部错位)。
 
     for sr in starts:
         if action == '平':
@@ -81,9 +85,12 @@ def parse_chinese_move(s, board):
             else:
                 # 马相仕帅：end_raw 是目标路数
                 tc = 9 - end_raw if board.side == RED else end_raw - 1
-                # 行偏移需从合法走法中匹配列号
+                # 行偏移需从合法走法中匹配列号; 并且必须校验进退方向 —— 原来
+                # 只要目标列相同就返回第一个匹配, 而同一目标列往往既有进也有退
+                # 的走法, 于是 "马五进三" 可能被解析成往后退的那一步。
                 for m in board.gen_legal_moves():
-                    if m.fr == sr and m.fc == start_col and m.tc == tc:
+                    if m.fr == sr and m.fc == start_col and m.tc == tc \
+                            and (m.tr - m.fr) * direction > 0:
                         return m
                 continue
             m = _find_legal(board, sr, start_col, tr, tc)
@@ -160,14 +167,25 @@ def _read_text(filepath):
     return raw.decode('utf-8', errors='ignore')
 
 
-def parse_game_file(filepath):
-    """解析一个棋谱文件，支持一个文件里含多局（遇到非法走法自动开新局）。"""
+def parse_game_file(filepath, quiet=True):
+    """解析一个棋谱文件（一个文件里可能含多局，遇到非法走法就开新局）。
+
+    返回 (samples, game_lengths):
+      samples      : [(tensor(15,10,9) uint8, target_idx, legal_mask(90,) uint8)]
+      game_lengths : 该文件里每一局的样本数
+
+    局面张量用 uint8（平面本来就是 0/1）; 合法掩码用于"只统计合法着法"的
+    指标 —— 以前把 90 个格子全算进分母，把 55% 的真实命中率报成了 22.8%。
+    """
     samples = []
-    games = 0
-    board = Board()
+    game_lengths = []
     cur_len = 0
 
     text = _clean_text(_read_text(filepath))
+
+    # 检测爬虫生成的自定义初始局面头："# FEN: ..."（残局/古谱）
+    fen_match = re.search(r'FEN\s*[:：]?\s*(\S+(?:\s+\S+){0,5})', text)
+    start_fen = fen_match.group(1).strip() if fen_match else None
 
     cn_moves = _CN_RE.findall(text)
     coord_moves = _COORD_RE.findall(text)
@@ -186,47 +204,101 @@ def parse_game_file(filepath):
             return parse_coord_move(tok, b)
         return parse_iccs_move(tok, b)
 
+    def fresh():
+        return Board(start_fen) if start_fen else Board()
+
+    board = fresh()
+
     for tok in tokens:
         move = try_move(tok, board)
 
         if move is None:
-            # 当前局走不通：若是非空局则结算为一局，重置棋盘再试同一着
-            if cur_len >= 5:
-                games += 1
-            board = Board()
-            cur_len = 0
+            # 当前局走不通：若非空局则结算这一局，重置棋盘再试同一着
+            if cur_len:
+                game_lengths.append(cur_len)
+                cur_len = 0
+            board = fresh()
             move = try_move(tok, board)
             if move is None:
                 # 仍失败，说明这着确实无法识别，跳过
                 continue
 
-        samples.append((board_to_tensor(board), move_target_index(move)))
+        samples.append((board_to_tensor(board, dtype=np.uint8),
+                        move_target_index(move),
+                        legal_mask_from_moves(board.gen_legal_moves())))
         board.make_move(move)
         cur_len += 1
 
-    if cur_len >= 5:
-        games += 1
+    if cur_len:
+        game_lengths.append(cur_len)
 
-    print(f"    {os.path.basename(filepath)}: {games} 局 / {len(samples)} 步")
-    return samples
+    if not quiet:
+        print(f"    {os.path.basename(filepath)}: "
+              f"{len(game_lengths)} 局 / {len(samples)} 步")
+    return samples, game_lengths
 
 
-def build_dataset_from_folder(folder='kifu', max_games=None):
-    all_samples = []
+def build_dataset_from_folder(folder='kifu', max_games=None, recursive=True,
+                              quiet=True):
+    """遍历棋谱目录, 返回 (X, P, M, G):
+
+      X : (N, 15, 10, 9) uint8   局面张量
+      P : (N,) int64             大师着法的目标格序号
+      M : (N, 90) uint8          合法目标格掩码
+      G : (N,) int32             对局编号(全局唯一), 用于按对局切分训练/验证集
+
+    用 uint8 而不是 float32: 平面本来就是 0/1, 5.2 万个样本从 283 MB 降到
+    71 MB（再加掩码 5 MB）, 训练时按 batch 转 float32 的代价可以忽略。
+    """
     if not os.path.exists(folder):
         print(f"[棋谱] 目录不存在: {folder}")
-        return all_samples
+        return (np.zeros((0, 15, 10, 9), dtype=np.uint8),
+                np.zeros(0, dtype=np.int64),
+                np.zeros((0, 90), dtype=np.uint8),
+                np.zeros(0, dtype=np.int32))
 
-    files = [f for f in os.listdir(folder)
-             if f.endswith(('.txt', '.cchess', '.pgn'))]
+    if recursive:
+        files = []
+        for root, _dirs, names in os.walk(folder):
+            for n in names:
+                if n.endswith(('.txt', '.cchess', '.pgn')):
+                    files.append(os.path.join(root, n))
+        files.sort()
+    else:
+        files = [os.path.join(folder, f) for f in os.listdir(folder)
+                 if f.endswith(('.txt', '.cchess', '.pgn'))]
+
     if max_games:
+        # 注意: 这里按"文件"截断(一个文件可能含多局), 保持与原行为一致
         files = files[:max_games]
 
-    print(f"[棋谱] 找到 {len(files)} 个文件")
-    for f in files:
-        samples = parse_game_file(os.path.join(folder, f))
-        all_samples.extend(samples)
-        print(f"  {f}: {len(samples)} 步")
+    print(f"[棋谱] 找到 {len(files)} 个文件, 开始解析...", flush=True)
 
-    print(f"[棋谱] 共 {len(all_samples)} 步")
-    return all_samples
+    all_samples = []
+    all_groups = []
+    gid = 0
+    for i, f in enumerate(files):
+        samples, lengths = parse_game_file(f, quiet=quiet)
+        all_samples.extend(samples)
+        for L in lengths:
+            all_groups.extend([gid] * L)
+            gid += 1
+        if not quiet and (i % 100 == 0 or i == len(files) - 1):
+            print(f"  [{i+1}/{len(files)}] 累计 {len(all_samples)} 步 / "
+                  f"{gid} 局", flush=True)
+
+    n = len(all_samples)
+    if n == 0:
+        print("[棋谱] 没有解析出任何样本")
+        return (np.zeros((0, 15, 10, 9), dtype=np.uint8),
+                np.zeros(0, dtype=np.int64),
+                np.zeros((0, 90), dtype=np.uint8),
+                np.zeros(0, dtype=np.int32))
+
+    X = np.stack([s[0] for s in all_samples])
+    P = np.array([s[1] for s in all_samples], dtype=np.int64)
+    M = np.stack([s[2] for s in all_samples])
+    G = np.array(all_groups, dtype=np.int32)
+    print(f"[棋谱] 共 {n} 个局面 / {gid} 局 | X{X.shape} {X.nbytes/1e6:.1f} MB",
+          flush=True)
+    return X, P, M, G

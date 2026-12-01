@@ -1,0 +1,29 @@
+# FEN P2k2b2/9/2n1b3r/2NP5/6R2/6B2/3N5/9/3p1p3/pR2K3C r - - 0 1
+# 第219局 九宫八卦
+# 赛事: 渊深海阔
+# 共25着
+b0b9
+c7b9
+g5g9
+e7g9
+c6b8
+d9d8
+d6d7
+i7d7
+b8d7
+b9c7
+d7f8
+d1e1
+d3e1
+d8e8
+f8g6
+f1e1
+e0f0
+c7d5
+g6e5
+d5e3
+e5f3
+e3c2
+f3e1
+c2e1
+i0a0

@@ -1,0 +1,23 @@
+# FEN 2bak2r1/4aP2R/2R1b4/6p1p/1Np6/2C6/8P/9/3pr4/5K2c r - - 0 1
+# 第076局 完璧归赵
+# 赛事: 渊深海阔
+# 共19着
+i8i9
+h9i9
+c7e7
+c5c4
+b5d6
+e1f1
+f0f1
+i0c0
+e7c7
+e8d7
+c7d7
+i9h9
+d7h7
+h9g9
+h7f7
+d9e8
+f8e8
+e9d9
+f7d7

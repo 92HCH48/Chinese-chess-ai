@@ -1,0 +1,23 @@
+# FEN 3nk1b2/4aR3/C3b4/4p3p/2p6/3R4P/P1r1P1N2/1C2B4/2r1A3c/c2K1AB2 r - - 0 1
+# 车封二线 暴露横杀 02
+# 赛事: 中局大全 0000-00-00
+# 共19着
+b2b9
+e7c9
+f8e8
+e9e8
+d4d8
+e8e9
+d8d9
+e9e8
+d9d8
+e8e7
+g3f5
+e7f7
+f5h6
+f7e7
+h6g8
+e7f7
+g8e9
+f7e7
+e9d7

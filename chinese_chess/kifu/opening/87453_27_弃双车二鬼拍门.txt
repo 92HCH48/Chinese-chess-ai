@@ -1,0 +1,43 @@
+# FEN 1c2kab2/4a4/2n1bcn1r/p1p1p1R1p/6p2/2P1P4/P1Cr2P1P/N3C1N2/9/1RBAKAB2 r - - 0 1
+# 27 弃双车二鬼拍门
+# 赛事: 中局大全 0000-00-00
+# 共39着
+e2e6
+b9d9
+e6e5
+d3d4
+d0e1
+d4e4
+e5b5
+e7c9
+c0e2
+g9e7
+b0d0
+i7h7
+c3c6
+f7f8
+b5b7
+f8g8
+g6f6
+e4e6
+d0d8
+c9a7
+f6f8
+g7h5
+c4c5
+g8g7
+d8c8
+h5g3
+a2c3
+a7c5
+c3b5
+g3e2
+g0e2
+g7g2
+c8d8
+c5a7
+b5c7
+e6e2
+b7b9
+a7c9
+c6c9

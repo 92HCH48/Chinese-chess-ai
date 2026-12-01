@@ -1,0 +1,31 @@
+# FEN 2b2ab2/4PP3/5k3/4P4/9/2p6/9/C5p2/4p4/3K5 r - - 0 1
+# 入穴探子
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共27着
+a2a9
+f9e8
+f8e8
+g9i7
+a9a5
+c4c3
+a5d5
+c3c2
+d5d9
+c2d2
+e6d6
+f7e7
+d9e9
+e7e8
+e9e1
+g2f2
+e1e4
+f2f1
+d6e6
+e8d8
+d0e0
+d2d1
+e6d6
+d8e8
+d6e6
+e8f8
+e6f6

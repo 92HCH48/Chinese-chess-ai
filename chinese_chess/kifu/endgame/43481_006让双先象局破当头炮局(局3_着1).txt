@@ -1,0 +1,42 @@
+# FEN rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C2C4/9/RNBAKABNR r - - 0 1
+# 006让双先象局破当头炮局(局3 着1)
+# 赛事: 韬略元机 0000-00-00
+# 共38着
+h0g2
+g9e7
+e2e6
+f9e8
+b2e2
+h9f8
+b0c2
+f8e6
+e2e6
+b9c7
+e6e4
+i9f9
+i0h0
+c7e6
+d0e1
+e6d4
+a0a2
+d4b3
+e0d0
+a9a8
+e4d4
+a8d8
+d4d2
+d8d3
+d0d1
+b7d7
+a2b2
+d3c3
+d2e2
+c3d3
+e1d2
+f9f1
+d1d0
+d3d2
+d0e0
+d2e2
+c2e1
+e2b2

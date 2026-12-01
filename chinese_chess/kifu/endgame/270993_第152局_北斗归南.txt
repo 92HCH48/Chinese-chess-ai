@@ -1,0 +1,31 @@
+# FEN 9/2n1ak1n1/9/3N5/2b3P2/8R/8C/3A1A3/prcpcr3/4K4 r - - 0 1
+# 第152局 北斗归南
+# 赛事: 渊深海阔
+# 共27着
+i4f4
+h8f7
+f4f7
+e8f7
+i3f3
+f7e8
+g5f5
+e8f7
+f5e5
+f7e8
+d6f7
+f8f7
+f3f1
+f7e7
+e5e6
+e7d7
+f1d1
+c8d6
+d2e1
+d6e4
+e1d2
+e4d6
+e6d6
+d7d8
+d1b1
+a1b1
+e0e1

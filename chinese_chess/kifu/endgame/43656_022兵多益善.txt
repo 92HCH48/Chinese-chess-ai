@@ -1,0 +1,28 @@
+# FEN 4k4/4aPP2/1P1ab3b/1R7/9/9/9/4p1p1B/3pp4/5K3 r - - 0 1
+# 022兵多益善
+# 赛事: 韬略元机 0000-00-00
+# 共24着
+b6h6
+i7g9
+h6h9
+e1f1
+f0f1
+g2f2
+f1f0
+e8f9
+h9g9
+d7e8
+f8f9
+e9d9
+g8f8
+d1e1
+g9g1
+e8f9
+b7c7
+d9d8
+i2g4
+f2f1
+g1f1
+e1f1
+f0f1
+e2d2

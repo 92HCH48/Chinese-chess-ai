@@ -1,0 +1,29 @@
+# FEN R1C6/2P6/b2ak4/6P2/6b2/6B2/9/c4K2n/9/2rR2r2 r - - 0 1
+# 第204局 雷震八荒
+# 赛事: 适情雅趣 0000-00-00
+# 共25着
+d0d7
+e7e8
+c8d8
+e8e9
+d7e7
+g5e7
+c9c1
+a2a9
+c1e1
+e7g5
+g4e2
+g5e7
+e2c0
+e7g5
+c0e2
+g5e7
+e2g0
+e7g5
+g0i2
+a9b9
+g6f6
+e9f9
+f6f7
+b9b8
+d8d9

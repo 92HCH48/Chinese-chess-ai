@@ -1,0 +1,39 @@
+# FEN 1r3a3/9/b2ak2P1/5PRP1/6C2/6p2/9/3pp3B/3pr4/5K1p1 r - - 0 1
+# 辅弼功高
+# 赛事: 心武残编 0000-00-00
+# 共35着
+f6f7
+e7e8
+f7f8
+e8e9
+g6e6
+e9d9
+e6e9
+d9d8
+e9b9
+d7e8
+b9b3
+d8d7
+g5i5
+h0g0
+i2g0
+e1i1
+i5i7
+i1i7
+h7i7
+e2e1
+b3d3
+d7e7
+d3d2
+g4g3
+d2e2
+e7d7
+h6g6
+d7d8
+g6f6
+e8d7
+e2d2
+g3g2
+d2d1
+e1d1
+f0f1

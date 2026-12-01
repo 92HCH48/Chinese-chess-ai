@@ -1,0 +1,40 @@
+# 150得先列手炮破士先敛(局56 着1)
+# 赛事: 韬略元机 0000-00-00
+# 共37着
+h2e2
+b7e7
+h0g2
+h9i7
+i0h0
+h7g7
+h0h8
+b9c7
+c3c4
+a9b9
+b0c2
+b9b3
+a0b0
+b3c3
+b2b9
+c7b9
+b0b9
+c3c2
+e2e6
+f9e8
+h8e8
+e9f9
+b9c9
+c2d2
+e8e9
+f9f8
+e9e7
+g7g8
+c9c7
+d2f2
+d0e1
+f2f5
+c7d7
+d9e8
+e6e8
+g8e8
+d7d8

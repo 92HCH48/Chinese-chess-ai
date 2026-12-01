@@ -15,13 +15,24 @@ from ai import ChessAI, MATE_THRESHOLD
 from notation import move_notation
 from player import make_player
 
-# 经典残局库 (FEN 格式，简化示例)
+# 经典残局库 (FEN 格式)
+# 修正说明:
+#  1. 原来的 "马擒单士" / "炮仕胜单士" 名字里有"单士", FEN 里却只有光将,
+#     黑方一个士都没有; "车兵胜单士" 的红兵还被放在 (9,7) —— 红兵从第 6 行
+#     往上走, 永远不可能出现在第 9 行, 是个不可达局面。
+#  2. 前三个局面的红帅(9,4)与黑将(0,4)在 4 路照面且中间无子, 属于非法局面
+#     (红方一开局就被"白脸将"将军)。下面把黑将挪到 3 路, 各自都合法。
 ENDGAMES = {
-    "单车胜光将": "4k4/9/9/9/9/9/9/9/9/4K1R2 r - - 0 1",
-    "马擒单士": "4k4/9/9/9/9/9/9/9/9/4K1N2 r - - 0 1",
-    "炮仕胜单士": "4k4/9/9/9/9/9/9/9/9/4K1C1A r - - 0 1",
-    "车兵胜单士": "4k4/4a4/9/9/9/9/9/9/9/4K1R1P r - - 0 1",
+    "单车胜光将": "3k5/9/9/9/9/9/9/9/9/4K1R2 r - - 0 1",
+    "马擒单士": "3k1a3/9/9/9/9/9/9/9/9/4K1N2 r - - 0 1",
+    "炮仕胜单士": "3k1a3/9/9/9/9/9/9/9/9/3AK1C2 r - - 0 1",
+    "车兵胜单士": "3ak4/9/9/9/4P4/9/9/9/9/4K1R2 r - - 0 1",
 }
+
+# AI 线程出错时投递给主线程的哨兵, 避免界面永远停在"AI 思考中…"
+AI_ERROR = '__AI_ERROR__'
+# 非致命提示(例如未装 PyTorch 自动回退 CPU), 只更新状态栏, 不弹对话框
+AI_NOTICE = '__AI_NOTICE__'
 
 # ---------- 界面参数 ----------
 CELL = 64
@@ -56,7 +67,7 @@ def xy_to_rc(x, y):
 class ChessApp:
     def __init__(self, root):
         self.root = root
-        self.root.title("中国象棋 · 人机对弈")
+        self.root.title("定盘星 CALIBER · 中国象棋人机对弈")
         self.root.resizable(False, False)
 
         self.board = Board()
@@ -286,6 +297,18 @@ class ChessApp:
         t.start()
 
     def _ai_worker(self):
+        # 整个工作线程必须兜住异常: 以前任何一步抛错(比如没装 torch 时选 GPU
+        # 模式)都会让线程静默死掉, result_q 永远收不到东西, ai_thinking 一直是
+        # True, 界面就永久卡在"AI 思考中…", 之后点任何按钮都被挡回去。
+        try:
+            self._ai_worker_inner()
+        except Exception as exc:
+            import traceback
+            traceback.print_exc()
+            self.result_q.put((AI_ERROR, f"{type(exc).__name__}: {exc}",
+                               0, 0, 0.0))
+
+    def _ai_worker_inner(self):
         bcopy = self.board.copy()
         mode = self.mode_var.get()
         level = self.level_var.get()
@@ -315,7 +338,6 @@ class ChessApp:
                                getattr(player, 'elapsed', 0.0)))
         elif mode == 'gpu_hybrid':
             # GPU混合：CUDA策略网络 + 深搜；三档棋力梯度(无N卡自动回退CPU)
-            from gpu_player import GpuHybridAI
             gh_cfg = {
                 # (深度, 思考ms, 网络权重): 入门少看步、降低网络指导
                 'easy': {'max_depth': 3, 'time_ms': 2000,
@@ -325,11 +347,25 @@ class ChessApp:
                 'hard':   {'max_depth': 8, 'time_ms': 20000,
                            'policy_weight': 400.0},
             }[level]
-            player = GpuHybridAI(
-                'model/weights.npz', level=level,
-                max_depth=gh_cfg['max_depth'],
-                time_ms=gh_cfg['time_ms'],
-                policy_weight=gh_cfg['policy_weight'])
+            try:
+                from gpu_player import GpuHybridAI
+            except Exception as exc:
+                # 没装 PyTorch 就退回 CPU 混合模式, 而不是让界面卡死。
+                # 用非模态提示(只提示一次), 不要每步弹一次对话框。
+                if not getattr(self, '_gpu_notice_shown', False):
+                    self._gpu_notice_shown = True
+                    self.result_q.put((AI_NOTICE,
+                                       f"GPU 模式不可用({exc})，"
+                                       f"已自动回退 CPU 混合模式", 0, 0, 0.0))
+                player = make_player({'mode': 'hybrid', 'level': level,
+                                      'max_depth': gh_cfg['max_depth'],
+                                      'time_ms': gh_cfg['time_ms']})
+            else:
+                player = GpuHybridAI(
+                    'model/weights.npz', level=level,
+                    max_depth=gh_cfg['max_depth'],
+                    time_ms=gh_cfg['time_ms'],
+                    policy_weight=gh_cfg['policy_weight'])
             player.opening_book = getattr(self, 'opening_book', {})
             move = player.choose_move(bcopy)
             self.result_q.put((move, getattr(player, 'last_depth', '-'),
@@ -351,14 +387,53 @@ class ChessApp:
         try:
             while True:
                 move, depth, score, nodes, elapsed = self.result_q.get_nowait()
-                self._apply_ai_move(move, depth, score, nodes, elapsed)
+                if move == AI_ERROR:
+                    self._ai_failed(depth)
+                    continue
+                if move == AI_NOTICE:
+                    self._ai_notice(depth)
+                    continue
+                # 单个结果处理失败不能把整个轮询打断: 否则 root.after 不再注册,
+                # 之后所有 AI 结果都收不到, 界面又卡在"AI 思考中…"。
+                try:
+                    self._apply_ai_move(move, depth, score, nodes, elapsed)
+                except Exception as exc:
+                    import traceback
+                    traceback.print_exc()
+                    self._ai_failed(
+                        f"处理 AI 走法失败: {type(exc).__name__}: {exc}")
         except queue.Empty:
             pass
-        self.root.after(120, self.poll_result)
+        finally:
+            self.root.after(120, self.poll_result)
+
+    def _ai_notice(self, message):
+        """非致命提示: 只写到信息栏, 不打断用户。"""
+        self.info_var.set(message)
+
+    def _ai_failed(self, message):
+        """AI 线程出错: 复位状态并把错误显示出来, 而不是静默卡死。"""
+        self.ai_thinking = False
+        self.status_var.set("AI 出错，请换一个模式或查看提示")
+        self.info_var.set(message)
+        # 对话框每次对局只弹一次, 避免连续报错时反复打断
+        if not getattr(self, '_ai_error_shown', False):
+            self._ai_error_shown = True
+            try:
+                messagebox.showerror("AI 出错", message)
+            except Exception:
+                pass
 
     def _apply_ai_move(self, move, depth, score, nodes, elapsed):
         self.ai_thinking = False
         self.last_ai_score = score  # 保存分数供胜率显示用
+        if move is not None:
+            # 局面可能已经变了(例如用户在 AI 思考期间点了"新局"/"悔棋"),
+            # 此时过期的走法必须丢弃, 否则会在新棋盘上走出非法着法。
+            legal = {(m.fr, m.fc, m.tr, m.tc)
+                     for m in self.board.gen_legal_moves()}
+            if (move.fr, move.fc, move.tr, move.tc) not in legal:
+                return
         if move is None:
             self._end_game("red_win")
             return
@@ -372,26 +447,24 @@ class ChessApp:
         self.info_var.set(self._format_info(depth, nodes, elapsed))
         self.redraw()
         if not self._check_end():
-            self.status_var.set("轮到你了")
+            self._set_turn_status()
 
     def _score_to_winrate(self, score):
-        """分数(红方视角) -> 胜率%, 用 sigmoid 映射"""
+        """AI(黑方)视角分值 -> 黑方胜率(0~1), 用 sigmoid 映射。
+        注意: ai.choose_move 返回的分数是"当前走子方"视角, 而 AI 永远执黑,
+        所以这里是黑方胜率, 红方胜率要取 1 - 它。"""
         import math
-        # 分数/1000 作为 logits, 避免极端值
         x = max(-10.0, min(10.0, score / 1000.0))
         return 1.0 / (1.0 + math.exp(-x))
 
     def _format_info(self, depth, nodes, elapsed):
-        # 计算并显示胜率
+        # 胜率显示
         score = getattr(self, 'last_ai_score', None)
-        if score is not None and score > -30000 and score < 30000:
-            wr = self._score_to_winrate(score)
-            # 红方视角
-            if self.board.side == 1:
-                red_wr = wr
-            else:
-                red_wr = 1 - wr
-            self.winrate_var.set("红方胜率: %.1f%%" % (red_wr * 100))
+        # 用 MATE_THRESHOLD 而不是写死的 30000: 否则将杀分(29000~30000)会被
+        # 当成普通分数显示成 100%/0% 的"胜率"。
+        if score is not None and abs(score) < MATE_THRESHOLD:
+            ai_wr = self._score_to_winrate(score)   # AI 执黑
+            self.winrate_var.set("红方胜率: %.1f%%" % ((1.0 - ai_wr) * 100))
         else:
             self.winrate_var.set("")
         mode = self.mode_var.get()
@@ -405,7 +478,10 @@ class ChessApp:
 
     # ---------------- 终局 ----------------
     def _check_end(self):
-        """走完一步后检查另一方是否无解。"""
+        """走完一步后检查终局: 三次重复判和, 或一方无子可动(将杀/困毙判负)。"""
+        if self.board.is_draw():
+            self._end_game('draw')
+            return True
         if not self.board.gen_legal_moves():
             winner = 'red_win' if self.board.side == BLACK else 'black_win'
             self._end_game(winner)
@@ -415,10 +491,22 @@ class ChessApp:
             self.status_var.set(f"{who}被将军！")
         return False
 
+    def _set_turn_status(self):
+        """轮到人类走子时的状态栏。被将军必须留得住 —— 之前 _check_end 写好的
+        "被将军！" 会被紧接着的 "轮到你了" 立刻覆盖掉, 玩家永远看不到。"""
+        if self.board.in_check():
+            who = "黑方" if self.board.side == BLACK else "红方"
+            self.status_var.set(f"{who}被将军！轮到你了")
+        else:
+            self.status_var.set("轮到你了")
+
     def _end_game(self, winner):
         self.game_over = True
         self.ai_thinking = False
-        if winner == 'red_win':
+        if winner == 'draw':
+            self.status_var.set("和棋（同一局面出现三次）")
+            messagebox.showinfo("对局结束", "和棋：同一局面出现了三次。")
+        elif winner == 'red_win':
             self.status_var.set("红方胜！🎉")
             messagebox.showinfo("对局结束", "恭喜，你赢了！")
         else:
@@ -446,12 +534,17 @@ class ChessApp:
                 lines.append(f"{i}. {red}")
         lines.append("")
         lines.append("=" * 40)
-        lines.append("总步数：" + str(len(self.move_log) * 2 if self.move_log[-1][1] else len(self.move_log) * 2 - 1))
+        if self.move_log:
+            total = len(self.move_log) * 2 if self.move_log[-1][1] \
+                else len(self.move_log) * 2 - 1
+        else:
+            total = 0
+        lines.append("总步数：" + str(total))
 
-        # 保存到桌面
+        # 保存到桌面(找不到桌面就退回当前工作目录, 不再使用云端 IDE 的残留路径)
         desktop = os.path.join(os.path.expanduser("~"), "Desktop")
-        if not os.path.exists(desktop):
-            desktop = "/Coze/Drive/Agent/new_project"
+        if not os.path.isdir(desktop):
+            desktop = os.getcwd()
         filename = f"复盘_{datetime.now().strftime('%Y%m%d_%H%M%S')}.txt"
         filepath = os.path.join(desktop, filename)
 
@@ -493,8 +586,13 @@ class ChessApp:
         self.game_over = False
         self.log_text.delete("1.0", tk.END)
         self.info_var.set("")
+        self.winrate_var.set("")          # 清掉上一局的胜率, 否则会残留
+        self.last_ai_score = None
+        self._ai_error_shown = False
         self.status_var.set("残局模式 - 你执红")
         self.redraw()
+        # 载入的局面可能一上来就终局/被将军, 交给统一的终局检查处理
+        self._check_end()
 
     def new_game(self):
         if self.ai_thinking:
@@ -508,6 +606,9 @@ class ChessApp:
         self.log_text.delete("1.0", tk.END)
         self.status_var.set("你执红先行")
         self.info_var.set("")
+        self.winrate_var.set("")
+        self.last_ai_score = None
+        self._ai_error_shown = False
         self.redraw()
 
     def undo(self):

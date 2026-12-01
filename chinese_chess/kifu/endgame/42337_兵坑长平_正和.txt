@@ -1,0 +1,23 @@
+# FEN 6b2/4c1P2/3kb4/2C6/3P5/9/9/4BA3/4pnppn/2BKcrrpp r - - 0 1
+# 兵坑长平 正和
+# 赛事: 烂柯神机 0000-00-00
+# 共19着
+d5d6
+d7d8
+d6d7
+d8d9
+d7d8
+d9e9
+d8e8
+e9e8
+c6e6
+e7c9
+e6e1
+c9e7
+e2g4
+e7c9
+c0e2
+c9e7
+e2c4
+e7c9
+g4i2

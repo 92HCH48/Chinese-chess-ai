@@ -1,0 +1,31 @@
+# FEN 3k5/4P4/R3b4/2R2N3/9/CCB6/3r5/9/1p1pr4/c4K3 r - - 0 1
+# 张纲埋轮 正和
+# 赛事: 烂柯神机 0000-00-00
+# 共27着
+a7d7
+d3d7
+c6c9
+e7c9
+a4a9
+c9a7
+b4b9
+a0a9
+f6d7
+e1e8
+d7c9
+d9d8
+c9e8
+d1e1
+e8d6
+b1c1
+d6b7
+d8e8
+b7a9
+c1d1
+b9h9
+d1d0
+h9h0
+d0e0
+h0e0
+e1e0
+f0f1

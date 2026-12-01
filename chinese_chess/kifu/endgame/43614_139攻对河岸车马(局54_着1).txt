@@ -1,0 +1,38 @@
+# 139攻对河岸车马(局54 着1)
+# 赛事: 韬略元机 0000-00-00
+# 共35着
+h2e2
+b7e7
+h0g2
+h9i7
+i0h0
+i9h9
+b0a2
+b9c7
+a0b0
+a9b9
+a3a4
+i6i5
+h0h4
+b9b5
+a2b4
+b5f5
+h4d4
+i7h5
+b4d5
+c6c5
+d5c7
+h7c7
+b2b9
+f9e8
+e2e6
+e9f9
+b0b8
+h9h8
+b8e8
+h8e8
+d4d9
+e8e9
+d9e9
+f9f8
+e9f9

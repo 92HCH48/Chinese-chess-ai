@@ -1,0 +1,27 @@
+# FEN 5k3/4P4/9/9/9/4P1r2/2p5P/3KB4/1cp1A4/2B2A3 r - - 0 1
+# 第103局 干将熔金
+# 赛事: 渊深海阔
+# 共23着
+e2g4
+c3d3
+d2e2
+d3e3
+e2d2
+b1b7
+e4e5
+b7h7
+i3i4
+h7h2
+i4i5
+h2e2
+i5h5
+e2e5
+h5g5
+e5c5
+c0a2
+c5c9
+g5f5
+c9e9
+e8e9
+f9e9
+f5e5

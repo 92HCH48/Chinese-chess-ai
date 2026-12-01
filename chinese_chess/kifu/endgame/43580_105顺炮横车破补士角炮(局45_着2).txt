@@ -1,0 +1,42 @@
+# 105顺炮横车破补士角炮(局45 着2)
+# 赛事: 韬略元机 0000-00-00
+# 共39着
+h2e2
+h7e7
+h0g2
+h9g7
+i0i1
+b7d7
+i1d1
+f9e8
+a3a4
+b9a7
+b0a2
+a9b9
+b2b4
+b9b5
+e2b2
+b5f5
+b4c4
+f5c5
+a2b4
+e9f9
+d1f1
+e7f7
+b4a6
+c5b5
+c4c9
+f9f8
+a0b0
+i9h9
+b2f2
+b5f5
+b0b5
+f5f4
+f2f7
+f4f1
+f7a7
+h9h2
+d0e1
+h2g2
+b5g5

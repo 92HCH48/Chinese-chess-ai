@@ -1,0 +1,37 @@
+# FEN 4kabr1/4a4/4b2c1/p3p3p/1R7/5N3/P3P3P/n3C4/2CrA2R1/2c1KAB2 r - - 0 1
+# 50 车马炮立体攻杀
+# 赛事: 中局大全 0000-00-00
+# 共33着
+b5b2
+d1c1
+e2e6
+c1c9
+h1h2
+c0a0
+b2a2
+c9c0
+e1d0
+h7h4
+h2b2
+e9d9
+f4d5
+c0c2
+d0e1
+c2c0
+e1d0
+h4h7
+e6e4
+e7c9
+a2a0
+c0a0
+d5c7
+d9d8
+e4d4
+h7e7
+g0e2
+h9h4
+b2b8
+d8d7
+c7d5
+h4d4
+d5b6

@@ -1,0 +1,27 @@
+# FEN 4k4/1P3P3/b3c4/9/4r4/4R4/9/1p6B/1p2pp3/3K2B2 r - - 0 1
+# 第318局 江雁秋飞
+# 赛事: 渊深海阔
+# 共23着
+e4e5
+e1e0
+e5e0
+e7e1
+i2g4
+b2c2
+g0i2
+c2d2
+e0h0
+e9d9
+h0h9
+e1e9
+d0e0
+d2e2
+h9e9
+d9e9
+g4e2
+b1c1
+b8c8
+c1d1
+c8d8
+a7c5
+i2g4

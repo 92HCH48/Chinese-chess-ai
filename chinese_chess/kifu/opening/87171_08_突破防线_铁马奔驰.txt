@@ -1,0 +1,64 @@
+# FEN 1r1akr3/4a4/2n1b1n2/p1p1p3p/6bc1/1cP2N1R1/P3N3P/C3C4/4A4/1RB1KAB2 r - - 0 1
+# 08 突破防线 铁马奔驰
+# 赛事: 中局大全 0000-00-00
+# 红方: 钱洪发   黑方: 蔡福如   结果: 红胜
+# 共59着
+b0b4
+b9b4
+f4h5
+f9h9
+e3d5
+b4b5
+d5f6
+e8f7
+h4d4
+h9h6
+d4d7
+g7h5
+f6h5
+c7b9
+h5g3
+f7e8
+d7d6
+h6h3
+g3e4
+e6e5
+c4c5
+b5b4
+e4d2
+e5e4
+c5c6
+h3a3
+d6f6
+e7g9
+e2i2
+a3i3
+d2f3
+e4f4
+a2e2
+g9e7
+f3h4
+b4e4
+h4i6
+g5i7
+i6g7
+b9d8
+c6d6
+f4f3
+f6h6
+i3g3
+h6h9
+e7g9
+g7i6
+g3i3
+i6g5
+e4e3
+g5f7
+e9f9
+f7h8
+f9f8
+h9g9
+i3g3
+h8g6
+f8f7
+g9g8

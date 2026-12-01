@@ -1,0 +1,44 @@
+# 159先手屏风马进七兵破左中炮(局59 着2)
+# 赛事: 韬略元机 0000-00-00
+# 共41着
+h0g2
+h7e7
+b0c2
+h9g7
+c3c4
+i9h9
+i0h0
+h9h3
+c0e2
+h3g3
+c2d4
+b9a7
+h2h9
+g7h9
+h0h9
+g3g5
+d0e1
+g5d5
+a0d0
+b7d7
+g2f4
+d5d6
+b2b6
+c6c5
+b6e6
+d9e8
+e6i6
+g6g5
+f4e6
+d6d5
+c4c5
+d5e5
+i6i9
+e9d9
+i9g9
+d9d8
+d0b0
+a9b9
+b0b9
+a7b9
+d4c6

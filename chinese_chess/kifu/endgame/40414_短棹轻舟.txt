@@ -1,0 +1,55 @@
+# FEN 5k3/P3r3P/4P4/9/5P3/9/4p4/5K3/1c2A1p1p/3A2B2 r - - 0 1
+# 短棹轻舟
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共51着
+e7e8
+b1b2
+a8b8
+b2e2
+b8c8
+e2e8
+c8d8
+e8g8
+i8h8
+g8g0
+h8g8
+g0e0
+e1f0
+i1h1
+f5f6
+f9e9
+f6e6
+e0e6
+g8f8
+e6f6
+f8e8
+e9f9
+d8d9
+e3f3
+f2e2
+f6e6
+d9e9
+e6e9
+e8e9
+f9f8
+d0e1
+f3e3
+e2d2
+g1f1
+d2d1
+f8e8
+e9d9
+f1e1
+f0e1
+e3d3
+e1f0
+h1g1
+d9c9
+g1f1
+c9b9
+e8d8
+f0e1
+d8e8
+e1f0
+e8e7
+b9c9

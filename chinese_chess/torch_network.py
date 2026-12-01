@@ -13,7 +13,10 @@ import numpy as np
 class TorchPolicyValueNet(nn.Module):
     """全连接策略-价值网络 (PyTorch)"""
 
-    def __init__(self, h1=384, h2=192, seed=0):
+    def __init__(self, h1=256, h2=128, seed=0):
+        # 宽度与 numpy 版 PolicyValueNet 的默认值保持一致(单一事实来源见
+        # network.HIDDEN1/HIDDEN2)。以前这里是 384/192, 于是 gpu_player
+        # 转换 numpy 权重时形状不符, 直接崩。
         super().__init__()
         torch.manual_seed(seed)
         self.input_size = 1350  # 15*10*9
@@ -24,25 +27,40 @@ class TorchPolicyValueNet(nn.Module):
         self.value_head = nn.Linear(h2, 1)
 
     def forward(self, x):
-        """x: (B, 1350) -> policy_probs (B, 90), value (B,)"""
+        """x: (B,1350) 或 (B,15,10,9) 或单个样本 -> (logits (B,90), value (B,))
+
+        返回的是 **logits(未过 softmax)**: 训练用 CrossEntropyLoss 必须喂 logits,
+        以前这里先 softmax 再送进 CrossEntropyLoss, 等于做了两次 softmax ——
+        梯度方向几乎全错(实测梯度模长只有正确值的 2.8%), loss 恒被钉在 ln(90)。
+        要概率请用 predict()。
+        """
         if isinstance(x, np.ndarray):
             x = torch.from_numpy(x).float()
         if x.dim() == 1:
             x = x.unsqueeze(0)
+        if x.dim() > 2:
+            # (B,15,10,9) -> (B,1350): 原来只在 dim==1 时处理, 于是
+            # torch_train.py 传 (B,15,10,9) 时第一个 batch 就形状报错
+            x = x.reshape(x.size(0), -1)
         x = x.to(next(self.parameters()).device)
 
         h = torch.relu(self.fc1(x))
         h = torch.relu(self.fc2(h))
-        policy = torch.softmax(self.policy_head(h), dim=1)
-        value = torch.tanh(self.value_head(h)).squeeze(1)
-        return policy, value
+        return self.policy_head(h), torch.tanh(self.value_head(h)).squeeze(1)
 
     def predict(self, x):
-        """接口兼容: 返回 numpy (policy_probs, value)"""
+        """与 numpy 版 PolicyValueNet.predict 完全一致的接口:
+        输入单个样本, 返回 (probs(90,) numpy, float)。
+
+        以前直接返回 policy.cpu().numpy(), 形状是 (1,90) 而不是 (90,) ——
+        调用方按 (90,) 用, 于是 len(probs)==1, 除索引 0 外概率全被当成 0,
+        自我对弈实际总是走"第一个合法着法"。
+        """
         self.eval()
         with torch.no_grad():
-            policy, value = self.forward(x)
-        return policy.cpu().numpy(), value.cpu().numpy()
+            logits, value = self.forward(x)
+            probs = torch.softmax(logits, dim=1)
+        return probs[0].cpu().numpy(), float(value.reshape(-1)[0])
 
     def loss_and_grads(self, x, p_target, v_target, policy_weight=1.0, value_weight=1.0):
         """计算损失并返回梯度 (供外部 apply_adam 兼容)"""

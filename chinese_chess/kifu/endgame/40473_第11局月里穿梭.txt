@@ -1,0 +1,37 @@
+# FEN 5k3/4a4/P3b4/7R1/7R1/9/4p4/5p3/4p4/3p1K3 r - - 0 1
+# 第11局月里穿梭
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共33着
+h6f6
+f9e9
+h5h9
+e7g9
+h9g9
+e8f9
+f6f9
+e9e8
+f9e9
+e8d8
+e9d9
+d8e8
+g9e9
+e8f8
+d9d8
+f8f7
+e9f9
+f7e7
+d8d0
+e3e2
+d0d1
+e1d1
+f9e9
+e7f7
+f0e0
+f7f8
+e9e6
+f8f9
+a7b7
+e2e1
+e6e1
+d1e1
+e0e1

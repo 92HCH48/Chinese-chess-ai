@@ -1,0 +1,24 @@
+# FEN PP1ak4/4a4/b3b4/9/2P3NRR/4P4/9/4B3p/1r1p1p3/4K4 r - - 0 1
+# 第110局 三关斩将
+# 赛事: 渊深海阔
+# 共20着
+h5h9
+e7g9
+h9g9
+e8f9
+g5f7
+e9e8
+f7d6
+e8d8
+i5i8
+d9e8
+d6f7
+d8d7
+f7e5
+d7d8
+e5c6
+d8d9
+g9f9
+e8f9
+c6b8
+d9e9

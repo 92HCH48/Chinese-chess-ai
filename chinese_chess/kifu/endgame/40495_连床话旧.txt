@@ -1,0 +1,40 @@
+# FEN 5k3/3PR1rP1/9/5P3/9/9/9/3A5/1cn1A4/c4K3 r - - 0 1
+# 连床话旧
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共36着
+h8g8
+c1e0
+e1d0
+e0d2
+e8e0
+d2e0
+f0f1
+a0a1
+f1f0
+b1b0
+g8f8
+f9e9
+f8e8
+e9f9
+f0f1
+e0d2
+f1e1
+d2b1
+e1e2
+b1c3
+e2e1
+b0b1
+e1e0
+c3e2
+d0e1
+a1e1
+f6f7
+e1e8
+d8e8
+e2c1
+e0f0
+b1b8
+f7f8
+b8f8
+e8f8
+f9e9

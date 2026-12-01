@@ -1,0 +1,27 @@
+# FEN 4k1b2/r2RaPP2/r3ba3/2p3p2/9/2B1C4/2P6/4C4/3pp4/5K2p r - - 0 1
+# 059韩信背水
+# 赛事: 韬略元机 0000-00-00
+# 共23着
+f8f9
+e9f9
+d8d9
+e8d9
+e2f2
+f7e8
+g8f8
+f9e9
+f2a2
+e1e0
+f0f1
+d1e1
+f1e1
+a7a5
+a2a8
+a5e5
+a8a9
+e7c9
+e4e2
+g6g5
+e1f1
+e5e2
+c4e2

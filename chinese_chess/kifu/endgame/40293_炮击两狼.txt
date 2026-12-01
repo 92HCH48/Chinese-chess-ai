@@ -1,0 +1,35 @@
+# FEN 5c3/3PP4/3kb4/5C1Rc/7C1/9/4P4/B8/3r1p3/4K4 r - - 0 1
+# 炮击两狼
+# 赛事: 心武残编 0000-00-00
+# 共31着
+f6f7
+e7g5
+h6d6
+d7e7
+d6d7
+d1d7
+h5h7
+e7f7
+h7d7
+f9h9
+d7d4
+h9h4
+e0d0
+i6i1
+d4e4
+h4h1
+d0e0
+h1h0
+e0d0
+h0h3
+e4e6
+i1i3
+e3e4
+i3i4
+d0d1
+h3h4
+e6c6
+i4e4
+c6c9
+e4d4
+c9d9

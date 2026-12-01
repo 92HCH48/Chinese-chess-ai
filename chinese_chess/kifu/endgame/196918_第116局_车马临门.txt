@@ -1,0 +1,51 @@
+# FEN 1P1a1k3/4a4/4b4/8N/6b1R/9/4P4/3pp3B/4r4/3K2BR1 r - - 0 1
+# 第116局 车马临门
+# 赛事: 渊深海阔
+# 共47着
+h0h9
+e7g9
+i6h8
+f9e9
+h9g9
+e8f9
+h8f7
+e9e8
+f7d6
+e8d8
+g9g8
+d9e8
+d6f7
+d8d7
+f7e5
+d7d8
+e5c6
+d8d9
+b9c9
+d9e9
+g8e8
+e9e8
+i5i8
+e8e9
+c9d9
+e9d9
+i8d8
+d9e9
+g0e2
+e1e2
+i2g4
+e2h2
+d0e0
+d2d1
+d8d1
+h2h0
+e0e1
+h0h1
+e1e0
+h1d1
+c6a5
+d1d5
+a5c4
+d5d4
+g4e2
+d4d3
+e0e1

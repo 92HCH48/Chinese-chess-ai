@@ -1,0 +1,47 @@
+# FEN 1P1k2b2/4PP3/P3b4/4R4/4R4/9/2p4p1/4BA3/1p1r1p3/4K1B2 r - - 0 1
+# 减灶增兵
+# 赛事: 心武残编 0000-00-00
+# 共43着
+e5d5
+d1d5
+f2e1
+b1c1
+e6f6
+c1d1
+f6f1
+d1e1
+e0e1
+d5d1
+e1e0
+d1f1
+a7b7
+c3d3
+b7c7
+f1f8
+b9c9
+e7c9
+e8f8
+d9d8
+e2c0
+d3e3
+e0e1
+h3g3
+g0i2
+g3f3
+i2g4
+f3f2
+c0a2
+g9i7
+a2c4
+i7g5
+c4a2
+g5e7
+f8e8
+d8e8
+c7d7
+e3d3
+e1d1
+e7g5
+a2c4
+f2f1
+g4e2

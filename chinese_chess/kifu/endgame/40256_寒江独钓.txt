@@ -1,0 +1,52 @@
+# FEN 9/4R4/3k5/3r2P2/9/7C1/7C1/c1p1p4/3Npp1R1/3K5 r - - 0 1
+# 寒江独钓
+# 赛事: 心武残编 0000-00-00
+# 共48着
+h4d4
+d6d4
+h3d3
+d4h4
+d1e3
+h4h3
+d3d4
+h3h4
+e3g4
+e1d1
+d0d1
+c2c1
+d1d0
+c1c0
+d0d1
+f1e1
+h1e1
+h4g4
+e1e2
+g4d4
+e2d2
+d4d2
+d1e1
+d2d1
+e1e2
+d1d0
+e2e1
+a2a0
+e8a8
+a0b0
+g6g7
+b0b7
+a8a7
+d0d1
+e1e2
+d1b1
+a7a6
+b7b6
+a6a5
+b6b5
+a5a2
+b5b2
+g7f7
+c0b0
+f7e7
+d7d8
+e2f2
+b0c0

@@ -1,0 +1,46 @@
+# FEN rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C2C4/9/RNBAKABNR r - - 0 1
+# 007让双先象局破当头炮局(局3 着2)
+# 赛事: 韬略元机 0000-00-00
+# 共42着
+h0g2
+g9e7
+e2e6
+f9e8
+b2e2
+h9f8
+b0c2
+f8e6
+e2e6
+b9c7
+e6e4
+i9f9
+i0h0
+c7e6
+d0e1
+e6d4
+a0a2
+d4b3
+e0d0
+a9a8
+h0h4
+a8d8
+e4d4
+d8d5
+d4d2
+b7d7
+d0d1
+h7h5
+a2b2
+d5c5
+h4d4
+h5d5
+c3c4
+b3d2
+c4c5
+d7d4
+c2d4
+d2c4
+c5d5
+c4b2
+d1d0
+f9f4

@@ -1,0 +1,29 @@
+# FEN P1bk1r3/4P4/9/9/9/2P1p4/3p2CCR/B7B/p1p2p3/3K5 r - - 0 1
+# 八仙航海
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共25着
+h3h9
+f9h9
+g3g1
+c1d1
+g1d1
+d3e3
+i2g0
+h9g9
+g0i2
+f1e1
+d1d8
+a1b1
+i3i5
+g9f9
+e8f8
+e1e0
+d0e0
+f9f8
+c4c5
+d9d8
+i5d5
+d8e8
+d5e5
+e8d8
+e5e4

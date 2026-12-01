@@ -1,0 +1,36 @@
+# FEN 2bak3r/4a4/1c2b4/4pN3/9/6B2/9/crnp3CC/3pA4/3AK3R r - - 0 1
+# 第17局震惊百里(1)
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共32着
+f6g8
+e9f9
+i0f0
+e8f7
+h2f2
+f7e8
+f2e2
+e8f7
+i2f2
+f7e8
+f2d2
+e8f7
+e2f2
+f7e8
+f2c2
+e8f7
+d2f2
+f7e8
+f2b2
+e8f7
+g8i9
+a2c2
+e1f2
+c2c0
+d0e1
+c0f0
+e1f0
+b7b8
+i9g8
+b8f8
+f0e1
+f7e8

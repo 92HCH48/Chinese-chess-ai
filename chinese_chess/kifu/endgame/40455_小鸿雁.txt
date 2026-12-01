@@ -1,0 +1,31 @@
+# FEN 2ck5/4P4/3r3P1/6C2/6C2/2p3R2/8R/B2p4B/4p4/3K5 r - - 0 1
+# 小鸿雁
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共27着
+g6d6
+d7d6
+g5d5
+d6f6
+i3i9
+f6f9
+g4d4
+c4d4
+d5d2
+d4e4
+i9f9
+c9f9
+h7g7
+f9f3
+g7f7
+f3e3
+f7f8
+e3e8
+f8e8
+e4e3
+i2g0
+e3f3
+d2d8
+f3f2
+e8e9
+d9e9
+d8b8

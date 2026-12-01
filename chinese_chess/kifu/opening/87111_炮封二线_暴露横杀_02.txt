@@ -1,0 +1,21 @@
+# FEN 4kabn1/3Pa4/2n1b4/pR2p1N1p/9/1R4C2/P3c3r/4B2C1/4A1r2/2BA1K3 r - - 0 1
+# 炮封二线 暴露横杀 02
+# 赛事: 中局大全 0000-00-00
+# 共17着
+g4g9
+e7g9
+b6b9
+e8d9
+d8d9
+c7d9
+b9d9
+e9d9
+g6f8
+d9e9
+b4b9
+e9e8
+h2h8
+g1g8
+b9b8
+e8e9
+f8d7

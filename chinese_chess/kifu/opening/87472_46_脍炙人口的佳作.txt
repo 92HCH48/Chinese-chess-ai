@@ -1,0 +1,47 @@
+# FEN 1r2kab2/3ca3n/n3b1c2/p1p1p3p/7r1/4PR1p1/P1P1N3P/B1N1C3B/6C2/1R1AKA3 r - - 0 1
+# 46 脍炙人口的佳作
+# 赛事: 中局大全 0000-00-00
+# 共43着
+b0b9
+a7b9
+e4e5
+e6e5
+g1e1
+d8d2
+e2e5
+d2a2
+e1e2
+a2e2
+e5e2
+i8h6
+f4f6
+h4h3
+f6g6
+h6i8
+g6f6
+g7f7
+e3g4
+h5d5
+f0e1
+e9d9
+f6i6
+i8g7
+i6g6
+d5g5
+g6d6
+e8d7
+c2e3
+f9e8
+g4e5
+g7f5
+e3d5
+g5g2
+e2d2
+g2e2
+e5f7
+f5d6
+d2d6
+b9d8
+d6e6
+d8b9
+d5c7

@@ -1,0 +1,48 @@
+# FEN 1rbaka3/4c3R/4b3n/1Np1p4/p3P3p/2P3C2/5RP1P/4C4/4A4/2B1KA1rc r - - 0 1
+# 控肋横断 同步纵杀 05
+# 赛事: 中局大全 0000-00-00
+# 共44着
+g4g9
+e7g9
+i8e8
+e9e8
+e5e6
+c9e7
+e6e7
+e8e7
+b6c8
+e7e8
+c8d6
+e8d8
+d6f7
+d8e8
+f7e5
+g9e7
+e5g6
+e7g9
+f3e3
+g9e7
+e3d3
+e7g9
+g6e5
+g9e7
+e5d7
+e7c9
+d7f6
+e8e9
+f6e4
+f9e8
+e4d6
+e8d7
+d6f7
+e9e8
+f7e5
+c9e7
+e5d7
+e7g9
+d7f6
+e8e9
+f6e4
+d9e8
+e4d6
+g9e7

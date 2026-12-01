@@ -1,0 +1,21 @@
+# FEN N3k4/3Pa4/4bcn2/1C1R2p2/4pPb2/5p3/4PRP2/5r3/4rNp2/3K1p3 r - - 0 1
+# 以退为进 红胜
+# 赛事: 烂柯神机 0000-00-00
+# 共17着
+d8e8
+e9e8
+d6d8
+e8e9
+d8d9
+e9e8
+d9e9
+e8e9
+a9c8
+e9f9
+b6f6
+f7f5
+f6f4
+f5f3
+f4f2
+f3f1
+f2f0

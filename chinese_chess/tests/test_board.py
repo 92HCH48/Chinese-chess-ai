@@ -4,6 +4,16 @@ import os
 import sys
 import random
 
+# 中文 Windows 控制台默认是 GBK(cp936), 最后一行打印 '✓' 会抛
+# UnicodeEncodeError 并以退出码 1 结束, 让"全部测试通过"看起来像失败。
+# 只加 errors='replace', 不强制改编码 —— 这样 cp936 控制台下中文照常显示,
+# '✓' 变成 '?' 而不是让进程崩掉。
+for _stream in ('stdout', 'stderr'):
+    try:
+        getattr(sys, _stream).reconfigure(errors='replace')
+    except Exception:
+        pass
+
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
 
 from board import Board, RED, BLACK, INIT_FEN
@@ -162,6 +172,153 @@ def test_ai_returns_legal():
     print('test_ai_returns_legal OK')
 
 
+def test_zobrist_matches_full_scan():
+    """Board 增量维护的 zobrist 必须始终等于全盘扫描的结果。"""
+    rng = random.Random(7)
+    for trial in range(20):
+        b = Board()
+        assert b.zobrist == board_hash(b), '初始局面哈希不一致'
+        for _ in range(50):
+            moves = b.gen_legal_moves()
+            if not moves:
+                break
+            m = rng.choice(moves)
+            before = b.zobrist
+            b.make_move(m)
+            assert b.zobrist == board_hash(b), f'make 后不一致 trial={trial}'
+            b.undo_move()
+            assert b.zobrist == board_hash(b), f'undo 后不一致 trial={trial}'
+            assert b.zobrist == before, 'undo 未还原哈希'
+            b.make_move(m)
+    print('test_zobrist_matches_full_scan OK')
+
+
+def test_null_move_zobrist():
+    """空着只翻转走子方, 且不进入局面历史(不能影响重复判和)。"""
+    b = Board()
+    h0, hist0 = b.zobrist, list(b.pos_history)
+    b.make_null()
+    assert b.zobrist == board_hash(b), '空着后哈希不一致'
+    assert list(b.pos_history) == hist0, '空着污染了局面历史'
+    assert b.position_repeats() == 0, '空着局面不该被计为重复'
+    b.undo_null()
+    assert b.zobrist == h0 and b.side == RED, '空着未还原'
+    print('test_null_move_zobrist OK')
+
+
+def test_repetition_and_draw():
+    """同一局面出现三次才算和棋(中国象棋规则)。"""
+    b = Board()
+    # 用"马二进三 / 马8进7 / 马三退二 / 马7退8"走一个 4 手循环
+    cyc = [(9, 7, 7, 6), (0, 7, 2, 6), (7, 6, 9, 7), (2, 6, 0, 7)]
+    start = b.zobrist
+    assert b.position_repeats() == 1
+    assert not b.is_draw()
+    for _ in range(1):
+        for fr, fc, tr, tc in cyc:
+            m = [x for x in b.gen_legal_moves()
+                 if (x.fr, x.fc, x.tr, x.tc) == (fr, fc, tr, tc)]
+            assert m, f'循环着法非法 {(fr, fc, tr, tc)}'
+            b.make_move(m[0])
+    # 回到起始局面(第 2 次)
+    assert b.zobrist == start
+    assert b.position_repeats() == 2, b.position_repeats()
+    assert not b.is_draw(), '两次重复还不该判和'
+    assert b.game_status() is None, b.game_status()
+    for _ in range(1):
+        for fr, fc, tr, tc in cyc:
+            m = [x for x in b.gen_legal_moves()
+                 if (x.fr, x.fc, x.tr, x.tc) == (fr, fc, tr, tc)]
+            b.make_move(m[0])
+    # 第 3 次 -> 判和
+    assert b.position_repeats() == 3, b.position_repeats()
+    assert b.is_draw()
+    assert b.game_status() == 'draw', b.game_status()
+    # 悔棋要把计数一并退回去
+    for _ in range(4):
+        b.undo_move()
+    assert b.position_repeats() == 2, b.position_repeats()
+    assert not b.is_draw()
+    print('test_repetition_and_draw OK')
+
+
+def test_copy_preserves_hash_and_history():
+    b = Board()
+    for fr, fc, tr, tc in [(9, 7, 7, 6), (0, 7, 2, 6)]:
+        m = [x for x in b.gen_legal_moves()
+             if (x.fr, x.fc, x.tr, x.tc) == (fr, fc, tr, tc)][0]
+        b.make_move(m)
+    c = b.copy()
+    assert c.zobrist == b.zobrist == board_hash(c)
+    assert list(c.pos_history) == list(b.pos_history)
+    assert c.position_repeats() == b.position_repeats()
+    # 副本上继续走子不能影响原局面
+    mv = c.gen_legal_moves()[0]
+    c.make_move(mv)
+    assert b.zobrist == board_hash(b)
+    assert len(c.pos_history) == len(b.pos_history) + 1
+    print('test_copy_preserves_hash_and_history OK')
+
+
+def test_engine_avoids_repetition_when_winning():
+    """引擎在优势局面下不应该再反复走回同一个局面。
+
+    回归对象: 补上重复判和之前, 引擎在"炮仕胜单士"里 200 手只出现 11 个
+    不同局面、同一局面重复 25 次, 毫无进展。
+    """
+    b = Board("3k1a3/9/9/9/9/9/9/9/9/3AK1C2 r - - 0 1")
+    ai = ChessAI('normal')
+    ai.time_ms = 200
+    seen = {}
+    seen[b.zobrist] = 1
+    worst = 1
+    for _ in range(60):
+        if not b.gen_legal_moves() or b.is_draw():
+            break
+        m = ai.choose_move(b)
+        if m is None:
+            break
+        b.make_move(m)
+        seen[b.zobrist] = seen.get(b.zobrist, 0) + 1
+        worst = max(worst, seen[b.zobrist])
+    assert worst <= 2, f'同一局面出现了 {worst} 次, 引擎仍在原地循环'
+    print(f'test_engine_avoids_repetition_when_winning OK '
+          f'(60 手内最多重复 {worst} 次, {len(seen)} 个不同局面)')
+
+
+def test_perft_matches_known_values():
+    """perft: 从开局局面数合法着法总数, 与象棋公认值逐层对比。
+
+    这是"合法性判断"唯一可靠的硬基准。任何动着法生成 / 将军判断 / 牵制判断
+    的代码, 改完都必须先让这里通过 —— 否则错误会表现为"偶尔走出一步非法着法",
+    下棋时几乎不可能发现。depth 4 能查出绝大多数微妙错误。
+
+    depth 1~3 很快(约 0.4 秒), 每次跑; depth 4 要 15 秒左右,
+    需要时设环境变量 CHESS_PERFT_DEEP=1 才跑。
+    """
+    KNOWN = {1: 44, 2: 1920, 3: 79666, 4: 3290240}
+
+    def perft(bd, depth):
+        moves = bd.gen_legal_moves()
+        if depth == 1:
+            return len(moves)
+        total = 0
+        for m in moves:
+            bd.make_move(m)
+            total += perft(bd, depth - 1)
+            bd.undo_move()
+        return total
+
+    depths = [1, 2, 3]
+    if os.environ.get('CHESS_PERFT_DEEP') == '1':
+        depths.append(4)
+    for d in depths:
+        n = perft(Board(), d)
+        assert n == KNOWN[d], f'perft({d}) = {n}, 应为 {KNOWN[d]}'
+    print(f'test_perft_matches_known_values OK '
+          f'(depth {" ".join(str(d) for d in depths)} 全部吻合公认值)')
+
+
 if __name__ == '__main__':
     test_init_piece_count()
     test_initial_legal_move_count()
@@ -173,4 +330,10 @@ if __name__ == '__main__':
     test_hash_incremental()
     test_checkmate_example()
     test_ai_returns_legal()
+    test_zobrist_matches_full_scan()
+    test_null_move_zobrist()
+    test_repetition_and_draw()
+    test_copy_preserves_hash_and_history()
+    test_engine_avoids_repetition_when_winning()
+    test_perft_matches_known_values()
     print('\n全部测试通过 ✓')

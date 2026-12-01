@@ -1,0 +1,25 @@
+# FEN P5b2/4a4/4k4/2Pn1PR1C/6b2/9/9/4B4/4p1pr1/2B2K3 r - - 0 1
+# 第058局 饮中八仙
+# 赛事: 渊深海阔
+# 共21着
+f6e6
+e7d7
+e6e7
+d7e7
+g6e6
+e7d7
+c6c7
+d7d8
+e6d6
+e8d7
+c7d7
+d8e8
+d6e6
+g5e7
+e6e7
+g9e7
+i6e6
+e7g5
+e6e1
+g5e7
+e1h1

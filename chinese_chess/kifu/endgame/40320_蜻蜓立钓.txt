@@ -1,0 +1,31 @@
+# FEN 4ka3/6C2/5c2C/7R1/4pr3/9/9/9/4p4/p2K5 r - - 0 1
+# 蜻蜓立钓
+# 赛事: 心武残编 0000-00-00
+# 共27着
+i7i9
+e9e8
+i9i8
+e8e9
+g8g9
+e9e8
+h6h8
+e8e7
+i8i7
+f7f8
+h8h7
+e7e8
+h7f7
+f5f0
+f7f0
+a0b0
+f0f8
+e8f8
+g9g0
+e5e4
+g0b0
+e4e3
+i7a7
+e3d3
+a7a1
+d3d2
+b0b1

@@ -1,0 +1,28 @@
+# FEN 2P1rk1P1/3P2P2/4b4/6P2/6b2/8R/4p3R/3An3C/3p1r1p1/1p2K4 r - - 0 1
+# 仕五虎
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共24着
+i3f3
+e3f3
+i4f4
+e2f4
+c9d9
+d1d0
+e0d0
+g5i7
+d0e0
+f3e3
+i2h2
+f4g6
+h9g9
+e7g9
+h2h9
+g9e7
+h9e9
+f1f0
+e0e1
+g6f4
+e9e3
+f4g2
+e1e2
+f0f2

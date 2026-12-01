@@ -1,0 +1,45 @@
+# 017让先顺炮横车破直车沉炮局(局8 着2)
+# 赛事: 韬略元机 0000-00-00
+# 共42着
+h2e2
+h7e7
+h0g2
+i9i8
+i0h0
+h9g7
+h0h6
+i8d8
+h6g6
+b9c7
+f0e1
+e7e8
+b0a2
+c6c5
+b2d2
+d8d7
+a0b0
+a9b9
+b0b4
+c5c4
+c3c4
+e8g8
+g6h6
+g8c8
+b4b0
+c7b5
+b0a0
+b7c7
+e0f0
+c7c0
+f0f1
+d7f7
+e1f2
+b5d4
+d2d3
+b9b1
+d0e1
+c0c2
+f1f0
+b1e1
+d3d2
+c8f8

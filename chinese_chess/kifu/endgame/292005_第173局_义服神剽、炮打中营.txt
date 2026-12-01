@@ -1,0 +1,28 @@
+# FEN 4ckb2/4P4/5r3/pr4C2/P1b3C2/6R2/c5R2/B3B4/p3Ap1pp/3AK4 r - - 0 1
+# 第173局 义服神剽、炮打中营
+# 赛事: 渊深海阔
+# 共24着
+g6f6
+f7f6
+g5f5
+f6g6
+g4f4
+e9e2
+e1f0
+a3e3
+g3e3
+e2e8
+e3e8
+f1e1
+d0e1
+c5e7
+a5a6
+b6a6
+f5a5
+a6f6
+f4f6
+g6f6
+a5a1
+f6h6
+a1h1
+i1h1

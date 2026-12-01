@@ -1,0 +1,31 @@
+# FEN 3k1r3/7RC/3a1a3/9/9/7RC/9/B8/1r1p5/4K1B2 r - - 0 1
+# 武彝九曲
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共27着
+h8d8
+d9d8
+h4h8
+d7e8
+h8h5
+d8d9
+h5d5
+d9e9
+i4e4
+e8d7
+i8e8
+e9e8
+d5e5
+e8d8
+e4d4
+d7e8
+e5d5
+e8d7
+d5b5
+d7e8
+b5b1
+f9g9
+d4g4
+g9g4
+b1d1
+e8d7
+g0e2

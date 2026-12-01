@@ -1,0 +1,39 @@
+# FEN 9/4a4/b2k5/9/9/R8/P7P/3p5/2pNpp2p/3KR4 r - - 0 1
+# 第125局 临渊羡鱼
+# 赛事: 渊深海阔
+# 共35着
+a4d4
+d7e7
+e0e1
+f1e1
+d4e4
+e7d7
+e4e1
+c1d1
+d0e0
+d1e1
+e0e1
+i1h1
+i3i4
+h1g1
+i4i5
+a7c5
+i5h5
+c5e7
+h5h6
+e8f9
+h6g6
+d7d8
+a3a4
+d8e8
+a4a5
+e8f8
+g6f6
+f9e8
+a5b5
+e7c9
+b5c5
+c9e7
+c5d5
+e7c9
+d5e5

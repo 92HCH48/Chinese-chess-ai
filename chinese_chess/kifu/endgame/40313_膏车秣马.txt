@@ -1,0 +1,47 @@
+# FEN 1P1ak4/4a4/b1C1b4/p8/2p3NRR/4P4/P8/9/1r1p1p3/4K1B2 r - - 0 1
+# 膏车秣马
+# 赛事: 心武残编 0000-00-00
+# 共43着
+i5i9
+e7g9
+c7c9
+a7c9
+i9g9
+e8f9
+g5f7
+e9e8
+f7d6
+e8d8
+h5h8
+d9e8
+d6f7
+d8d7
+f7e5
+d7d8
+e5c6
+d8d9
+g9f9
+e8f9
+c6b8
+b1b8
+b9c9
+d9e9
+h8b8
+f1e1
+e0f0
+d1d0
+b8b0
+d0e0
+b0e0
+e1e0
+f0f1
+c5c4
+e4e5
+c4b4
+e5d5
+a6a5
+d5c5
+b4b3
+c5b5
+b3a3
+b5a5

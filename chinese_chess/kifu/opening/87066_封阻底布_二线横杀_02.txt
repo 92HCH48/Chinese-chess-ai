@@ -1,0 +1,41 @@
+# FEN 3ak4/4a4/4b2r1/1Np1C1C1p/p8/2R6/P3c1P2/2n1B3R/1r2A4/c3KAB2 r - - 0 1
+# 封阻底布 二线横杀 02
+# 赛事: 中局大全 0000-00-00
+# 共37着
+b6c8
+e9f9
+c4f4
+h7f7
+g6f6
+f7h7
+f6c6
+h7f7
+e6f6
+f7h7
+f6h6
+h7f7
+c6f6
+f7i7
+f6i6
+e8f7
+h6f6
+f7e8
+f6a6
+e8f7
+i6f6
+f7e8
+f6b6
+e8f7
+a6a9
+e7c9
+b6f6
+f7e8
+f6c6
+e8f7
+f4f7
+i7f7
+c6c9
+e3e9
+c8e7
+f9f8
+i2i8

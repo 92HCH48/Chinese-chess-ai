@@ -1,0 +1,31 @@
+# FEN 6C2/4PP3/3kb4/6p2/6c2/8R/1c2p4/B7C/3r1p3/2B1K4 r - - 0 1
+# 开窗邀月
+# 赛事: 心武残编 0000-00-00
+# 共27着
+i4d4
+g5d5
+d4d1
+b3b0
+d1d0
+e3e2
+i2i1
+f1e1
+e0f0
+e2f2
+g9f9
+f2f1
+f9f1
+e1f1
+f0f1
+b0d0
+i1i7
+e7c9
+i7i9
+g6g5
+c0e2
+d0d3
+f8g8
+c9e7
+e8f8
+d3f3
+i9g9

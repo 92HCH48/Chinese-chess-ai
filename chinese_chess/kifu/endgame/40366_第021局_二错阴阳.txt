@@ -1,0 +1,30 @@
+# FEN 3ak4/5R1P1/4ba2b/2R6/9/2C6/9/4r4/p3Ar3/4K1B2 r - - 0 1
+# 第021局 二错阴阳
+# 赛事: 渊深海阔 0000-00-00
+# 共26着
+e0d0
+e2e1
+c4e4
+e1e4
+c6g6
+f1f0
+d0d1
+f0g0
+g6g0
+e7g5
+f8d8
+a1b1
+d8d9
+e9e8
+d9d8
+e8e9
+g0c0
+b1c1
+c0c1
+e4e1
+d1d0
+e1c1
+h8g8
+c1c9
+g8f8
+i7g9

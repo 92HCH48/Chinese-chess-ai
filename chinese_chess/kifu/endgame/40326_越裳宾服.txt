@@ -1,0 +1,28 @@
+# FEN 4k4/Rc1PaP2R/b1c2an1b/N8/9/9/9/4pp3/4pp3/3K1Ar2 r - - 0 1
+# 越裳宾服
+# 赛事: 心武残编 0000-00-00
+# 共24着
+i8i9
+g7h9
+i9h9
+i7g9
+h9g9
+g0g9
+a8a9
+b8b9
+a9b9
+c7c9
+b9c9
+a7c9
+a6b8
+e1e0
+d0d1
+e2e1
+f0e1
+f1e1
+d1d2
+f2e2
+d2e2
+g9g2
+e2e1
+g2d2

@@ -1,0 +1,27 @@
+# FEN 3k5/2P1an3/b3b4/9/3N5/9/9/2prcK2R/5pp1C/6B2 r - - 0 1
+# 第144局 拔寨回川
+# 赛事: 渊深海阔
+# 共23着
+i2i9
+f8h9
+i9h9
+e7g9
+h9g9
+e8f9
+d5e7
+d9e9
+g9f9
+e9e8
+c8d8
+e8d8
+f9d9
+d8e8
+d9d2
+c2d2
+i1f1
+e8e7
+f1e1
+e7d7
+g0e2
+d2e2
+f2e2

@@ -1,0 +1,40 @@
+# FEN 1P1k1Cb2/4PP3/P3b4/4R3P/4R4/6B2/6p2/4B4/1p1r1pp2/4KA3 r - - 0 1
+# 出凡跨鹤
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共36着
+f9f1
+g1f1
+e5d5
+d1d5
+f0e1
+b1c1
+e6f6
+f1e1
+e0e1
+d5d1
+e1e0
+g3g2
+e2c4
+d1d0
+e0e1
+c1d1
+e1f1
+g2g1
+f1f2
+d0f0
+f2e2
+f0f6
+a7b7
+f6e6
+e2f2
+e6i6
+f8f9
+i6f6
+f2e2
+f6f9
+b7c7
+f9e9
+e8e9
+d9e9
+c7d7
+e9e8

@@ -1,0 +1,27 @@
+# FEN 5a3/4aP3/b2kb1NC1/1P4p2/9/N3cp3/4c4/2p1R2p1/2nrRrn2/3AKA3 r - - 0 1
+# 第220局 劫挡龙舟
+# 赛事: 渊深海阔
+# 共23着
+a4c5
+d7d8
+g7f9
+e8f9
+c5b7
+d8d9
+h7h9
+f9e8
+f8f9
+e7g9
+f9g9
+e8f9
+g9f9
+e4e9
+f9e9
+d9e9
+e2e3
+e9f9
+e3e9
+f9f8
+e1e8
+f8f7
+e9f9

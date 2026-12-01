@@ -1,0 +1,25 @@
+# FEN 3ak4/4a4/2c6/5N3/4p4/9/9/crnpC2C1/3pA1p2/3AK2R1 r - - 0 1
+# 第208局 炮炸两狼
+# 赛事: 渊深海阔
+# 共21着
+f6d7
+e9f9
+h0f0
+e8f7
+h2f2
+f7e8
+f2d2
+e8f7
+e2f2
+f7e8
+f2c2
+e8f7
+d2f2
+f7e8
+f2b2
+e8f7
+f0f7
+c7f7
+b2b9
+d9e8
+c2c9

@@ -1,0 +1,27 @@
+# FEN rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/R1BAKABNR r - - 0 1
+# 058让左马得先列手炮局(局31 着1)
+# 赛事: 韬略元机 0000-00-00
+# 共23着
+h2e2
+b7e7
+h0g2
+h9i7
+i0h0
+h7g7
+e2e6
+d9e8
+b2b8
+a9a7
+a0b0
+a7d7
+c0e2
+i6i5
+b8a8
+b9c7
+a8a9
+c9a7
+h0h4
+i9h9
+b0b9
+d7d9
+h4d4

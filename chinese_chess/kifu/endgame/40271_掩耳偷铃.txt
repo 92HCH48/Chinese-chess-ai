@@ -1,0 +1,53 @@
+# FEN 2P2C3/4P3P/3kb4/6R2/9/6C2/p3P2p1/4B2p1/3r1pc2/4KA3 r - - 0 1
+# 掩耳偷铃
+# 赛事: 心武残编 0000-00-00
+# 共49着
+g4d4
+g1g0
+g6g0
+d1d4
+f9d9
+d4b4
+e8d8
+d7d8
+g0g8
+d8d7
+g8c8
+e7c9
+c8c1
+f1f0
+e0f0
+h2g2
+i8h8
+g2f2
+h8g8
+f2e2
+g8f8
+b4f4
+c1f1
+f4f1
+f0f1
+h3g3
+e3e4
+g3g2
+d9e9
+d7e7
+e4e5
+g2f2
+f1f0
+e7f7
+e9e2
+f7f8
+e2d2
+f2f1
+f0e0
+f8e8
+d2e2
+e8d8
+e5d5
+d8e8
+e2e6
+a3b3
+e0d0
+b3c3
+d0d1

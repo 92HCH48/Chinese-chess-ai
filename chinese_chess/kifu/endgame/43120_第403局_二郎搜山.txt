@@ -1,0 +1,31 @@
+# FEN 2ba1kbn1/2P6/5a3/2p3p1N/9/9/9/9/4K4/2B3B2 r - - 0 1
+# 第403局 二郎搜山
+# 赛事: 适情雅趣 0000-00-00
+# 共27着
+i6h8
+f9f8
+c8c9
+f7e8
+g0i2
+c6c5
+c0a2
+g6g5
+e1e0
+e8d7
+c9d9
+d7e8
+d9e9
+e8d7
+e9f9
+d7e8
+f9g9
+e8d7
+g9h9
+d7e8
+h9g9
+e8d7
+g9f9
+d7e8
+f9e9
+e8d7
+h8i6

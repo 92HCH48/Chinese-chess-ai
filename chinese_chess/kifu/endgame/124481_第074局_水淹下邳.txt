@@ -1,0 +1,17 @@
+# FEN 3ak1b2/4aRP2/4b4/3N5/2r1C4/9/9/3R2nr1/1n1cAp3/3AK3c r - - 0 1
+# 第074局 水淹下邳
+# 赛事: 渊深海阔
+# 共13着
+f8f9
+e9f9
+g8f8
+f9e9
+f8f9
+e9f9
+d2f2
+f9e9
+d6f7
+e9f9
+f7h8
+f9e9
+f2f9

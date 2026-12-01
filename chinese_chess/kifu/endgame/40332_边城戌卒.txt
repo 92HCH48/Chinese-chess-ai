@@ -1,0 +1,40 @@
+# FEN 2nk3P1/4PP3/Pr6R/8R/9/4p3C/9/4B4/p1pr1p2p/2B1KA3 r - - 0 1
+# 边城戌卒
+# 赛事: 心武残编 0000-00-00
+# 共36着
+i6d6
+d1d6
+i7d7
+c9d7
+i4i8
+f1f0
+e0f0
+d6f6
+f0e0
+f6f8
+e8d8
+d9e9
+i8i9
+f8f9
+a7b7
+c1d1
+b7c7
+e4e3
+e2c4
+d7f8
+c7c8
+i1h1
+c8c9
+h1g1
+i9f9
+g1g0
+c9d9
+f8d9
+f9d9
+e9f9
+d9d1
+f9f8
+d1d0
+a1b1
+d0g0
+b1c1

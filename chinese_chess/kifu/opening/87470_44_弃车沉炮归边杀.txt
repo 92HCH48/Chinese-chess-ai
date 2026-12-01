@@ -1,0 +1,31 @@
+# FEN 4kab2/4a4/4b1n1c/pCN1p3p/3n1c3/2P1P4/PR3RprP/1C2B1N2/3rA4/4KAB2 r - - 0 1
+# 44 弃车沉炮归边杀
+# 赛事: 中局大全 0000-00-00
+# 共27着
+b6b9
+g3f3
+b9a9
+e8f7
+b3b9
+e9e8
+b9b8
+e8e9
+c6a7
+d5c7
+b2b7
+f9e8
+b8d8
+e9f9
+d8d1
+f9f8
+b7b8
+e8d7
+d1d7
+i7i8
+a7c8
+f7e8
+d7e7
+h3g3
+e7c7
+f8f9
+c8e9

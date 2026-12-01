@@ -1,0 +1,21 @@
+# FEN 3aka3/R8/3cbc3/3Np2Np/2n6/1C4R2/P3P3P/4C4/1r2A4/2BAK1nr1 r - - 0 1
+# 阻塞纵横 斜闷钳杀 02
+# 赛事: 中局大全 0000-00-00
+# 共17着
+h6f7
+d7f7
+d6c8
+e9e8
+g4g8
+f7f8
+c8e7
+e8e9
+e7c8
+e9e8
+c8d6
+e8e9
+b4e4
+c5e4
+e2e4
+f9e8
+g8g9

@@ -1,0 +1,41 @@
+# 013让先顺炮横车弃马破直车局(局5 着2)
+# 赛事: 韬略元机 0000-00-00
+# 共38着
+h2e2
+h7e7
+h0g2
+h9g7
+i0h0
+i9i8
+h0h6
+i8d8
+h6g6
+d8d1
+b0a2
+a9a8
+b2b9
+b7b2
+g6g7
+b2g2
+g7f7
+d1g1
+g0i2
+e7e3
+f0e1
+a8h8
+b9b1
+h8h0
+f7f0
+g1h1
+b1h1
+g2g0
+f0f3
+g0d0
+f3f0
+d0a0
+a2b0
+h0h1
+f0f3
+h1e1
+e0f0
+e1e2

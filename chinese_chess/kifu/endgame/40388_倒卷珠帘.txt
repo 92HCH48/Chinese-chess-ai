@@ -1,0 +1,29 @@
+# FEN 4k4/Pr3P3/P8/7P1/7P1/7N1/9/7N1/2p1A2c1/3K1A3 r - - 0 1
+# 倒卷珠帘
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共25着
+a8b8
+c1c0
+d0e0
+h1h4
+h2f1
+h4h1
+f1h2
+h1h5
+h2f1
+h5h1
+f1h2
+h1h6
+h2f1
+h6a6
+f8f9
+e9e8
+f1e3
+a6e6
+a7b7
+e8d8
+b8c8
+d8d7
+b7c7
+d7e7
+c8d8

@@ -25,7 +25,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from board import Board, Move, RED, BLACK
 from ai import ChessAI
 from encode import board_to_tensor, move_target_index
-from network import PolicyValueNet
+from network import PolicyValueNet, HIDDEN1, HIDDEN2
 from conv_network import ConvPolicyValueNet
 from player import NetPlayer, HybridAI
 
@@ -68,9 +68,10 @@ def generate_distill_data(n_games, teacher_time_ms=200, plies=80,
             teacher_score = getattr(ai, 'last_score', 0)
             target_idx = move_target_index(teacher_move) if teacher_move else 0
             value_label = np.tanh(teacher_score / 600.0)
-            # 根据当前走子方翻转价值
-            if board.side == BLACK:
-                value_label = -value_label
+            # 注意: ai.last_score 本来就是**当前走子方**视角(negamax 约定),
+            # 与 generate_data.py / player.VALUE_SCALE 一致, 不能再翻一次 ——
+            # 原来翻成红方视角后, torch_hybrid_player 把"走子方视角"的手工
+            # 评估和它混在一起, 黑方走子的每一层符号都是反的。
 
             all_X.append(tensor)
             all_P.append(target_idx)
@@ -119,7 +120,7 @@ def prune_data(data_path, max_samples=50000):
 
 
 def train_network(data_path, model_dir='model', net_type='fc',
-                  epochs=50, batch_size=128, lr=0.001, h1=384, h2=192):
+                  epochs=50, batch_size=128, lr=0.001, h1=HIDDEN1, h2=HIDDEN2):
     """训练策略-价值网络"""
     os.makedirs(model_dir, exist_ok=True)
 
@@ -239,12 +240,19 @@ def evaluate(net_path, n_games=10, time_ms=100):
         ai_player_copy.time_ms = time_ms
 
         for ply in range(200):
+            # 三次重复判和: 以前靠 200 手循环兜底, 会把死循环记成"和棋"
+            if board.is_draw():
+                draws += 1
+                break
             legal = board.gen_legal_moves()
             if not legal:
+                # 黑方无子可走 => 黑方被将杀/困毙 => 红方(网络)赢。
+                # 原来这里写的是 losses += 1, 把将杀记成了败局 —— 这是整条
+                # CPU 流水线唯一的棋力指标, 而且是反的。
                 if board.side == BLACK:
-                    losses += 1  # 黑方无子可走，红方(网络)赢
-                else:
                     wins += 1
+                else:
+                    losses += 1
                 break
 
             if board.side == RED:

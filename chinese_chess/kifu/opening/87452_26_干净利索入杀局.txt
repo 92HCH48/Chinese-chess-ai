@@ -1,0 +1,33 @@
+# FEN 2bk1ab2/n3acN1n/9/p1C1p3p/2p3p2/7r1/P1P1P3P/2N1B4/3C3c1/2BAKA1R1 r - - 0 1
+# 26 干净利索入杀局
+# 赛事: 中局大全 0000-00-00
+# 共29着
+c3c4
+h4h8
+c2d4
+d9e9
+d4e6
+c9e7
+d1g1
+e8f7
+c4c5
+i6i5
+c5d5
+a6a5
+d5d6
+a8c9
+c6c8
+e9e8
+c8c4
+c9b7
+d6d7
+b7d6
+c4c5
+h1h3
+c5e5
+h3h7
+h0h7
+h8h7
+d7e7
+e8e9
+e6g5

@@ -1,0 +1,35 @@
+# FEN 3ak4/7R1/4ba3/5R3/6N2/8c/4c4/r3B4/1r2A1p2/3K1AB2 r - - 0 1
+# 066浑浚逢通
+# 赛事: 韬略元机 0000-00-00
+# 共31着
+g5f7
+e9f9
+e2c0
+i4d4
+f7h6
+f9e9
+h6g8
+e9e8
+g8e7
+e8e7
+f6e6
+e7f7
+e6e3
+a2c2
+g0e2
+d4d1
+d0e0
+g1f1
+h8h0
+c2c0
+e1d0
+b1b0
+f0e1
+f1e1
+e0e1
+c0d0
+h0d0
+b0d0
+e2g4
+d0f0
+e1d1

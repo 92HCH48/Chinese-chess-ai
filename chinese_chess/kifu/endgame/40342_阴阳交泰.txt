@@ -1,0 +1,34 @@
+# FEN 6b2/P2P1k3/5aR2/9/7Pp/p5B2/P7P/3r5/1p3pp2/3AK4 r - - 0 1
+# 阴阳交泰
+# 赛事: 心武残编 0000-00-00
+# 共30着
+g7g8
+f8f9
+g8g9
+f9f8
+g9g8
+f8f9
+d8d9
+d2d0
+e0d0
+f1e1
+g8g5
+f9f8
+d9e9
+f7e8
+g5e5
+g1f1
+e5f5
+e8f7
+f5f1
+e1f1
+d0d1
+a4a3
+h5g5
+a3b3
+g5f5
+b3c3
+d1d2
+f8e8
+f5e5
+e8e9

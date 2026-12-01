@@ -1,0 +1,21 @@
+# FEN 4k4/R2naPr2/N1Cab4/1C7/9/2p1c4/9/4B4/3rAp1n1/4K4 r - - 0 1
+# 第218局 耿弇突围
+# 赛事: 渊深海阔
+# 共17着
+a8a9
+e8d9
+c7c9
+d9e8
+c9c8
+e8d9
+b6b9
+d9e8
+b9b4
+e8d9
+c8c9
+d9e8
+c9c6
+e8d9
+b4e4
+e7g5
+c6e6

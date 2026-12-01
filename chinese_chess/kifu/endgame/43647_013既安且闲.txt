@@ -1,0 +1,32 @@
+# FEN 4rk3/3P5/4bP3/9/9/9/9/P3p2C1/3p1p3/4K1RR1 r - - 0 1
+# 013既安且闲
+# 赛事: 韬略元机 0000-00-00
+# 共28着
+h2f2
+e2f2
+f7f8
+f9f8
+g0g8
+f8f9
+h0h1
+f1e1
+h1e1
+d1e1
+e0e1
+e9c9
+g8g7
+f2f1
+e1d1
+c9c7
+d1d2
+c7d7
+d2e2
+d7d8
+g7f7
+f9e9
+f7e7
+e9f9
+e7f7
+d8f8
+f7f8
+f9f8

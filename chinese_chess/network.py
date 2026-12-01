@@ -12,6 +12,8 @@ numpy 实现的小型「策略-价值网络」(Policy-Value Network)。
 权重用 He 初始化; Adam 优化器。纯 numpy, 训练与推理无需深度学习框架。
 """
 
+import os
+
 import numpy as np
 
 from encode import INPUT_SIZE, N_TARGETS
@@ -113,6 +115,7 @@ class PolicyValueNet:
         self.m = {k: np.zeros_like(v) for k, v in self.params.items()}
         self.v = {k: np.zeros_like(v) for k, v in self.params.items()}
         self.t_step = 0
+        self.adam_restored = False
 
     def apply_adam(self, grads, lr=1e-3, beta1=0.9, beta2=0.999,
                    eps=1e-8):
@@ -127,8 +130,23 @@ class PolicyValueNet:
             self.params[k] -= lr * mhat / (np.sqrt(vhat) + eps)
 
     # ---------------- 权重存取 ----------------
+    # Adam 的动量/二阶矩另存成一个同名的 .adam.npz 边车文件:
+    #   - 主权重仍是 1.5 MB, 界面加载时不用白读 3 MB 优化器状态;
+    #   - 但"继续训练"必须能恢复它。否则优化器从零开始, 第一步更新会退化成
+    #     lr*sign(g) 打在所有参数上, 把已经收敛的模型一步打崩 —— 实测接续训练
+    #     时策略损失从 0.147 瞬间跳到 5.51(比随机 ln90≈4.50 还差), 之后 100 轮
+    #     都没能回到原水平。
     def save(self, path):
         np.savez(path, **self.params)
+        opt = {'adam_t': np.array([self.t_step], dtype=np.int64)}
+        for k, v in self.m.items():
+            opt['adam_m_' + k] = v
+        for k, v in self.v.items():
+            opt['adam_v_' + k] = v
+        try:
+            np.savez(path + '.adam.npz', **opt)
+        except Exception:
+            pass
 
     def load(self, path):
         data = np.load(path)
@@ -139,6 +157,19 @@ class PolicyValueNet:
                        for k in ('W1', 'b1', 'W2', 'b2', 'Wp', 'bp',
                                  'Wv', 'bv')}
         self._init_adam()
+        side = path + '.adam.npz'
+        if os.path.exists(side):
+            try:
+                o = np.load(side)
+                self.m = {k: o['adam_m_' + k].astype(np.float32)
+                          for k in self.params}
+                self.v = {k: o['adam_v_' + k].astype(np.float32)
+                          for k in self.params}
+                self.t_step = int(o['adam_t'][0])
+                self.adam_restored = True
+            except Exception:
+                self._init_adam()
+        return self
 
 
 def softmax(x):

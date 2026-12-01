@@ -1,0 +1,41 @@
+# FEN 1r3a3/9/3ak4/5PR2/9/6C2/4P4/3pp4/3pr4/5K3 r - - 0 1
+# 第361局 平城解困、龙争虎斗、勇冠三军、七擒七纵
+# 赛事: 渊深海阔
+# 共37着
+f6f7
+e7e8
+f7f8
+e8e9
+g6e6
+e9d9
+e6e9
+d9d8
+g4g8
+d7e8
+f8e8
+d8d7
+e9b9
+d7e7
+e8d8
+e7d7
+d8c8
+d7e7
+b9b7
+e7e8
+b7b5
+e2f2
+b5e5
+e8f8
+e5f5
+f8e8
+f5f2
+e1e3
+c8d8
+e8d8
+f2d2
+d8e8
+d2d1
+e3f3
+d1f1
+f3f1
+f0f1

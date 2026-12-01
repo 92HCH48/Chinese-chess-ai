@@ -1,0 +1,33 @@
+# FEN 4ka3/3Pa4/4b2RR/4p1CN1/4P1P2/7r1/1c7/4Bp2B/3pA4/3A1K3 r - - 0 1
+# 天台误入
+# 赛事: 心武残编 0000-00-00
+# 共29着
+g6g9
+e7g9
+h6f7
+e8f7
+e1f2
+h4f4
+i7i3
+f4f2
+f0e0
+f2e2
+e0f0
+e2f2
+f0e0
+b3b0
+d0e1
+f2c2
+d8d9
+e9d9
+i3d3
+d9e9
+d3d1
+c2c0
+d1d0
+b0d0
+e1d0
+e6e5
+h7h6
+c0c5
+h6e6

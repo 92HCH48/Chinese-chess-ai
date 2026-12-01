@@ -1,0 +1,31 @@
+# FEN 3k2b2/4PP3/4b2N1/4c4/8R/9/4R4/4B3C/3r1p2c/4K4 r - - 0 1
+# 顺送襄江
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共27着
+i5d5
+d1d5
+i2i9
+g9i7
+f8f9
+e7g9
+f9e9
+e6e9
+e8e9
+d9d8
+e3e8
+d8e8
+h7f6
+e8d8
+f6d5
+i1i9
+d5f4
+i9e9
+e2c4
+d8d7
+f4g2
+g9e7
+c4e2
+e9e2
+g2h0
+f1g1
+e0e1

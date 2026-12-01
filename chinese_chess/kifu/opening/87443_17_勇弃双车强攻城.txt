@@ -1,0 +1,21 @@
+# FEN 3aka1r1/6c2/2n1b3c/p1p1p3p/2b3pn1/3rP4/P1N1R1P1P/2C1C1N2/4A2R1/2BAK1B2 r - - 0 1
+# 17 勇弃双车强攻城
+# 赛事: 中局大全 0000-00-00
+# 共17着
+e4e5
+e6e5
+c2c5
+g8e8
+c5b5
+e5e4
+c3e4
+c6c5
+b5b7
+c7b9
+b7b2
+b9d8
+h1h4
+h5g7
+e4f6
+h9h4
+e3e7

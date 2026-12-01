@@ -1,0 +1,56 @@
+# FEN 4rk3/3P5/4bPP2/9/9/9/9/4p3C/3p1p1nR/4K1R2 r - - 0 1
+# 龙翻潭水
+# 赛事: 心武残编 0000-00-00
+# 共52着
+i2f2
+e2f2
+f7f8
+f9f8
+g7f7
+f8f9
+f7f8
+f9f8
+g0g8
+f8f9
+i1h1
+f1e1
+h1e1
+d1e1
+e0e1
+e9b9
+d8e8
+f2f1
+e1d1
+b9d9
+e8d8
+d9b9
+g8g6
+f9e9
+g6g8
+e9f9
+g8g6
+f9e9
+g6g7
+b9a9
+g7e7
+e9f9
+e7e8
+a9a4
+d1d2
+a4b4
+e8h8
+b4b2
+d2d1
+b2e2
+h8h1
+e2e1
+d1d2
+e1b1
+h1h9
+f9f8
+h9h8
+f8f7
+h8h7
+f7f8
+h7e7
+b1b8

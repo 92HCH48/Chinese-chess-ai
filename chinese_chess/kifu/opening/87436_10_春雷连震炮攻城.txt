@@ -1,0 +1,31 @@
+# FEN r3kabr1/4a4/1Cn1b1nc1/p3p3p/c8/3NP1p2/P7P/4C1N2/9/1RBAKABR1 r - - 0 1
+# 10 春雷连震炮攻城
+# 赛事: 中局大全 0000-00-00
+# 共27着
+d4b5
+g7h5
+b5d6
+h7h0
+d6c8
+e9d9
+b0b6
+e8d7
+e2d2
+a5d5
+b6d6
+f9e8
+b7d7
+d5c5
+d6a6
+c5d5
+a6a9
+d9d8
+d7d6
+g9i7
+d6b6
+d5e5
+e4e5
+h9a9
+b6b8
+d8d9
+b8b1

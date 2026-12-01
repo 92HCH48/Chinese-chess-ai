@@ -1,0 +1,35 @@
+# FEN 5k3/4a4/4b4/8R/9/8R/4p3P/5p3/4p4/3p1K3 r - - 0 1
+# 第236局 双夺咸阳、双擒四将
+# 赛事: 渊深海阔
+# 共31着
+i6f6
+f9e9
+i4i9
+e7g9
+i9g9
+e8f9
+f6f9
+e9e8
+f9e9
+e8d8
+e9d9
+d8e8
+g9e9
+e8f8
+d9d8
+f8f7
+e9f9
+f7e7
+d8d0
+e3e2
+d0d1
+e1d1
+f9e9
+e7f7
+f0e0
+f7f8
+e9e4
+e2e1
+e4e1
+d1e1
+e0e1

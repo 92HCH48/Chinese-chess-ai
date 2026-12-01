@@ -1,0 +1,39 @@
+# FEN 1r3a3/9/3ak4/5PR2/6C2/9/4P4/B2pp4/3pr4/5K3 r - - 0 1
+# 057七擒七纵
+# 赛事: 韬略元机 0000-00-00
+# 共35着
+f6f7
+e7e8
+f7f8
+e8e9
+g6e6
+e9d9
+e6e9
+d9d8
+g5g8
+d7e8
+f8e8
+d8d7
+e9b9
+d7e7
+e8d8
+e7d7
+d8c8
+d7e7
+b9b7
+e7e8
+b7b6
+e2f2
+b6e6
+e8f8
+e6f6
+f8e8
+f6f2
+d1d0
+c8d8
+e8d8
+f2d2
+d8e8
+d2d0
+e1e3
+d0d1

@@ -1,0 +1,37 @@
+# FEN 4k2P1/3PaP3/2PC2r2/9/2b6/9/4c4/6C2/4p4/3K1p3 r - - 0 1
+# 七擒七纵 红胜
+# 赛事: 烂柯神机 0000-00-00
+# 共33着
+g2e2
+f0e0
+e2e0
+g7g0
+f8e8
+e9f9
+h9g9
+g0g9
+d8d9
+e1d1
+d0d1
+g9g1
+d1d2
+g1a1
+e0f0
+a1a9
+d9e9
+a9e9
+d7f7
+e3f3
+f7e7
+f3c3
+e7e9
+c3c7
+e9d9
+c7d7
+f0b0
+c5a7
+b0b9
+a7c9
+d9d8
+c9a7
+b9e9

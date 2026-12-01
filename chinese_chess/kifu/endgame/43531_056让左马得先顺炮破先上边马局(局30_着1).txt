@@ -1,0 +1,41 @@
+# FEN rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/R1BAKABNR r - - 0 1
+# 056让左马得先顺炮破先上边马局(局30 着1)
+# 赛事: 韬略元机 0000-00-00
+# 共37着
+h2e2
+h7e7
+h0g2
+h9g7
+i0i1
+i9h9
+i1d1
+b9a7
+d1d7
+b7b5
+d7d5
+a6a5
+a3a4
+a5a4
+a0a4
+b5c5
+b2b7
+c5c0
+d0e1
+g7i8
+e2e6
+f9e8
+a4d4
+e9f9
+d5d9
+f9f8
+d9d8
+h9h7
+d4f4
+e7f7
+b7e7
+a9b9
+d8e8
+f8f9
+e6f6
+f7f4
+e7f7

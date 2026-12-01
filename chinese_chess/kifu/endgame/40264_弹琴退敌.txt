@@ -1,0 +1,33 @@
+# FEN 2b1k4/2PRaR2r/3ab3r/4C4/9/6B2/4C4/1p7/4pp3/3K5 r - - 0 1
+# 弹琴退敌
+# 赛事: 心武残编 0000-00-00
+# 共29着
+g4i2
+i7h7
+i2g0
+h7g7
+g0i2
+i8g8
+f8g8
+g7g8
+d8d7
+e9f9
+d7d4
+g8f8
+c8d8
+e8d7
+d4d7
+f8h8
+e3g3
+b2c2
+d8e8
+h8e8
+e6e8
+c2c1
+e8e1
+f1e1
+g3g0
+c1d1
+d7d1
+e1d1
+d0d1

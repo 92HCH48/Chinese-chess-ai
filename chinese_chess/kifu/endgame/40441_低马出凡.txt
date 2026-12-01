@@ -1,0 +1,38 @@
+# FEN 1P1k2b2/4PP2N/P3b4/4R4/4R4/6B2/6p2/4BA3/1p1r1p3/4K4 r - - 0 1
+# 低马出凡
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共34着
+e5d5
+d1d5
+f2e1
+b1c1
+e6f6
+f1e1
+e0e1
+d5d1
+e1e0
+g3g2
+e2c4
+d1d0
+e0e1
+c1d1
+e1f1
+g2g1
+f1f2
+d0f0
+f2e2
+f0f6
+a7b7
+f6e6
+e2f2
+g9i7
+i8g9
+i7g9
+f8f9
+e6f6
+f2e2
+f6f9
+b7c7
+f9e9
+e8e9
+d9e9

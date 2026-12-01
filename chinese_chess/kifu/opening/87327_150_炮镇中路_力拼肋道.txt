@@ -1,0 +1,26 @@
+# FEN 1r2kab2/4a4/2n1b3n/p1p2N2p/4R4/2P2p3/Pcc4rP/C1N4CB/4A4/1RB1KA3 r - - 0 1
+# 150 炮镇中路 力拼肋道
+# 赛事: 中局大全 1981-00-00
+# 红方: 李来群   黑方: 胡荣华   结果: 红胜
+# 共21着
+h2e2
+h3d3
+e5d5
+d3d5
+f6d5
+f4e4
+d5c7
+b9b7
+a2a6
+i6i5
+a6a4
+i7h5
+a4e4
+h5g3
+e4e3
+c3c0
+c2d4
+b3b4
+i2g0
+g3f1
+d4f5

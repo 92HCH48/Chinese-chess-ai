@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="und">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中国象棋人机对弈引擎</title>
+<style>
+:root {
+  --bg: #ffffff;
+  --surface: #f4f4f5;
+  --text: #18181b;
+  --muted: #71717a;
+  --accent: #2563eb;
+  --heading-font: 'Helvetica Neue', Helvetica, Arial, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  --body-font: 'Helvetica Neue', Helvetica, Arial, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; background: var(--bg); color: var(--text); font-family: var(--body-font); }
+body { overflow: hidden; }
+#stage { position: relative; width: 100vw; height: 100vh; display: grid; place-items: center; }
+.slide {
+  display: none;
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  padding: 6vmin 8vmin;
+  flex-direction: column;
+  /* Optically centred: a bottom bias lifts the block above true centre, which
+     keeps a three-bullet slide from floating and a six-bullet one from
+     drifting down. */
+  justify-content: center;
+  padding-bottom: 12vmin;
+  gap: 2.4vmin;
+}
+.slide.current { display: flex; }
+h1, h2 { font-family: var(--heading-font); font-weight: 700; margin: 0; line-height: 1.15; letter-spacing: -0.01em; }
+h1 { font-size: 6.4vmin; }
+h2 { font-size: 5.2vmin; }
+.subtitle { font-size: 3.2vmin; color: var(--muted); margin: 0; }
+.author { font-size: 2.6vmin; color: var(--muted); margin: 0; }
+ul { margin: 0; padding-left: 3.4vmin; display: flex; flex-direction: column; gap: 1.8vmin; }
+li { font-size: 3.4vmin; line-height: 1.4; }
+li::marker { color: var(--accent); }
+code { background: var(--surface); padding: 0.1em 0.35em; border-radius: 0.25em; font-size: 0.9em; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+figure { margin: 0; display: flex; flex-direction: column; gap: 1.4vmin; align-items: center; min-height: 0; }
+figure img { max-width: 100%; max-height: 62vmin; object-fit: contain; }
+figcaption { font-size: 2.4vmin; color: var(--muted); text-align: center; }
+.slide--bullets h2 { margin-bottom: 1.2vmin; }
+.slide--bullets ul, .slide--bullets .subtitle { max-width: 82%; }
+.slide--title h1 { font-size: 8vmin; }
+.slide--section h2 { font-size: 7vmin; color: var(--accent); }
+.slide--section::after { content: ''; display: block; width: 14vmin; height: 0.7vmin; background: var(--accent); }
+blockquote { margin: 0; font-family: var(--heading-font); font-size: 4.6vmin; line-height: 1.35; border-left: 0.8vmin solid var(--accent); padding-left: 3vmin; }
+.rule { width: 12vmin; height: 0.6vmin; background: var(--accent); }
+#chrome { position: fixed; right: 2.4vmin; bottom: 2vmin; font-size: 2vmin; color: var(--muted); font-family: var(--body-font); }
+#progress { position: fixed; left: 0; bottom: 0; height: 0.5vmin; background: var(--accent); transition: width 160ms ease; }
+#notes {
+  display: none; position: fixed; left: 0; right: 0; bottom: 0; max-height: 34vh; overflow: auto;
+  padding: 2.4vmin 3vmin; background: var(--surface); color: var(--text);
+  font-size: 2.2vmin; line-height: 1.5; white-space: pre-wrap; border-top: 0.3vmin solid var(--accent);
+}
+body.notes-open #notes { display: block; }
+#help { position: fixed; left: 2.4vmin; bottom: 2vmin; font-size: 1.9vmin; color: var(--muted); }
+@media print {
+  @page { size: 297mm 167mm; margin: 0; }
+  body { overflow: visible; }
+  #stage { display: block; width: auto; height: auto; }
+  .slide, .slide.current { display: flex !important; width: 297mm; height: 167mm; break-after: page; }
+  #chrome, #progress, #notes, #help { display: none !important; }
+}</style>
+</head>
+<body>
+<div id="stage"><section class="slide slide--title" data-index="0"><h1>定盘星 CALIBER</h1><p class="subtitle">中国象棋人机对弈引擎 · 3 分钟 · 博弈论小组</p><div class="rule"></div></section>
+<section class="slide slide--section" data-index="1" data-notes="0:05–0:07（2 秒）
+过渡词：“先用半分钟讲清楚我们做的是什么、怎么搭的、做到哪一步了。”"><h2>一 · 实现方案总览</h2><p class="subtitle">27 秒 · 系统构成、技术路线、完成程度</p></section>
+<section class="slide slide--bullets" data-index="2" data-notes="0:07–0:34（27 秒）
+开场定调（9 秒）：“象棋是两人零和、完全信息博弈，所以我们做的就是极小极大搜索。α-β 让指数爆炸变成可计算，剩下所有工作都在服务一个数——同样时间里能多看几层。”
+
+中间 10 秒：自下而上点四层，不要逐条展开，只说“四层均已打通”。
+最后 8 秒：念“主线”那条，这是整个项目的价值观。
+
+完成度就一句：“可对弈、可自测、可复现——16 项自动化测试，含 perft 逐层校验。”
+
+——以下细节不上屏，被问再答——
+· 规则层还有：非法着法过滤、Zobrist 增量哈希、三次重复判和
+· 搜索层还有：静默搜索、killer/history、迭代加深
+· 评估层还有：过河兵奖励（残局加权）、车占道、马活动度、入侵压力
+· 位置表是红方视角，黑方按行镜像；七张表分兵、马、车、炮、士、象、将
+· 四种模式：纯搜索 / 纯网络 / 混合智能 / GPU混合；三档：入门 / 进阶 / 大师"><h2>零和博弈的四层解法：深度换棋力</h2><ul><li>规则层：着法生成 · 合法性 · 飞将 · 重复判和</li><li>搜索层：negamax + α-β + PVS + 置换表 + 空着裁剪 + LMR</li><li>评估层：子力 + 位置表 + 机动性 + 将帅安全 + 分阶段</li><li>对弈层：4 种模式 × 3 档难度，实时显示 深度 / 节点 / 耗时</li><li>主线：α-β 压到可算 → 剪枝靠排序 → 棋力靠深度 → 深度靠 nps</li></ul></section>
+<section class="slide slide--section" data-index="3" data-notes="0:34–0:36（2 秒）
+过渡词：“下面直接看东西。”"><h2>二 · 现场演示与关键实现</h2><p class="subtitle">78 秒 · 先看效果，再讲做法，最后给验证</p></section>
+<section class="slide slide--bullets" data-index="4" data-notes="0:36–1:03（27 秒）——这一段是演示，说话要少，让画面说话
+
+操作顺序（提前练两遍）：
+1. 双击 启动象棋.bat，等棋盘出来（约 2 秒）
+2. 点“新局”，难度选“进阶”，模式选“纯搜索”，走一步让 AI 回一手
+3. 指屏幕右下角：“这里实时显示深度、节点数、耗时——这是我们所有优化的落点。”
+4. 点“残局学习”，载入“车兵胜单士”，让 AI 走 3–4 步
+
+口播（约 18 秒，边说边点）：
+“界面有四种模式和三个难度。入门档不是简单把搜索变浅，而是额外加 35% 概率故意走软手，这样初学者才有赢面。右下角这三个数——深度、节点、耗时——是我们全部的抓手。开局阶段则由棋谱开局库托底。”
+
+落点台词（接下一页）：“残局这里曾经有个真实问题：必胜的棋赢不下来。下面就讲我们怎么发现的。”
+
+兜底：如果现场卡住，直接翻到“验证”那页，饼不靠演示也站得住。"><h2>演示：五个看点</h2><ul><li><strong>实时对弈</strong>：双击 <code>启动象棋.bat</code> → 新局，右侧实时显示 搜索深度 / 节点 / 耗时</li><li><strong>难度梯度</strong>：入门（1 层 + 35% 概率软手）、进阶（6 层）、大师（8 层）</li><li><strong>残局库</strong>：一键载入 4 个经典残局（单车胜光将、马擒单士、炮仕胜单士、车兵胜单士）</li><li><strong>同一局面切换模式</strong>：纯搜索 / 混合智能，用深度与耗时对比体现差异</li><li><strong>开局库</strong>：开局前 12 手直接出库着法，不消耗搜索时间</li></ul></section>
+<section class="slide slide--bullets" data-index="5" data-notes="1:03–1:27（24 秒）
+
+口播骨架（每条约 5–6 秒，不要逐字念）：
+① “搜索里最热的函数是攻击判断，每节点被调用 6 次多。它原来每次都要全盘扫 90 格去找将。我们在走子/悔子时增量维护王位，这一步开销就没了。”
+② “它内部还在调方法、做字符串大小写转换。热路径上这些都是纯开销，换成预算表即可。”
+③ “最不直觉的一条：网络是用大师棋谱训的，几乎全是开局中局。残局里它对‘怎么赢’毫无概念，但它的排序分会改变 LMR 裁掉哪些着法——结果就是必胜的棋赢不下来。做法：盘面简化后关掉网络干预。”
+④ “最后一条是我们组的规矩：语义等价的改动，必须节点数一个不差；改变语义的改动，必须靠对局说话。”
+
+第 ③ 条是本场亮点，语气放慢——它把‘演示’和‘实现’连起来。"><h2>关键实现：让搜索更快，也更看得懂</h2><ul><li><strong>王位增量缓存</strong>：<code>is_attacked</code> 每节点都在扫 90 格找将 → 改为走子时增量维护</li><li><strong>热路径去字符串化</strong>：把 <code>side_of()</code>、<code>t.lower()</code> 换成预计算表，省掉方法调用与分配</li><li><strong>残局关闭网络偏置</strong>：网络由大师棋谱训成，残局里没有“怎么赢”的概念，会误导剪枝</li><li><strong>改动必须有裁决标准</strong>：语义等价的改，要求<strong>节点数完全一致</strong>；改语义的，要求<strong>对局验证</strong></li></ul></section>
+<section class="slide slide--bullets" data-index="6" data-notes="1:27–1:46（19 秒）——念快一点，让数字自己说话
+
+口播：“这张表是我们的底气。前两条证明我们没改坏——节点数一个不差、perft 四层全对；中间两条证明改对了；最后一条是最硬的证据：题目是古人出的，不是我们自己造的。”
+
+重点只念两个：
+· “1.26 倍”——用第一行铺垫：“前提是节点数完全不变，否则提速没有意义。”
+· “古谱排局 37.5%”——补一句：“这是一套外部标准，题目来自古谱，不是我们构造的。”
+
+【排局口径——最可能被追问，务必讲清】
+· 1,094 道古谱排局（渊深海阔等），每题自带 FEN 与正解着法序列
+· 指标 = 引擎第一步能否走出正解；纯搜索 5 层 37.5%，纯网络单独只有 10%
+· 37.5% 是**保守下界**：同题可能还有别的首着也能赢（会被判错），古谱里也混着少量“红先和”
+· 重要发现：把网络加上去（混合模式）仍是 37.5%——网络在这个指标上贡献恰好为零
+· 工具在仓里，可复现：python bench_endgame.py --sample 120 --time-ms 400
+  基线：search-normal=31.7 search-hard=37.5 hybrid-hard=37.5 net=10.0
+
+其余口径：
+· perft 是象棋公认值，外部标准
+· 1.26× 与 1.70× 是同一台机器的同进程 A/B
+· 对局结论来自 20 局配对开局，只报胜率与手数
+
+不要提“多少 Elo”。"><h2>验证：每一条都有可复现的数字</h2><ul><li><strong>perft 1~4 层</strong>：44 / 1,920 / 79,666 / 3,290,240 —— 与公认值逐位吻合</li><li><strong>王位缓存</strong>：搜索 <strong>1.26×</strong>，节点数、着法、分数<strong>完全不变</strong></li><li><strong>攻击判断</strong>：单函数 <strong>1.70×</strong>，端到端 1.08×，12.4 万次穷举对比 <strong>0 差异</strong></li><li><strong>残局</strong>：车兵 vs 士象全 <strong>100 手赢不了 → 24 手取胜</strong></li><li><strong>效率</strong>：nps 20.0k → <strong>27.3k</strong>；2500 ms 开局 5 层、20 s 开局 7 层</li><li><strong>古谱排局 1,094 题</strong>：正解首着 <strong>37.5%</strong>（外部标准，非自造）</li></ul></section>
+<section class="slide slide--bullets" data-index="7" data-notes="1:46–2:10（24 秒，六条，每条 3–4 秒）——全场最容易被追问的一页
+
+开场（必须先说这句，否则会被反问）：
+“先说句实在话：**我们深度不占优**。2500ms 只有 5 层、20 秒 7 层，与成熟引擎还有几十倍的 nps 差距。所以我们不拿深度当卖点。”
+
+① 可裁决 —— “每个优化都有判据：语义不变的改动，必须节点数一个不差。王位缓存提了 1.26 倍，而节点数、着法、分数全部不变——这才叫提速。”
+② 隔离变量 —— “残局赢不下来，我们用矩阵实验把‘深度不够’与‘网络偏置’拆开：同样深度把网络关掉就赢了。根因是排序偏置通过 LMR 误导剪枝。”
+③ 敢自我否定 —— “我们也用自己的数据否掉了自己的神经网络：等时间实测混合 45%，纯网络 0 胜 10 负。”
+④ 棋谱的用法 —— 【这条最容易被误解，务必按下面讲】
+   “我们爬了 1,095 局棋谱、切出 52,717 个局面。但要说清楚：**训出来的策略网络实测是负贡献**，已经封存。棋谱真正生效的地方是开局库——2,133 个局面、2,611 条着法，覆盖开局前 12 手，这 12 手直接出库、完全不耗搜索时间。所以棋谱的价值不是‘训了就更强’，而是‘能建库、能测量、也能证明一条路走不通’。”
+⑤ 难度设计 —— “入门档不是把搜索调浅，而是额外加 35% 概率故意走软手。只有对手真的会失误，初学者才有赢面——这是博弈意义上的设计，不是参数表。”
+
+收尾：“一句话：别人比谁看得远，我们比谁说得清。”
+
+⚠️ 三条底线：
+· 绝不说“我们训练了棋谱所以更强”——验证页的数据会当场打脸
+· 不点名称其他小组，只讲自己的标准
+· 这一页的力量全部来自“我承认我弱，但每个数字都站得住”"><h2>不同点：不拼深度，拼每一步都可被裁决</h2><ul><li><strong>深度不占优</strong>：2500ms 5 层、20s 7 层 —— 我们不拼深度</li><li><strong>可裁决</strong>：等价改动要求节点数不变（1.26× 提速、节点数不变）</li><li><strong>隔离变量</strong>：矩阵实验拆开深度与网络偏置，定位到排序干扰 LMR</li><li><strong>敢自我否定</strong>：等时间实测 混合 45%、纯网络 0:10 → 封存网络</li><li><strong>棋谱的用法</strong>：1,095 局建开局库，开局前 12 手直接出库</li><li><strong>难度设计</strong>：入门不是变浅，而是 35% 概率软手，让对手真有赢面</li></ul></section>
+<section class="slide slide--section" data-index="8" data-notes="2:10–2:12（2 秒）
+过渡词：“最后收一下。”"><h2>三 · 结论与分工</h2><p class="subtitle">26 秒 · 优势、分工、后续</p></section>
+<section class="slide slide--bullets" data-index="9" data-notes="2:12–2:38（26 秒）
+
+口播三段，各约 8 秒：
+1. 结论：“我们做的不是一个只能跑的 demo，而是一个每一步都能被数字裁决的系统。”
+2. 分工：“四个人按四层分：规则与搜索、评估与残局、数据与学习、界面与验证。我做第 ① 层与验证，其余三位各管一层，接口用测试锁死。”
+   【必改】现场把这句换成真实姓名，这页不要留占位词。
+3. 后续：“三件事——把量化出来的 40% 节点省下来；评估补残局项，用古谱排局当回归集，现在基线是 37.5%；最后跟参照引擎打一场，把绝对位置量出来。”
+
+收尾句（背下来）：“总结一句：我们把‘棋力’这个很虚的词，拆成了 nps、节点数、胜率、排局命中率四个可以被测量的东西。”
+
+留 22 秒缓冲：若前面超时，删掉“边界”那条。"><h2>结论、分工与下一步</h2><ul><li><strong>结论</strong>：一个可解释、可验证的完整对弈系统；每次棋力提升都有数据支撑</li><li><strong>分工</strong>：① 规则与搜索内核 ② 评估与残局 ③ 数据与棋谱学习 ④ 界面、验证与演示</li><li><strong>下一步 1</strong>：清掉根节点分数口径 → 启用期望窗口（节点 −40%）</li><li><strong>下一步 2</strong>：评估补“逼将到边 / 切断退路”；用古谱排局当回归集（37.5% 基线）</li><li><strong>边界</strong>：绝对棋力尚无外部对标，下一步与参照引擎打一场拿到真实定位</li></ul></section></div>
+<div id="progress"></div>
+<div id="chrome"></div>
+<div id="help">← → navigate · S notes · F fullscreen · Ctrl+P to PDF</div>
+<div id="notes"></div>
+<script>
+(function () {
+  var slides = Array.prototype.slice.call(document.querySelectorAll('.slide'));
+  var counter = document.getElementById('chrome');
+  var progress = document.getElementById('progress');
+  var notes = document.getElementById('notes');
+  var current = 0;
+  function show(next) {
+    current = Math.max(0, Math.min(slides.length - 1, next));
+    slides.forEach(function (slide, index) { slide.classList.toggle('current', index === current); });
+    counter.textContent = (current + 1) + ' / ' + slides.length;
+    progress.style.width = ((current + 1) / slides.length * 100) + '%';
+    notes.textContent = slides[current].getAttribute('data-notes') || '';
+    if (location.hash !== '#' + (current + 1)) history.replaceState(null, '', '#' + (current + 1));
+  }
+  document.addEventListener('keydown', function (event) {
+    if (event.key === 'ArrowRight' || event.key === 'PageDown' || event.key === ' ') { show(current + 1); event.preventDefault(); }
+    else if (event.key === 'ArrowLeft' || event.key === 'PageUp') { show(current - 1); event.preventDefault(); }
+    else if (event.key === 'Home') { show(0); }
+    else if (event.key === 'End') { show(slides.length - 1); }
+    else if (event.key === 's' || event.key === 'S') { document.body.classList.toggle('notes-open'); }
+    else if (event.key === 'f' || event.key === 'F') { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen(); }
+  });
+  document.addEventListener('click', function (event) { show(current + (event.clientX < window.innerWidth / 3 ? -1 : 1)); });
+  show(parseInt((location.hash || '#1').slice(1), 10) - 1 || 0);
+})();</script>
+</body>
+</html>

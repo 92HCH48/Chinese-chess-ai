@@ -1,0 +1,30 @@
+# FEN 1P3k3/1P2P4/4Pn1cb/9/2c1p1P2/4p1R1C/9/r2AB3B/2r2p3/3K1p1RC r - - 0 1
+# 第185局 对兵走阵
+# 赛事: 渊深海阔
+# 共26着
+e8f8
+f9f8
+e7f7
+f8f7
+i0f0
+f1f0
+h0f0
+f7e7
+i4e4
+e5e4
+g4e4
+e7d7
+e4d4
+c5d5
+d4d5
+d7e7
+f0e0
+c1c5
+e2c0
+e7f7
+c0a2
+c5d5
+e0e2
+i7g5
+d0e0
+d5f5

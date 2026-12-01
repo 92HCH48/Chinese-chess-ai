@@ -1,0 +1,56 @@
+# FEN 1c2k4/2PP5/4b4/6C2/5R1Cc/9/p3P4/4B2p1/3pp3r/5K3 r - - 0 1
+# 少兵平分
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共52着
+g6e6
+e7g5
+e2g0
+i1f1
+f5f1
+i5i0
+g0i2
+e1f1
+f0f1
+b9b1
+f1f2
+h2g2
+f2e2
+i0h0
+h5h2
+g2h2
+i2g4
+h2g2
+e2d2
+d1c1
+e6a6
+h0h2
+g4e2
+h2h9
+a6a8
+b1b8
+c8b8
+a3b3
+b8b9
+e9f9
+d8e8
+h9b9
+a8c8
+b9b6
+c8c6
+b3c3
+c6c1
+c3c2
+d2d1
+c2c1
+d1d2
+g2f2
+e3e4
+b6h6
+e4e5
+h6h2
+e5f5
+h2e2
+f5f6
+e2e0
+f6f7
+e0f0

@@ -1,0 +1,25 @@
+# FEN 2b6/2P1nk3/4b2R1/1n7/N2P1P3/9/R8/3p1K3/4pp3/C7r r - - 0 1
+# 割须弃袍 红胜
+# 赛事: 烂柯神机 0000-00-00
+# 共21着
+a3i3
+i0i3
+h7f7
+f8f7
+f5f6
+f7f8
+f6f7
+f8f9
+f7f8
+f9e9
+f8f9
+e9d9
+c8d8
+d9d8
+a5b7
+d8d9
+f9e9
+d9e9
+a0a9
+c9a7
+b7c9

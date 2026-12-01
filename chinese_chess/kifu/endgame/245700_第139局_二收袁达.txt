@@ -1,0 +1,35 @@
+# FEN 1r1aka1RC/3P5/br7/8p/4P4/4N4/3pPp3/4B4/4p4/3K5 r - - 0 1
+# 第139局 二收袁达
+# 赛事: 渊深海阔
+# 共31着
+d8e8
+e9e8
+h9h8
+e8e7
+e5e6
+e7d7
+e6e7
+d7e7
+h8h7
+e7e8
+e4d6
+e8d8
+d6b7
+d8e8
+h7h8
+e8e7
+i9i7
+b9b7
+h8h7
+e7e8
+h7b7
+d3d2
+b7b1
+d2d1
+b1d1
+e1d1
+d0d1
+f3e3
+e2g4
+i6i5
+i7b7

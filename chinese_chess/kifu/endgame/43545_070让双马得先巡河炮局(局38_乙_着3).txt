@@ -1,0 +1,25 @@
+# FEN rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/R1BAKAB1R r - - 0 1
+# 070让双马得先巡河炮局(局38 乙 着3)
+# 赛事: 韬略元机 0000-00-00
+# 共21着
+h2h4
+h7e7
+h4i4
+h9i7
+b2e2
+b7d7
+a0b0
+b9c7
+b0b6
+i9h9
+i4c4
+a9a7
+b6c6
+f9e8
+e2c2
+h9h5
+c6c7
+a7c7
+c4c9
+c7c9
+c2c9

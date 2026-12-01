@@ -1,0 +1,36 @@
+# FEN 4ka3/3Ra4/4b1CR1/3P2pN1/8c/9/4P1P2/B1r1B4/c3r4/5K3 r - - 0 1
+# 朝阳鸣凤
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共32着
+d8e8
+e9e8
+h7h8
+e8e9
+h6g8
+e9e8
+g8e7
+e8e7
+h8h5
+e1e0
+f0e0
+c2e2
+e0f0
+e2e3
+d6d7
+e7d7
+h5i5
+d7e7
+i5f5
+a1g1
+f5f9
+e7e8
+f9f2
+e3e0
+f0f1
+g1g0
+a2c4
+g0f0
+f2e2
+e0e2
+c4e2
+f0g0

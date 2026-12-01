@@ -1,0 +1,30 @@
+# FEN P1b1rk3/3P5/4bP3/9/9/9/4p2C1/2p1p2C1/3p1r3/3NK1RR1 r - - 0 1
+# 第251局 九曜生光
+# 赛事: 渊深海阔
+# 共26着
+h2f2
+e2f2
+h3f3
+e3f3
+f7f8
+f9f8
+d8e8
+e9e8
+g0g8
+f8f9
+h0h9
+e7g9
+g8e8
+d1d0
+e0d0
+f1f0
+e8e0
+f0e0
+d0e0
+c9e7
+h9h3
+f2e2
+h3f3
+f9e9
+f3e3
+c2d2

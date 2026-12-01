@@ -1,0 +1,30 @@
+# FEN 4k4/5P3/4bP3/9/9/5R3/P8/4B4/rc2p4/1pBK5 r - - 0 1
+# 误入桃源
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共26着
+f8f9
+e9f9
+f4d4
+f9e9
+d4d9
+e9e8
+d9d8
+e8e9
+f7f8
+b0c0
+e2c0
+b1b0
+c0e2
+a1d1
+d8d1
+e1d1
+d0d1
+b0b5
+a3a4
+b5h5
+a4a5
+h5h7
+a5b5
+h7i7
+b5b6
+i7h7

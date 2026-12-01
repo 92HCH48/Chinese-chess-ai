@@ -1,0 +1,45 @@
+# FEN 3k1r3/P3P4/9/9/9/4p4/3p2CCR/B7B/2p2p3/3K5 r - - 0 1
+# 推强扶弱
+# 赛事: 心武残编 0000-00-00
+# 共41着
+h3h9
+f9h9
+g3g1
+c1d1
+g1d1
+d3e3
+d1d8
+f1e1
+i2g0
+h9g9
+g0i2
+g9h9
+i3g3
+e3e2
+i2g0
+h9f9
+e8f8
+e2d2
+g3d3
+f9f8
+d8d2
+d9e9
+d2e2
+e4d4
+d3e3
+e9f9
+e2f2
+f8f2
+e3e1
+f2a2
+e1e3
+a2a8
+d0e0
+a8a0
+e0e1
+a0f0
+g0i2
+f0f4
+e1e0
+d4e4
+e3e2

@@ -1,0 +1,43 @@
+# 024让先大列手炮局(三)(局11 着3)
+# 赛事: 韬略元机 0000-00-00
+# 共40着
+h2e2
+b7e7
+h0g2
+h9i7
+i0h0
+i9h9
+h0h4
+b9c7
+b0a2
+a9b9
+a0b0
+h7g7
+h4d4
+f9e8
+a3a4
+b9b3
+e2d2
+g7g3
+g0e2
+e7g7
+e3e4
+g9e7
+d2d3
+b3c3
+b2b9
+c3b3
+b0b3
+g3b3
+g2f4
+c7b9
+d4b4
+b3i3
+b4b9
+i3i0
+e2g0
+g7g0
+e0e1
+h9h1
+e1e2
+i0i2

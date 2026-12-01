@@ -1,0 +1,26 @@
+# FEN 4k4/1P3r1P1/P4P2P/9/9/9/9/9/2p1A2cN/3K1A3 r - - 0 1
+# 第051局 踏雪寻梅
+# 赛事: 渊深海阔
+# 共22着
+f7f8
+c1c0
+d0e0
+h1h6
+i1g2
+h6a6
+f8f9
+e9e8
+g2e3
+a6e6
+a7b7
+e8d8
+b8c8
+d8d7
+b7c7
+d7e7
+i7h7
+e6e4
+h8g8
+e4e6
+h7g7
+e6e4

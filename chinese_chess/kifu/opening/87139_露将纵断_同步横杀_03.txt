@@ -1,0 +1,43 @@
+# FEN 1cbaka3/9/3R5/p2N4R/2b3p2/4Pr3/C4nc1P/7C1/r1p1A4/3K1AB2 r - - 0 1
+# 露将纵断 同步横杀 03
+# 赛事: 中局大全 0000-00-00
+# 共39着
+d7e7
+c9e7
+d6c8
+e9e8
+i6i8
+f4f8
+h2h8
+f8f5
+h8h9
+f5f8
+c8d6
+e8d8
+i8f8
+f9e8
+a3d3
+g3d3
+d6b7
+d8d7
+h9h7
+e7c9
+f8f7
+c5e7
+b7c9
+d7d8
+c9b7
+d8d7
+f7f3
+e7g9
+f3f7
+g9e7
+f7f5
+e7g9
+f5d5
+d7e7
+d5e5
+e7d7
+b7c5
+d7d8
+c5e6

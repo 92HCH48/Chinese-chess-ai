@@ -1,0 +1,52 @@
+# FEN 1rb1k4/5n1R1/4bR3/9/9/9/1r5pP/4p4/3pp4/2B2K3 r - - 0 1
+# 秀色钟南
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共48着
+f7f8
+b3f3
+f8f3
+e1e0
+f0e0
+b9b0
+h8c8
+e7c5
+f3e3
+e9f9
+c8c9
+f9f8
+c9c5
+e2e1
+e3e1
+d1e1
+e0e1
+b0b1
+e1e0
+b1f1
+i3i4
+h3g3
+i4i5
+g3g2
+i5h5
+f1f4
+c5e5
+g2g1
+h5g5
+f4f0
+e0e1
+g1f1
+e1d1
+f0c0
+g5f5
+c0c4
+d1d2
+c4a4
+f5f6
+a4a2
+d2d1
+a2a6
+f6e6
+a6a1
+d1d2
+a1e1
+e5e1
+f1e1

@@ -1,0 +1,33 @@
+# FEN 2bak1b2/1C2a4/N1n5n/p3p3p/5rp2/P1PR2c2/8P/4C4/3KA4/1RB3r2 r - - 0 1
+# 04 出奇制胜 妙着连珠
+# 赛事: 中局大全 0000-00-00
+# 共29着
+b0b5
+g4g1
+d1d2
+f5f2
+b5g5
+g9e7
+g5g2
+f2f5
+a7c8
+e9f9
+e2f2
+f5d5
+d4d5
+c7d5
+g2g3
+i7h9
+b8b3
+g1g2
+d2d1
+d5c3
+g3c3
+g2g8
+c3f3
+e8f7
+f3f7
+g8f8
+b3f3
+d9e8
+f7f8

@@ -1,0 +1,31 @@
+# FEN rnbakabnr/9/1c5c1/p1p1p1p1p/9/9/P1P1P1P1P/1C5C1/9/R1BAKABNR r - - 0 1
+# 047让左马得先直车破顺手炮局(局25)
+# 赛事: 韬略元机 0000-00-00
+# 共27着
+h2e2
+h7e7
+h0g2
+h9g7
+i0h0
+i9i8
+h0h6
+i8d8
+b2a2
+b9a7
+a0b0
+a9b9
+h6g6
+d8d5
+a3a4
+e7d7
+f0e1
+c9e7
+a2a6
+d7d6
+a6d6
+a7b5
+e2b2
+b7b2
+b0b2
+d5d6
+g6g7

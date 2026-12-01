@@ -1,0 +1,49 @@
+# FEN PP1ak4/4a4/b1C1b4/9/P5NRR/9/9/3pp4/1r7/3K3p1 r - - 0 1
+# 第080局 恩结黄忠、月里穿梭
+# 赛事: 渊深海阔
+# 共45着
+h5h9
+e7g9
+c7c9
+a7c9
+h9g9
+e8f9
+g5f7
+e9e8
+f7d6
+e8d8
+i5i8
+d9e8
+d6f7
+d8d7
+f7e5
+d7d8
+e5c6
+d8d9
+g9f9
+e8f9
+c6b8
+b1b8
+b9c9
+d9e9
+i8b8
+e2e1
+c9d9
+e9d9
+b8b9
+d9d8
+b9b1
+d2d1
+b1d1
+e1d1
+d0e0
+f9e8
+a5b5
+d8d9
+b5c5
+d9e9
+c5d5
+e9f9
+d5e5
+h0g0
+e5f5

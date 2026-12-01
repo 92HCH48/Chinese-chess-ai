@@ -1,0 +1,41 @@
+# FEN 9/8C/4k4/6p2/p8/3R5/9/3RB4/r3r4/3K5 r - - 0 1
+# 第69局声势相倚
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共37着
+i8a8
+a1b1
+d4d7
+e7e8
+d7d8
+e8e9
+d8d9
+e9e8
+d2d8
+e8e7
+d8b8
+e1e0
+d0e0
+b1b8
+d9e9
+b8e8
+e9g9
+e7d7
+g9g6
+e8e2
+e0f0
+d7e7
+g6f6
+a5a4
+a8a9
+e7e8
+f6f8
+e8e9
+f8f9
+e9e8
+a9e9
+e2d2
+f9f4
+e8e9
+f4e4
+e9d9
+e4a4

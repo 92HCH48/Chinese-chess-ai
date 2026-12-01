@@ -1,0 +1,52 @@
+# FEN 3c1kb2/3PP2P1/1c7/9/1N7/4p4/4P3R/8R/3p1r3/1p2K2pC r - - 0 1
+# 四季落花
+# 赛事: 心武残编 0000-00-00
+# 共48着
+i2f2
+e4f4
+f2f4
+f1f4
+i3i7
+h0i0
+e8e9
+f9e9
+d8d9
+e9f9
+d9e9
+f9e9
+i7b7
+f4f1
+b7b9
+e9e8
+b5c7
+e8e7
+b9e9
+e7d7
+e9d9
+d7e7
+c7d5
+e7e8
+d5f6
+f1f6
+d9d1
+f6f3
+d1d3
+f3f1
+d3b3
+i0h0
+b3b0
+h0g0
+b0b8
+e8e9
+b8b6
+g0f0
+e0d0
+e9e8
+h8g8
+f1e1
+g8f8
+e8f8
+b6f6
+f8e8
+f6f0
+e1e3

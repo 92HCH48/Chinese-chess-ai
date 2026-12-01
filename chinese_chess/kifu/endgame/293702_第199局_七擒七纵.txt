@@ -1,0 +1,37 @@
+# FEN 2r1ka3/4a4/4b2C1/6CN1/9/3R5/9/4p4/1p2pp3/3K2cr1 r - - 0 1
+# 第199局 七擒七纵
+# 赛事: 渊深海阔
+# 共33着
+h7h9
+e7g9
+g6e6
+e8d7
+e6e1
+e2d2
+h6g8
+e9e8
+g8f6
+e8f8
+f6d7
+f8e8
+d7c9
+e8e9
+c9d7
+e9e8
+d7f6
+e8e9
+f6g8
+e9e8
+h9h8
+h0h8
+d4d2
+h8g8
+d2d8
+e8e9
+d8g8
+b1c1
+g8g3
+f1f0
+g3g0
+f0g0
+e1e3

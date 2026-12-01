@@ -1,0 +1,41 @@
+# FEN 1P1ak4/4a4/b1C1b4/9/6NRR/9/p3P3P/9/1r1p1p2p/4K4 r - - 0 1
+# 佛顶圆光
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共37着
+h5h9
+e7g9
+c7c9
+a7c9
+h9g9
+e8f9
+g5f7
+e9e8
+f7d6
+e8d8
+i5i8
+d9e8
+d6f7
+d8d7
+f7e5
+d7d8
+e5c6
+d8d9
+g9f9
+e8f9
+c6b8
+b1b8
+b9c9
+d9e9
+i8b8
+f1e1
+e0f0
+d1d0
+c9d9
+e9d9
+b8b0
+i1h1
+b0d0
+d9e9
+d0d1
+e1d1
+f0f1

@@ -1,0 +1,17 @@
+# FEN 2baka3/9/6r2/p4R2p/c1b6/1NP1C1r2/P3Pp2P/4C4/1c2A3N/2BAK4 r - - 0 1
+# 72 实战中局欣赏
+# 赛事: 中局大全 0000-00-00
+# 共13着
+b4c6
+b1i1
+c6e7
+d9e8
+e7c8
+e9d9
+f6d6
+e8d7
+e2d2
+d9d8
+d6e6
+d7e8
+e4d4

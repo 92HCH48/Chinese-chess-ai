@@ -1,0 +1,44 @@
+# 120顺炮直车破横车骑河捉炮(局48 着1)
+# 赛事: 韬略元机 0000-00-00
+# 共41着
+h2e2
+h7e7
+h0g2
+h9g7
+i0h0
+i9i8
+h0h6
+i8d8
+h6g6
+d8d2
+b2b4
+d2d4
+b4a4
+b9a7
+c3c4
+d4c4
+c0a2
+c4c1
+a4g4
+c1b1
+f0e1
+b7b0
+a0b0
+b1b0
+g6g7
+f9e8
+e2e6
+e9f9
+g7g9
+f9f8
+e6f6
+e8d7
+g9e9
+b0b4
+f6f3
+b4g4
+g3g4
+a9b9
+g2f4
+e7f7
+f4g6

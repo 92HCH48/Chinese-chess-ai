@@ -1,0 +1,56 @@
+# FEN 1r3a3/9/3ak4/5PR2/6C2/9/4P4/3pp4/3pr4/5K3 r - - 0 1
+# 龙争虎斗
+# 赛事: 心武残编 0000-00-00
+# 共52着
+f6f7
+e7e8
+f7f8
+e8e9
+g6e6
+e9d9
+e6e9
+d9d8
+g5g8
+d7e8
+f8e8
+d8d7
+e9b9
+d7e7
+e8d8
+e7d7
+d8c8
+d7e7
+b9b7
+e7e8
+b7b6
+e2f2
+b6e6
+e8f8
+e6f6
+f8e8
+f6f2
+e1e2
+f2f8
+e8e7
+f8f9
+e2g2
+f9f7
+e7e8
+f7f8
+e8e7
+c8d8
+e7d7
+d8c8
+g2g0
+f0f1
+g0g7
+g8i8
+d2e2
+i8i1
+d1d0
+i1i4
+g7g1
+f1f0
+d0e0
+f0e0
+g1g0

@@ -1,0 +1,38 @@
+# FEN 4k4/3naP3/4c4/8R/p1b4CR/8P/9/4p4/r3p4/3K5 r - - 0 1
+# 边车联芝
+# 赛事: 竹香斋象戏谱 0000-00-00
+# 共34着
+i6i9
+e8f9
+h5h9
+f9e8
+h9h1
+e8f9
+f8f9
+d8f9
+h1a1
+e2d2
+i9f9
+e9f9
+i5d5
+e1d1
+d0e0
+d2e2
+d5e5
+a5a4
+i4i5
+a4a3
+i5h5
+a3a2
+a1c1
+a2a1
+h5g5
+a1b1
+g5f5
+d1e1
+e0f0
+e7f7
+f5g5
+e2f2
+g5f5
+b1c1

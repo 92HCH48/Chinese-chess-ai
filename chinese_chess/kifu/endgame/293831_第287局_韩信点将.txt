@@ -1,0 +1,27 @@
+# FEN 2b2k3/4P2n1/c3b4/9/9/9/p1p4CC/8R/1rr6/2B1K4 r - - 0 1
+# 第287局 韩信点将
+# 赛事: 渊深海阔
+# 共23着
+i2f2
+h8f7
+h3f3
+f7g5
+f3d3
+g5f7
+i3f3
+f7g5
+f3c3
+g5f7
+d3f3
+f7g5
+f3a3
+g5f7
+c3f3
+f7g5
+f3b3
+g5f7
+f2f7
+a7f7
+a3a9
+c9a7
+b3b9

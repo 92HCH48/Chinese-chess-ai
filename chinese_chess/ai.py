@@ -9,7 +9,10 @@
 import random
 import time
 
-from board import RED, BLACK, Board, Move
+# Zobrist 表已搬到 board.py: Board 需要自己增量维护局面哈希来做重复局面判和。
+# 这里重新导出, 保持 `from ai import board_hash, ZOBRIST_PIECE, ...` 的旧写法可用。
+from board import (RED, BLACK, Board, Move,
+                   ZOBRIST_PIECE, ZOBRIST_SIDE, board_hash)
 from evaluate import evaluate, PIECE_VALUE
 
 MATE = 30000
@@ -22,34 +25,6 @@ LEVELS = {
     'normal': {'depth': 3, 'time_ms': 1500, 'blunder': 0.0, 'random_cut': 0},
     'hard': {'depth': 5, 'time_ms': 4000, 'blunder': 0.0, 'random_cut': 0},
 }
-
-
-# ---------------- Zobrist ----------------
-_rng = random.Random(20260923)
-
-
-def _rand64():
-    return _rng.getrandbits(64)
-
-
-ZOBRIST_PIECE = {}
-for r in range(10):
-    for c in range(9):
-        for p in 'KABNRCPkabnrcp':
-            ZOBRIST_PIECE[(r, c, p)] = _rand64()
-ZOBRIST_SIDE = _rand64()
-
-
-def board_hash(board):
-    h = 0
-    for r in range(10):
-        for c in range(9):
-            p = board.grid[r][c]
-            if p != '.':
-                h ^= ZOBRIST_PIECE[(r, c, p)]
-    if board.side == RED:
-        h ^= ZOBRIST_SIDE
-    return h
 
 
 # ---------------- AI ----------------
@@ -145,25 +120,43 @@ class ChessAI:
                     return True
         return False
 
-    # ---------- 增量Zobrist ----------
+    def _net_useful(self, board, threshold=14):
+        """策略网络在这个局面还有参考价值吗?
+
+        网络是用大师棋谱(几乎全是开局/中局)训的, 残局里它对"该怎么赢"没有
+        概念。而它的着法排序分会改变 LMR 裁掉哪些着法, 所以残局里用它反而
+        有害 —— 实测: 车兵 vs 士象全, policy_weight=400 时 100 手都赢不下来,
+        设成 0 则 24 手取胜。
+        这里只数盘面总子数(含双方), 子少即视为已简化。
+        """
+        n = 0
+        for row in board.grid:
+            for p in row:
+                if p != '.':
+                    n += 1
+                    if n > threshold:
+                        return True
+        return False
+
+    # ---------- Zobrist 同步 ----------
     def _hash_update(self, board, m, is_make):
-        """make_move 之后 / undo_move 之后各调用一次, 同步 hashv。"""
-        p = board.grid[m.tr][m.tc] if is_make else board.grid[m.fr][m.fc]
-        if is_make:
-            # 起点棋子消失
-            self.hashv ^= ZOBRIST_PIECE[(m.fr, m.fc, p)]
-            # 被吃子从终点消失
-            if m.captured != '.':
-                self.hashv ^= ZOBRIST_PIECE[(m.tr, m.tc, m.captured)]
-            # 棋子出现在终点
-            self.hashv ^= ZOBRIST_PIECE[(m.tr, m.tc, p)]
-        else:
-            p2 = board.grid[m.fr][m.fc]
-            self.hashv ^= ZOBRIST_PIECE[(m.tr, m.tc, p2)]
-            self.hashv ^= ZOBRIST_PIECE[(m.fr, m.fc, p2)]
-            if m.captured != '.':
-                self.hashv ^= ZOBRIST_PIECE[(m.tr, m.tc, m.captured)]
-        self.hashv ^= ZOBRIST_SIDE
+        """make_move 之后 / undo_move 之后各调用一次。
+
+        Board 现在自己增量维护 board.zobrist(重复局面判和需要), 所以这里不再
+        自己算, 只把缓存同步过来 —— 哈希只有一个来源, 不会两边算错。
+        参数 m / is_make 保留是为了不动散布在搜索里的十几个调用点。
+        """
+        self.hashv = board.zobrist
+
+    # ---------- 叶节点静态评估 ----------
+    def leaf_eval(self, board):
+        """叶节点静态分, 以"当前走子方"视角返回正数表示该方占优。
+
+        单独抽成方法是为了让 HybridAI 能覆盖它、把网络价值头融合进来
+        (价值头蒸馏自深层搜索分, 而且小网络的单次前向比 evaluate() 的
+        23.6 µs 还便宜, 有可能同时更快更准)。
+        """
+        return evaluate(board) * board.side
 
     # ---------- 静态搜索 ----------
     def quiescence(self, board, alpha, beta, ply, depth_left=6):
@@ -172,7 +165,7 @@ class ChessAI:
             if time.perf_counter() - self.start_time > self.time_limit:
                 self.stop = True
 
-        stand = evaluate(board) * board.side
+        stand = self.leaf_eval(board)
         in_check = board.in_check()
 
         # 被将军时：不能只看静态分（可能正在被将杀），需生成全部合法应将
@@ -230,6 +223,15 @@ class ChessAI:
             if time.perf_counter() - self.start_time > self.time_limit:
                 self.stop = True
 
+        # ---- 重复局面按和棋(0)处理 ----
+        # board.pos_history 同时记录实战历史和当前搜索路径, 所以这里一次 O(1)
+        # 查表就能判断"这个局面以前出现过"。规则上三次重复才判和, 但对手可以
+        # 强行走到第三次, 所以搜索里"重复即和"是标准做法: 优势方会主动避免
+        # 回到旧局面。补上这一条之前, 引擎在"炮仕胜单士"这种必胜残局里会原地
+        # 循环 200 手(同一局面重复 25 次)而毫无进展。
+        if ply > 0 and board.position_repeats() >= 2:
+            return 0
+
         alpha_orig = alpha
         tt_entry = self.tt.get(self.hashv)
         tt_move = None
@@ -266,12 +268,12 @@ class ChessAI:
         # 条件: 深度足够、当前不在被将军、残局不启用(避免无可用子力时误判)
         if self.null_move_ok and depth >= 3 and not giving_check \
                 and self._has_major_material(board) and ply > 0:
-            board.side = -board.side
-            self.hashv ^= ZOBRIST_SIDE
+            board.make_null()
+            self.hashv = board.zobrist
             R = 2
             score = -self.negamax(board, depth - 1 - R, -beta, -beta + 1, ply + 1)
-            board.side = -board.side
-            self.hashv ^= ZOBRIST_SIDE
+            board.undo_null()
+            self.hashv = board.zobrist
             if self.stop:
                 return score
             if score >= beta:
@@ -394,12 +396,22 @@ class ChessAI:
         self.stop = False
         self.start_time = time.perf_counter()
         self.time_limit = self.time_ms / 1000.0
-        self.hashv = board_hash(board)
+        self.hashv = board.zobrist
         self._reset_search_tables()
+
+        # 先填默认值: choose_move 有多条提前返回的分支(无着法 / 只有一种着法 /
+        # 开局库命中 / 入门档软手), 以前这些分支不设置 last_depth/last_score/
+        # elapsed, 调用方直接读就会 AttributeError。
+        self.last_depth = 0
+        self.last_score = 0
+        self.elapsed = 0.0
 
         moves = board.gen_legal_moves()
         if not moves:
             return None
+        # 本步是否值得听策略网络的意见(残局里不值得, 见 _net_useful)。
+        # 每个走子决策只算一次, 不要放到热路径上的 order_moves 里。
+        self._net_ok = self._net_useful(board)
         if len(moves) == 1:
             return moves[0]
 
@@ -411,9 +423,6 @@ class ChessAI:
             if uci:
                 m = uci_to_move(board, uci)
                 if m:
-                    self.last_depth = 0
-                    self.last_score = 0
-                    self.elapsed = 0
                     return m
 
         # 简单难度: 概率性走出"软手"

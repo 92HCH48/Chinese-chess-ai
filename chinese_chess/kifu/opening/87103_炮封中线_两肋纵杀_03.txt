@@ -1,0 +1,21 @@
+# FEN 2ba1k3/4a4/2c1b2r1/pR4N1p/2pR5/3nC4/4P1P2/4C3B/4A1r2/2BAK3c r - - 0 1
+# 炮封中线 两肋纵杀 03
+# 赛事: 中局大全 0000-00-00
+# 共17着
+d5d9
+e8d9
+b6f6
+h7f7
+f6f7
+c7f7
+e2f2
+f7g7
+g6f4
+g7f7
+f4h5
+f7h7
+h5g7
+f9f8
+g7f5
+h7f7
+f5g7

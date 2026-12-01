@@ -1,0 +1,31 @@
+# FEN 4rk3/3P5/b3bPP2/9/9/N7C/9/4n3C/1c1p1r3/4K1R1R r - - 0 1
+# 第253局 八虎征西
+# 赛事: 渊深海阔
+# 共27着
+i2f2
+f1f2
+i4f4
+e2f4
+f7f8
+f9f8
+g7g8
+f8f9
+g8f8
+f9f8
+d8e8
+e9e8
+g0g8
+f8f9
+i0i9
+e7g9
+g8e8
+f2e2
+e8e2
+f4e2
+i9g9
+f9f8
+a4c3
+e2g1
+g9g1
+b1g1
+c3d1
